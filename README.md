@@ -2,13 +2,13 @@
 
 **[打开公开课程网站](https://haoli-ku.github.io/Hao-Parents-AI-Lecture/)** · [专题总览](https://haoli-ku.github.io/Hao-Parents-AI-Lecture/topics/) · [爸爸的学习路径](https://haoli-ku.github.io/Hao-Parents-AI-Lecture/dad/) · [妈妈的学习路径](https://haoli-ku.github.io/Hao-Parents-AI-Lecture/mom/)
 
-**7 个专题 / 25 讲** · Python + Markdown 静态站点 · 代码 MIT / 内容 CC BY 4.0
+**7 个专题 / 24 讲** · Python + Markdown 静态站点 · 代码 MIT / 内容 CC BY 4.0
 
 > A public family course on macOS, AI tools, LaTeX, CAD drawing review and trip planning — a static site generated from Markdown.
 
 ## 这是什么
 
-这是给爸爸妈妈做的家庭 AI 课，也是一份公开的课程网站。课程正文按**专题**维护在 `course/topics/<英文slug>/`，每讲是一份 Markdown；`site/build.py` 把它们生成静态页面，发布在 GitHub Pages。内容覆盖 Mac 基础、AI 工具与 DeepSeek Harness、中文 LaTeX、CAD 图纸（CADCraft）、图片生成、版本管理和行程规划。
+这是给爸爸妈妈做的家庭 AI 课，也是一份公开的课程网站。课程正文按**专题**维护在 `course/topics/<英文slug>/`，每讲是一份 Markdown；`site/build.py` 把它们生成静态页面，发布在 GitHub Pages。内容覆盖 Mac 基础、AI 工具、DeepSeek Harness 与 VS Code、中文 LaTeX、CAD 图纸（CADCraft）、图片生成、版本管理和行程规划。
 
 ## 怎么学
 
@@ -23,14 +23,14 @@
 | 专题 | 讲什么 | 讲数 | 谁 |
 |---|---|---|---|
 | [把 Mac 用顺](course/topics/mac/topic.md) | Mac 基础与家庭协作 | 4 | 妈妈 |
-| [AI 入门与基础](course/topics/ai/topic.md) | 从提问到 DeepSeek Harness | 3 | 共同 |
+| [AI 入门与基础](course/topics/ai/topic.md) | 从提问到 Harness 与 VS Code | 4 | 共同 |
 | [把技术文档做成书](course/topics/word-to-latex/topic.md) | 从 Word 到可维护的中文 LaTeX（用 AI） | 6 | 爸爸 |
 | [和图纸对话](course/topics/cad/topic.md) | 用 CADCraft 读懂、修改和核对工艺流程图（用 AI） | 4 | 爸爸 |
 | [把想法画出来](course/topics/image-generation/topic.md) | 图片生成与改图（用 AI，按需） | 2 | 共同 |
 | [版本管理与协作](course/topics/version-control/topic.md) | 用 GitHub 管好文件和改动（按需） | 1 | 共同 |
 | [把一次出门安排明白](course/topics/trip-planning/topic.md) | 用行程规划插件做一日行程（用 AI，按需） | 3 | 共同 |
 
-学习路径：爸爸主路径 13 讲（AI 3 + LaTeX 6 + 图纸 4），妈妈主路径 7 讲（Mac 4 + AI 3）；算上生图 2 讲、版本管理 1 讲和行程规划 3 讲三个按需专题，两条路径分别显示 19 讲和 13 讲，按需专题两边都可以随时插入。
+学习路径：爸爸主路径 14 讲（AI 4 + LaTeX 6 + 图纸 4），妈妈主路径 8 讲（Mac 4 + AI 4）；算上生图 2 讲、版本管理 1 讲和行程规划 3 讲三个按需专题，两条路径分别显示 20 讲和 14 讲，按需专题两边都可以随时插入。
 
 逐讲的顺序、前置、学完能做到、产出验收和覆盖点见[课程地图](course/curriculum.md)。可以从[第一个专题](course/topics/mac/topic.md)或[专题总览](https://haoli-ku.github.io/Hao-Parents-AI-Lecture/topics/)开始。
 

@@ -1,0 +1,215 @@
+<!doctype html>
+<html lang="zh-CN" data-page-dir="topics/ai/" data-page-path="topics/ai/04-vscode-copilot.html">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>在 VS Code 里用 Copilot Chat 接 DeepSeek · 爸妈的 Mac 与 AI 课</title>
+<meta name="description" content="安装 VS Code 和 Copilot Chat，用 Custom Endpoint 接入 DeepSeek，发测试并核对模型、推理档位和 Key 的存放。">
+<meta name="theme-color" content="#f7f6f2">
+<script data-embed-nav>
+(function () {
+  var site = "https://haoli-ku.github.io/Hao-Parents-AI-Lecture/";
+  var dir = "topics/ai/";
+  var embedded = false;
+  try { embedded = window.top !== window.self; } catch (error) { embedded = true; }
+  if (!embedded) return;
+  var base = document.createElement("base");
+  base.href = site + dir;
+  document.head.appendChild(base);
+  document.addEventListener("click", function (event) {
+    if (event.button !== 0 || event.defaultPrevented || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+    var link = event.target && event.target.closest ? event.target.closest("a[href]") : null;
+    if (!link || link.hasAttribute("download")) return;
+    if (link.target && link.target !== "_self") return;
+    var href = link.getAttribute("href");
+    if (!href || href.charAt(0) === "#" || /^(?:[a-z][a-z0-9+.-]*:|\/\/)/i.test(href)) return;
+    event.preventDefault();
+    window.location.assign(new URL(href, site + dir).href);
+  }, true);
+})();
+</script>
+<link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../assets/style.css?v=4d410bd3fa">
+</head>
+<body class="page-session route-both">
+<a class="skip-link" href="#main">跳到正文</a>
+<header class="site-header" data-site-header>
+<div class="wrap header-inner">
+<a class="brand" href="../../index.html"><span class="brand-mark" aria-hidden="true">AI</span><span class="brand-text"><span class="brand-name">爸妈的 AI 课</span><span class="brand-role">家庭课程</span></span></a>
+<nav class="site-nav" id="siteNav" aria-label="主导航"><a href="../../index.html">首页</a><a href="../../topics/index.html" class="is-active" aria-current="true">专题</a><a href="../../dad/index.html">爸爸</a><a href="../../mom/index.html">妈妈</a><a href="../../gallery/index.html">拾趣</a></nav>
+<form class="header-search" action="../../search.html" method="get" role="search">
+<label class="sr-only" for="header-q">搜索课程</label>
+<input id="header-q" name="q" type="search" placeholder="搜索课程" autocomplete="off">
+<button type="submit">搜索</button>
+</form>
+<button class="menu-toggle" type="button" aria-label="打开导航菜单" aria-expanded="false" aria-controls="siteNav"><span class="menu-icon" aria-hidden="true"></span></button>
+</div>
+</header>
+<main id="main"><article class="lesson-page route-both"><div class="wrap">
+<nav class="breadcrumb" aria-label="面包屑"><a href="../../index.html">首页</a><span aria-hidden="true">/</span><a href="../index.html">专题</a><span aria-hidden="true">/</span><a href="index.html">AI 入门与基础</a><span aria-hidden="true">/</span><span>第 4 讲</span></nav>
+<header class="lesson-hero">
+<p class="eyebrow">专题 · AI 入门与基础 · 第 4 讲 · 共同</p>
+<h1>在 VS Code 里用 Copilot Chat 接 DeepSeek</h1>
+<p class="lesson-summary">安装 VS Code 和 Copilot Chat，用 Custom Endpoint 接入 DeepSeek，发测试并核对模型、推理档位和 Key 的存放。</p>
+</header>
+<div class="lesson-layout">
+<aside class="toc" aria-label="本节步骤"><p class="toc-title">本节步骤</p><nav class="toc-nav"><a href="#step-1"><span class="toc-num">01</span><span>安装 VS Code</span></a><a href="#step-2"><span class="toc-num">02</span><span>打开 Language Models editor</span></a><a href="#step-3"><span class="toc-num">03</span><span>添加 Custom Endpoint</span></a><a href="#step-4"><span class="toc-num">04</span><span>编辑配置</span></a><a href="#step-5"><span class="toc-num">05</span><span>选模型并测试</span></a><a href="#step-6"><span class="toc-num">06</span><span>推理档位和用量</span></a><a href="#step-7"><span class="toc-num">07</span><span>Key 和配置的边界</span></a><a href="#step-8"><span class="toc-num">08</span><span>排错</span></a></nav></aside>
+<div class="lesson-body" id="session"><p>前几讲的 AI 客户端是 DeepSeek Harness。这一讲换一个入口：在 VS Code 的 Chat 里用同一个 DeepSeek Key。两者不必二选一：写课程网站、LaTeX 或代码时，VS Code 更顺手；平时问问题、跑插件，Harness 更直接。</p>
+<p>先完成<a href="../../topics/ai/01-models-and-tools.html">AI 入门与基础第 1 讲</a>，手里有自己的 DeepSeek API Key。这一讲不需要 Harness，也不需要买 GitHub Copilot 订阅。</p>
+<h2 id="step-1">1. 安装 VS Code</h2>
+<ol>
+<li>打开 <a href="https://code.visualstudio.com/download" target="_blank" rel="noopener">VS Code 下载页</a>，选 macOS。Apple Silicon 选 Arm64，Intel 选 x64；下载后把应用拖进「应用程序」。</li>
+<li>打开 VS Code。如果侧边栏没有 Chat 图标，打开扩展视图，搜索并安装 GitHub Copilot Chat（发布者 GitHub）。装完重开 VS Code。</li>
+<li>打开 Chat。如果提示登录 GitHub，按提示登录自己的免费账户；这一讲只用 Chat 和 BYOK，不需要 Copilot 付费计划。登录后仍看不到 Chat 时，先更新 VS Code 再试。</li>
+</ol>
+<h2 id="step-2">2. 打开 Language Models editor</h2>
+<ol>
+<li>按 <code>⇧⌘P（Shift + Command + P）</code> 打开命令面板，输入 <code>Chat: Manage Language Models</code>，选中它。</li>
+<li>也可以在 Chat 输入框的模型选择器里点齿轮图标，进入同一个编辑器。</li>
+<li>这个编辑器会列出当前可用的模型；下一步从这里添加 DeepSeek。</li>
+</ol>
+<h2 id="step-3">3. 添加 Custom Endpoint</h2>
+<ol>
+<li>点 <strong>Add Models</strong>，选 <strong>Custom Endpoint</strong>。</li>
+<li>组名（group name）填 <code>DeepSeek</code>。这个组名会出现在模型选择器和下面的配置里。</li>
+<li>显示名填 <code>DeepSeek</code>，API Key 粘贴自己的 DeepSeek Key（不是课里的示例）。</li>
+<li>API type 选 <strong>Chat Completions</strong>。</li>
+<li>VS Code 会打开 <code>chatLanguageModels.json</code>。先不要关。</li>
+</ol>
+<h2 id="step-4">4. 编辑配置</h2>
+<p>向导会先写好 provider 外壳和 <code>apiKey</code>。<strong>保留 <code>apiKey</code> 那一行</strong>，只替换 <code>models</code> 数组；需要 Copilot CLI 的话，再加第二段。</p>
+<pre><code class="language-json">[
+  {
+    &quot;name&quot;: &quot;DeepSeek&quot;,
+    &quot;vendor&quot;: &quot;customendpoint&quot;,
+    &quot;apiKey&quot;: &quot;${input:deepseekApiKey}&quot;,
+    &quot;apiType&quot;: &quot;chat-completions&quot;,
+    &quot;models&quot;: [
+      {
+        &quot;id&quot;: &quot;deepseek-flash&quot;,
+        &quot;name&quot;: &quot;DeepSeek V4.1 Flash&quot;,
+        &quot;url&quot;: &quot;https://api.deepseek.com/chat/completions&quot;,
+        &quot;toolCalling&quot;: true,
+        &quot;vision&quot;: true,
+        &quot;maxInputTokens&quot;: 917504,
+        &quot;maxOutputTokens&quot;: 131072,
+        &quot;thinking&quot;: true,
+        &quot;supportsReasoningEffort&quot;: [&quot;none&quot;, &quot;low&quot;, &quot;high&quot;, &quot;max&quot;],
+        &quot;reasoningEffortFormat&quot;: &quot;chat-completions&quot;
+      },
+      {
+        &quot;id&quot;: &quot;deepseek-v4-pro&quot;,
+        &quot;name&quot;: &quot;DeepSeek V4 Pro&quot;,
+        &quot;url&quot;: &quot;https://api.deepseek.com/chat/completions&quot;,
+        &quot;toolCalling&quot;: true,
+        &quot;vision&quot;: false,
+        &quot;maxInputTokens&quot;: 917504,
+        &quot;maxOutputTokens&quot;: 131072,
+        &quot;thinking&quot;: true,
+        &quot;supportsReasoningEffort&quot;: [&quot;none&quot;, &quot;low&quot;, &quot;high&quot;, &quot;max&quot;],
+        &quot;reasoningEffortFormat&quot;: &quot;chat-completions&quot;
+      }
+    ]
+  },
+  {
+    &quot;name&quot;: &quot;Copilot&quot;,
+    &quot;vendor&quot;: &quot;agent-host-copilotcli&quot;,
+    &quot;settings&quot;: {
+      &quot;customendpoint/DeepSeek/deepseek-flash&quot;: {
+        &quot;thinkingLevel&quot;: &quot;low&quot;
+      }
+    }
+  }
+]
+</code></pre>
+<p>几个容易错的地方：</p>
+<ul>
+<li><code>apiKey</code> 这一行只是示意。你文件里那一行是 VS Code 生成的 secret 引用，可能是一长串 <code>chat.lm.secret...</code>；<strong>不要改成明文 Key，也不要把这一行发出来</strong>。</li>
+<li><code>maxInputTokens + maxOutputTokens</code> 不能超过模型的上下文。这里 <code>917504 + 131072 = 1,048,576</code>，正好 1M；想多留输出，就把输入调小。</li>
+<li><code>maxOutputTokens</code> 这里留 128K，不是模型的输出上限；够用即可，调大要同时调小输入。</li>
+<li><code>vision</code> 是模型能力：Flash 支持图片，V4 Pro 不支持；不要把 Pro 的 <code>vision</code> 改成 <code>true</code>。</li>
+<li>第二段是给 Copilot CLI 的 agent host 用的，不是 Chat 选模型的必需项；只用 Chat 可以整段删掉。保留时，<code>customendpoint/DeepSeek/deepseek-flash</code> 要和第一段的组名、模型 <code>id</code> 对上。</li>
+<li><code>supportsReasoningEffort</code> 的 <code>none/low/high/max</code> 来自当前可用的配置；VS Code 或 DeepSeek 升级后，以实际下拉项为准。</li>
+</ul>
+<p>保存文件。</p>
+<h2 id="step-5">5. 选模型并测试</h2>
+<ol>
+<li>回到 Chat。如果模型没出现，按 <code>⇧⌘P</code> 运行 <code>Developer: Reload Window</code>，再打开模型选择器。</li>
+<li>选 <strong>DeepSeek V4.1 Flash</strong>。</li>
+<li>发一句测试，例如：「用三句话说明你现在是什么模型，以及你能做什么。」</li>
+<li>贴一张<strong>不涉及个人信息</strong>的图片，问「这张图里有什么？」确认 Flash 能看图。</li>
+<li>切到 <strong>DeepSeek V4 Pro</strong>，再贴同一张图；它没有图片能力，确认这一点。</li>
+<li>打开 <a href="https://platform.deepseek.com/" target="_blank" rel="noopener">DeepSeek 开放平台</a>，在用量页核对这次测试的 token 和余额。</li>
+</ol>
+<h2 id="step-6">6. 推理档位和用量</h2>
+<ol>
+<li>在模型选择器里，点模型名旁的 <code>&gt;</code> 打开 Thinking Effort。</li>
+<li>选 <code>low</code> 发一次，再选 <code>high</code> 发同一道题；比较回复长度、速度和用量。</li>
+<li>回开放平台看两次的 token 差异。档位越高，思考 token 越多，费用越高。</li>
+</ol>
+<p>模型能力、价格和上下文以 <a href="https://api-docs.deepseek.com/quick_start/pricing/" target="_blank" rel="noopener">DeepSeek 模型与价格页</a> 为准；VS Code 的字段说明见 <a href="https://code.visualstudio.com/docs/copilot/customization/language-models" target="_blank" rel="noopener">Language Models</a> 和 <a href="https://code.visualstudio.com/docs/agent-customization/model-providers" target="_blank" rel="noopener">Custom Endpoint</a>。</p>
+<h2 id="step-7">7. Key 和配置的边界</h2>
+<ul>
+<li><code>chatLanguageModels.json</code> 只放在本机，<strong>不要提交到仓库</strong>，也不要截图发群。</li>
+<li>文件里只有 secret 引用，不等于 Key 本身；但引用和本机设置也不适合公开。</li>
+<li>要把配置分享给别人时，把 <code>apiKey</code> 换成 <code>${input:...}</code> 占位符，删掉第二段 Copilot CLI 设置，并让对方用自己的 Key。</li>
+<li>真实 Key 不放进聊天、截图、课程仓库或共享文档；需要重装时，重新在 VS Code 里输入。</li>
+</ul>
+<h2 id="step-8">8. 排错</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>现象</th>
+<th>先查</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>模型选择器里没有 DeepSeek</td>
+<td>保存 JSON，运行 <code>Developer: Reload Window</code>；确认 <code>toolCalling: true</code>；用 Copilot harness 时确认 <code>chat.agentHost.byokModels.enabled</code> 已启用</td>
+</tr>
+<tr>
+<td>401 或 403</td>
+<td>Key 是否有效、余额是否够；不要把 Key 贴到聊天里排查</td>
+</tr>
+<tr>
+<td>404</td>
+<td><code>url</code> 是否完整到 <code>/chat/completions</code>，<code>apiType</code> 是否为 <code>chat-completions</code></td>
+</tr>
+<tr>
+<td>图片发不出去</td>
+<td>当前模型是否为 Flash；<code>vision</code> 是否为 <code>true</code></td>
+</tr>
+<tr>
+<td>没有 Thinking Effort</td>
+<td><code>thinking</code>、<code>supportsReasoningEffort</code>、<code>reasoningEffortFormat</code> 是否都写了</td>
+</tr>
+<tr>
+<td>回复很慢或费用偏高</td>
+<td>换回 Flash、把 effort 降到 low、缩短上下文；回开放平台看用量</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li class="task"><span class="task-box" aria-hidden="true"></span><span class="task-text">VS Code 装好，Chat 能打开。</span></li>
+<li class="task"><span class="task-box" aria-hidden="true"></span><span class="task-text">Language Models editor 能打开。</span></li>
+<li class="task"><span class="task-box" aria-hidden="true"></span><span class="task-text">Custom Endpoint 里能看到 DeepSeek 两个模型。</span></li>
+<li class="task"><span class="task-box" aria-hidden="true"></span><span class="task-text">Flash 文本测试通过，图片测试通过；V4 Pro 确认不支持图片。</span></li>
+<li class="task"><span class="task-box" aria-hidden="true"></span><span class="task-text">在开放平台看到这次测试的用量。</span></li>
+<li class="task"><span class="task-box" aria-hidden="true"></span><span class="task-text"><code>chatLanguageModels.json</code> 只在本机，没有提交或截图。</span></li>
+</ul></div>
+</div>
+<nav class="lesson-pager" aria-label="讲次导航">
+<a class="pager-link" href="03-effort-and-usage.html"><span class="pager-label">上一讲</span><span class="pager-title">第 3 讲 · 比较推理强度，读网页和本机日历</span></a>
+<a class="pager-link pager-home" href="index.html"><span class="pager-label">专题</span><span class="pager-title">返回AI 入门与基础</span></a>
+<span class="pager-link is-empty" aria-hidden="true"></span>
+</nav>
+</div></article></main>
+<footer class="site-footer"><div class="wrap footer-inner">
+<div class="footer-brand"><span class="brand-mark" aria-hidden="true">AI</span><span><strong>爸妈的 Mac 与 AI 课</strong><small>家庭课程 · 持续更新</small></span></div>
+<nav class="footer-nav" aria-label="页脚导航"><a href="../../index.html">首页</a><a href="../../topics/index.html">专题</a><a href="../../dad/index.html">爸爸</a><a href="../../mom/index.html">妈妈</a><a href="../../gallery/index.html">拾趣</a><a href="../../search.html">搜索</a><a href="https://haoli-ku.github.io/Hao-Parents-AI-Lecture/topics/ai/04-vscode-copilot.html" target="_blank" rel="noopener">在浏览器打开</a></nav>
+<p class="footer-copy" lang="zh-CN">© 2026 Hao Li · <a href="mailto:hli@sdu.dk">hli@sdu.dk</a> · 内容 <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a> · 代码 <a href="https://github.com/HaoLI-KU/Hao-Parents-AI-Lecture/blob/main/LICENSE" target="_blank" rel="noopener">MIT</a></p>
+</div></footer>
+<script defer src="../../assets/ui.js?v=4d410bd3fa"></script>
+</body>
+</html>

@@ -46,6 +46,7 @@
 | 01 | topics/ai/01-models-and-tools.md | 认识两层 AI，用自己的账户跑通 Codex | 共同 | active | 无 | 能分清界面与模型，用自己的账户跑通 Codex 并核对用量 | 收到测试回复；开放平台能看到这次用量 | ai-layers, deepseek-account, codex-setup, usage-check | 概念图 |
 | 02 | topics/ai/02-harness-setup.md | 初始化 Harness，装输入法和本机插件 | 共同 | active | AI 01 | 能初始化 Harness、核对本机插件，并用 Config Sync 迁移配置 | Harness 登录成功；插件开关核对表；一次配置导出/导入 | harness-install, wechat-ime, plugin-inventory, config-migration | 截图 |
 | 03 | topics/ai/03-effort-and-usage.md | 比较推理强度，读网页和本机日历 | 共同 | active | AI 02 | 能比较推理档位、核对用量，并只读网页和本机测试日程 | 两次用量记录；一次公开网页读取；一条只读本机日程 | effort-comparison, usage-reading, readonly-web, local-calendar-read | 截图 |
+| 04 | topics/ai/04-vscode-copilot.md | 在 VS Code 里用 Copilot Chat 接 DeepSeek | 共同 | active | AI 01 | 能安装 VS Code 和 Copilot Chat，用 Custom Endpoint 接入 DeepSeek，发测试并核对模型、推理档位和用量 | 一个可用的 DeepSeek 模型；一次文本和图片测试；一次用量记录 | vscode-install, copilot-chat, custom-endpoint, byok-key, model-limits | — |
 
 ## 专题：word-to-latex｜把技术文档做成书
 
