@@ -239,6 +239,43 @@ def check_doc_links():
                 fail(f"{path.relative_to(ROOT)}: 链接目标不存在 {target}")
 
 
+GATE_LINE = re.compile(r"^\s*>\s*\*\*GATE｜(.+?)\*\*\s*$")
+GATE_FIELDS = ("交给维护者看：", "维护者确认：", "确认之前不做：")
+
+
+def gates_in(path):
+    """Return the GATE names in a workflow or skill; report malformed blocks."""
+    names = []
+    lines = re.sub(r"(?s)```.*?```", "", path.read_text(encoding="utf-8")).splitlines()
+    for number, line in enumerate(lines):
+        match = GATE_LINE.match(line)
+        if not match:
+            continue
+        names.append(match.group(1).strip())
+        body = [re.sub(r"^\s*>\s*-\s*", "", item) for item in lines[number + 1:number + 4]]
+        for field, item in zip(GATE_FIELDS, body + [""] * 3):
+            if not item.startswith(field) or not item[len(field):].strip():
+                fail(f"{path.relative_to(ROOT)}: GATE「{match.group(1)}」缺少「{field}」一行")
+    return names
+
+
+def check_gates():
+    """Every GATE block has its three lines, and the workflow index lists each workflow's GATEs."""
+    for skill_file in sorted((ROOT / "skills").glob("*/SKILL.md")):
+        gates_in(skill_file)
+    index = (ROOT / "workflows/README.md").read_text(encoding="utf-8")
+    listed = {}
+    for row in re.finditer(r"^\|[^|\n]*\|\s*\[([\w-]+)\]\(\1\.md\)\s*\|([^|\n]*)\|", index, re.M):
+        cell = row.group(2).strip()
+        listed[row.group(1)] = sorted(filter(None, (n.strip() for n in re.split(r"[、,，]", cell) if n.strip() != "—")))
+    for workflow in sorted((ROOT / "workflows").glob("*.md")):
+        if workflow.name == "README.md":
+            continue
+        found = sorted(gates_in(workflow))
+        if workflow.stem in listed and listed[workflow.stem] != found:
+            fail(f"workflows/README.md 的 GATE 列和 {workflow.name} 不一致：表里 {listed[workflow.stem] or '—'}，文件里 {found or '—'}")
+
+
 def check_skills_and_workflows():
     skills = {}
     for skill_file in sorted((ROOT / "skills").glob("*/SKILL.md")):
@@ -437,6 +474,7 @@ def main():
     check_english(topics, gallery)
     check_doc_links()
     check_skills_and_workflows()
+    check_gates()
     check_readme_counts(topics)
 
     if not (DOCS / ".nojekyll").is_file():

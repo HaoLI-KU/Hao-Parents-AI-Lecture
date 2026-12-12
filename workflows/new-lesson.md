@@ -19,6 +19,12 @@ skills: sync-indexes, write-lesson, write-ai-prompt, verify-links, prepare-image
 ## 步骤
 
 1. **先写计划行**：`sync-indexes` 在 `course/curriculum.md` 加这一讲的一行（前置、学完能做到、产出/验收、覆盖点、视觉）。
+
+   > **GATE｜讲次计划**
+   > - 交给维护者看：这一讲的小任务、受众、产出和验收
+   > - 维护者确认：讲次计划（可以改）；从 explore-new-tool 转来且课程计划已确认时，这一关已过
+   > - 确认之前不做：写课稿
+
 2. **写课稿**：`write-lesson` 建 `course/topics/<slug>/NN-slug.md`。
 3. **写提示词**：需要 AI 完成任务的地方用 `write-ai-prompt`。
 4. **核对链接**：`verify-links`。

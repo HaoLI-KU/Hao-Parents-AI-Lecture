@@ -19,6 +19,12 @@ skills: prepare-image, privacy-check, sync-indexes, translate-page, build-and-ch
 
 1. **逐张处理**：`prepare-image`（分类、遮挡、压缩、命名、放置、写 `figure`）。
 2. **隐私复查**：`privacy-check`，原尺寸逐张看。
+
+   > **GATE｜真实照片和截图**
+   > - 交给维护者看：遮挡后的原尺寸图，逐张；只有 AI 图、示意图时这一关不用停
+   > - 维护者确认：这些图可以公开
+   > - 确认之前不做：同步索引和发布
+
 3. **同步**：`sync-indexes` 把课程地图「视觉」改成实际类型和数量；AI 或第三方图补进 `LICENSE-CONTENT.md`。
 4. **英文版**：在对应 `.en.md` 里加同一个 `figure`，`alt` 和图注译成英文（`translate-page`）。
 5. **检查**：`build-and-check` → `visual-review`（1280px、500px、打印）。

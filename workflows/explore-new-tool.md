@@ -21,9 +21,21 @@ skills: research-tool, verify-links, decide-route, privacy-check, build-and-chec
 1. **写简报**：建 `course/research/<slug>.md`，写好「目标」「约束」；在 `course/research/README.md` 加一行，状态「调研中」。规则见[调研与选路线规范](../guidelines/research.md)。
 2. **案头调研**：`research-tool` 的第 2–3 步，列候选、查官方证据；外部链接用 `verify-links` 核对。
 3. **动手试用**：`research-tool` 的第 4–5 步，在 `~/Tool-Lab/<slug>/` 安装并做出一个最小成品，需要时做一个小作品。
-4. **定路线**：`decide-route` 第 1–3 步。**停下，等维护者确认路线。**
-5. **课程计划**：`decide-route` 第 4–6 步，写专题归属、讲次拆分和重查条件。**停下，等维护者确认课程计划。**
-6. **提交调研记录**：`privacy-check` → `build-and-check` → `publish`（推送前仍要征得同意）。调研记录不生成网页，但仓库公开。
+4. **定路线**：`decide-route` 第 1–3 步。
+
+   > **GATE｜路线**
+   > - 交给维护者看：推荐路线和理由、放弃的方案、试用做出的文件、还没确认的项
+   > - 维护者确认：选哪条路线（可以改）
+   > - 确认之前不做：写课程计划
+
+5. **课程计划**：`decide-route` 第 4–6 步，写专题归属、讲次拆分和重查条件。
+
+   > **GATE｜课程计划**
+   > - 交给维护者看：专题归属、讲次拆分（每讲的小任务、产出、受众）、何时重查
+   > - 维护者确认：课程计划（可以改）
+   > - 确认之前不做：写课稿、改课程地图
+
+6. **提交调研记录**：`privacy-check` → `build-and-check` → `publish`（推送前过 publish 的推送 GATE）。调研记录不生成网页，但仓库公开。
 7. **写课**：转 [new-topic](new-topic.md)（新专题或新的工具家族专题）或 [new-lesson](new-lesson.md)（并入已有专题）。课稿的「备查」可以链接官方来源；调研记录本身不链接进课稿。
 
 ## 完成标准

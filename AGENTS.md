@@ -10,7 +10,7 @@
 | 技能 | [`skills/`](skills/README.md) | 怎样做好一件事；遵守规范、只链接不重复 |
 | 工作流 | [`workflows/`](workflows/README.md) | 遇到某种情况按什么顺序做；串起技能 |
 
-**开始任何任务前**：先在 [workflows/README.md](workflows/README.md) 找到对应的工作流，按它的步骤调用技能；每个技能列出它必须遵守的规范章节。没有合适的工作流时，按 [improve-rules](workflows/improve-rules.md) 补一个。规则冲突时以 `guidelines/` 为准，并修正冲突。
+**开始任何任务前**：先在 [workflows/README.md](workflows/README.md) 找到对应的工作流，按它的步骤调用技能；遇到 **GATE** 必须停下，把材料交给维护者，等本人明确回复再继续；每个技能列出它必须遵守的规范章节。没有合适的工作流时，按 [improve-rules](workflows/improve-rules.md) 补一个。规则冲突时以 `guidelines/` 为准，并修正冲突。
 
 ## 仓库地图
 

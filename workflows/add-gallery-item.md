@@ -18,6 +18,12 @@ skills: privacy-check, prepare-image, translate-page, build-and-check, visual-re
 ## 步骤
 
 1. **先确认同意**：涉及真人姓名、单位、邮箱或原图时，先取得本人确认，并记下确认的范围（[隐私规范](../guidelines/privacy.md#真人信息与拾趣)）。没有确认就不继续。
+
+   > **GATE｜本人同意**
+   > - 交给维护者看：作者是谁、同意公开哪些（姓名、单位、邮箱、原图）、怎么确认的
+   > - 维护者确认：这些信息已获本人同意，可以公开
+   > - 确认之前不做：处理图片、写作品文件
+
 2. **处理图片**：`prepare-image`，放到 `assets/gallery/`；AI 整理版写明生成工具。
 3. **写作品文件**：`course/gallery/<slug>.md`，frontmatter 至少有 `title`、`date`、`summary`、`image`、`alt`、`credit`；有原图时加 `original_image`、`original_alt`，可选 `peek_image`、`image_credit`、`relation`、`affiliation`、`email`、`location`、`medium`。页面样式见[网站语言与视觉规范 · 拾趣](../guidelines/website-style.md#拾趣)。
 4. **署名分开**：真人原作和 AI 整理版分别署名；补进 `LICENSE-CONTENT.md` 的第三方素材。

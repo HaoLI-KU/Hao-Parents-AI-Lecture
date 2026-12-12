@@ -19,11 +19,22 @@ skills: write-lesson, write-ai-prompt, verify-links, sync-indexes, translate-pag
 1. **改正文**：`write-lesson`；改到提示词用 `write-ai-prompt`；改到链接用 `verify-links`。
 2. **改元数据**（标题、受众、状态、验收）：课稿 frontmatter 和课程地图一起改，用 `sync-indexes`。
 3. **改名或重新编号**（URL 会变，直接生效、不留旧路径）：
+
+   > **GATE｜改网址**
+   > - 交给维护者看：旧网址 → 新网址的对照表；站内要改的链接；外面可能已经存下的旧链接（例如发给家人的网址）
+   > - 维护者确认：可以改名或重新编号
+   > - 确认之前不做：`git mv` 和改链接
    - `git mv` 中文和英文两份文件；
    - 改课程地图的「讲」「文件」；
    - 全仓库搜旧文件名，改所有站内链接：`grep -rn "旧文件名" course README.md guidelines skills workflows`；
    - README 或技能地图提到的地方一起改。
 4. **删除**：删中英文课稿、地图行；`sync-indexes` 更新 README 讲数和技能地图；改前后讲的衔接文字。
+
+   > **GATE｜删除**
+   > - 交给维护者看：要删的文件、会失效的网址、要改衔接的前后讲
+   > - 维护者确认：可以删除
+   > - 确认之前不做：删除任何文件
+
 5. **英文版**：`translate-page` 更新 `.en.md`（`make check` 会提醒过期），再 `review-translation`。
 6. **检查**：`privacy-check` → `build-and-check` → 改动较大时 `visual-review`。
 7. **发布**：`publish`。
