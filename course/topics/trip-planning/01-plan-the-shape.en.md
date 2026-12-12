@@ -1,7 +1,7 @@
 ---
 title: You ask, the AI brings options
 summary: Write down what 3 people need and send one prompt. The AI checks the greenhouse, narrows down Japanese restaurants and suggests afternoon plans. All you do is choose, and you know what it handed back.
-zh_hash: 40731612c3
+zh_hash: 5f5aef9319
 ---
 This lesson covers round one only. You write down your conditions and send one message. The AI looks things up, narrows down the options and reports back. Then you choose lunch, dinner and the afternoon. The example is a day out in Shanghai for 3 people on 26 December, starting from Zhongshan Park station (中山公园站).
 

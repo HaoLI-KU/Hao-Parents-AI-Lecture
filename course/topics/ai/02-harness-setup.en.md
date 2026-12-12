@@ -1,7 +1,7 @@
 ---
 title: Set up Harness, an input method and plugins
 summary: Install DeepSeek Harness, set up the model, check the plugins on your Mac, and use Config Sync to move to a new Mac.
-zh_hash: 04255e3345
+zh_hash: 9b88228920
 ---
 This lesson doesn't build a website, compile LaTeX or test the annotation workflow. It has two goals: get DeepSeek Harness ready for the lessons ahead, and know how to move your settings across when you get a new Mac.
 

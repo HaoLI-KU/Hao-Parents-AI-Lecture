@@ -1,7 +1,7 @@
 ---
 title: Practise shortcuts, the trackpad and family sharing
 summary: Get confident with copy and paste, screenshots and window shortcuts, then check the shared calendar, shared notes and Shared Albums.
-zh_hash: 9e654cc652
+zh_hash: e25c38fc92
 ---
 ### Keyboard shortcuts and the trackpad
 

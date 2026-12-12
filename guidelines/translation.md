@@ -12,7 +12,7 @@
   - 专题：`title`、`subtitle`、`summary`、`zh_hash`。
   - 拾趣：`title`、`summary`、`alt`、`original_alt`、`image_credit`、`credit`、`relation`、`location`、`medium`、`zh_hash`。
   - `audience`、`status`、`order`、`optional`、`ai`、图片路径、日期、邮箱和单位只在中文文件里写，构建器从中文读取。
-- `zh_hash` 记录翻译时中文文件的指纹。中文改了而英文没跟上，`make check` 提醒「英文版过期」。更新英文后运行 `make stamp FILE=<英文文件>` 写入新指纹；不要手填。
+- `zh_hash` 记录翻译时中文文件的指纹。中文改了而英文没跟上，`make check` 提醒「英文版过期」。更新英文后运行 `make stamp FILE=<英文文件>` 写入新指纹；不要手填。指纹不算只在中文文件里写的 `order`、`audience`、`status`、`optional`、`ai`：只改这几项不会让英文版过期。
 - 英文正文的 `###` 步骤数量和顺序必须与中文一致，这样两种语言的 `#step-N` 指向同一步，语言切换后停在同一位置。
 - 图片和素材两种语言共用。`alt` 和 `figcaption` 要翻译；截图里是中文界面就保留原图，在英文图注里说清图上是什么。
 

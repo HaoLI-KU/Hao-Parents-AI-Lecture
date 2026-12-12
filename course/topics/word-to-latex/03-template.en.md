@@ -1,7 +1,7 @@
 ---
 title: Building a Chinese technical book template that compiles
 summary: Choose an Overleaf template and adapt it into a Chinese template that covers chapters, figures, tables, formulas, TikZ, code and an index.
-zh_hash: 8b53612010
+zh_hash: 569f1dd409
 ---
 In Lesson 2 you compiled a two-chapter Chinese practice project and had a first look at the Overleaf template gallery. Today isn't about adding a cover to those two chapters. It's about turning the template you choose into **a Chinese technical book template that you can copy for the next Word document too**.
 

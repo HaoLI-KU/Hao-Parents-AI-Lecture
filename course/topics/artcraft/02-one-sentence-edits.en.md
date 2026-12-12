@@ -1,7 +1,7 @@
 ---
 title: Edit a photo with one sentence
 summary: On the practice photo, first do one thing at a time (crop it square, add a line of Chinese text), then do brightening, cropping, shrinking and captioning in one sentence to make a photo ready for WeChat. Finally, try it on a photo of your own.
-zh_hash: b780fde727
+zh_hash: e7ab9736ee
 ---
 In the last lesson you installed PhotoCraft and brightened a photo. This lesson is about *how to ask*. First you ask for one thing at a time and get to know the results; then you put several things into one sentence and make a photo you can send straight to WeChat (China's main messaging app).
 

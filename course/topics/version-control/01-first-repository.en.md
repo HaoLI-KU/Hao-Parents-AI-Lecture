@@ -1,7 +1,7 @@
 ---
 title: Putting your files in a GitHub repository for the first time
 summary: Sign up, create a private repository, use Harness to clone, commit and push, then check the permissions and that your files are there.
-zh_hash: 54e70a4077
+zh_hash: 054645a336
 ---
 ### 1. Create your own accounts and sign in
 

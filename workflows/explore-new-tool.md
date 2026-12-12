@@ -24,7 +24,7 @@ skills: research-tool, verify-links, decide-route, privacy-check, build-and-chec
 4. **定路线**：`decide-route` 第 1–3 步。
 
    > **GATE｜路线**
-   > - 交给维护者看：推荐路线和理由、放弃的方案、试用做出的文件、还没确认的项
+   > - 交给维护者看：「名词」说明、可选的路线（推荐的放第一个）和理由、放弃的方案、试用做出的文件、还没确认的项
    > - 维护者确认：选哪条路线（可以改）
    > - 确认之前不做：写课程计划
 
@@ -37,11 +37,20 @@ skills: research-tool, verify-links, decide-route, privacy-check, build-and-chec
 
 6. **提交调研记录**：`privacy-check` → `build-and-check` → `publish`（推送前过 publish 的推送 GATE）。调研记录不生成网页，但仓库公开。
 7. **写课**：转 [new-topic](new-topic.md)（新专题或新的工具家族专题）或 [new-lesson](new-lesson.md)（并入已有专题）。课稿的「备查」可以链接官方来源；调研记录本身不链接进课稿。
+8. **清理实验环境**：课稿发布后，列出要删的东西：实验目录 `~/Tool-Lab/<slug>/`（含大小），加上试用记下的实验目录之外的清单（设置目录、AI 会话记录、缓存、被 macOS 登记的 App）。课程要用的练习素材和结果图已经在仓库里，确认后再删。
+
+   > **GATE｜清理**
+   > - 交给维护者看：要删的每个路径和大小、要保留的东西和理由
+   > - 维护者确认：可以删这些路径
+   > - 确认之前不做：删除任何文件
+
+   删完逐个确认路径已不存在；被登记过的 App 用 `lsregister -u` 去掉登记。`~/Tool-Lab/` 本身保留给下一次试用。
 
 ## 完成标准
 
 - 调研记录九节齐全，路线和课程计划都有维护者确认的日期。
 - `course/research/README.md` 的状态已更新。
+- 实验环境已按「清理」GATE 删除，或明确记录为保留。
 - 已转到写课的工作流，或明确记录为「不做」。
 
 ## 变体

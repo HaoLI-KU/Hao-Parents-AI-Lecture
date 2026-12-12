@@ -1,7 +1,7 @@
 ---
 title: Writing the project's entry point, roadmap and content rules
 summary: Write AGENTS.md, ROADMAP.md and the standards, then open a new conversation to check what Harness actually read.
-zh_hash: de25906953
+zh_hash: 1adb2e780c
 ---
 In Lesson 4 you put the chosen Overleaf Chinese template and the first Word document in separate places. Today you write only the three Markdown files you need right now: the project entry point `AGENTS.md`, the roadmap `ROADMAP.md`, and the content-preservation rules `standards/word-conversion.md`. Markdown files open in any ordinary text editor. A line starting with `#` is a heading, and a line starting with `-` is an item in a list.
 

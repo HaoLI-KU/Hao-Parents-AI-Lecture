@@ -4,7 +4,7 @@
 
 | 我手头有…… | 用这个工作流 | GATE（停下等维护者确认） |
 |---|---|---|
-| 想教一件新工具或新做法，但用什么、怎么装、怎么接 AI 还没定 | [explore-new-tool](explore-new-tool.md) | 路线、课程计划 |
+| 想教一件新工具或新做法，但用什么、怎么装、怎么接 AI 还没定 | [explore-new-tool](explore-new-tool.md) | 路线、课程计划、清理 |
 | 一个新的学习方向，需要一组新讲次 | [new-topic](new-topic.md) | 专题大纲 |
 | 已有专题里要加一讲 | [new-lesson](new-lesson.md) | 讲次计划 |
 | 要改一讲的内容、标题、受众、状态、顺序，或改名、删除 | [revise-lesson](revise-lesson.md) | 改网址、删除 |

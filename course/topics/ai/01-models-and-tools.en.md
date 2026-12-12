@@ -1,7 +1,7 @@
 ---
 title: Two layers of AI, and Codex on your own account
 summary: Tell the interface from the model, sign up for the DeepSeek Platform, create an API key, send a test and check the usage.
-zh_hash: a6ce6601e2
+zh_hash: 20d19d2a91
 ---
 ### 1. Think of AI in two layers
 

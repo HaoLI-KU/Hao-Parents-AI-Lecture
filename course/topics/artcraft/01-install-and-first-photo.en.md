@@ -1,7 +1,7 @@
 ---
 title: Install PhotoCraft and edit your first photo
 summary: Have Harness download, check and install PhotoCraft's command-line tool in one go, put the photo workspace rules in place, then brighten a dark practice photo with one sentence and compare before and after in Preview.
-zh_hash: 3bc2a01ab4
+zh_hash: 80fee25615
 ---
 In this lesson you get two things done: Harness installs the photo tool, and you brighten your first photo with one sentence. This is the only lesson where anything gets installed, so it's best to have a family member next to you. After this, editing photos is just talking to Harness (the DeepSeek Harness AI agent you set up in [Lesson 2 of Getting started with AI](../ai/02-harness-setup.md)).
 

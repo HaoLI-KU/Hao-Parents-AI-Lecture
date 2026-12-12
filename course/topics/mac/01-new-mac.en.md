@@ -1,7 +1,7 @@
 ---
 title: Setting up a new Mac for video calls
 summary: Get online, install Doubao and the everyday apps, check for updates, sign in with your Apple Account and join a video meeting yourself.
-zh_hash: b1fc4f0089
+zh_hash: 1fdf521986
 ---
 This lesson is written for macOS 27.
 

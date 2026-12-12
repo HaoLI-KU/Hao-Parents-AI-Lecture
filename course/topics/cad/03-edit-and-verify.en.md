@@ -1,7 +1,7 @@
 ---
 title: Edit by handle, save a copy and check it
 summary: Use three plain-language messages to plan, execute and check. Harness runs attedit, properties.set, move, erase and saveas; Dad only confirms and checks.
-zh_hash: f84a3cfdc7
+zh_hash: 0f1e5cd99c
 ---
 In this lesson you start changing the drawing. You only need to send three messages: **ask for a plan, approve it, then check the result**. Harness runs the commands. Before it touches anything, it must give you the handles, the current values, the target values and the fidelity check, and then wait until you say "execute".
 

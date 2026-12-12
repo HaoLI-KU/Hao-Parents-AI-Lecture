@@ -1,7 +1,7 @@
 ---
 title: The AI plans the hours, you check and book
 summary: Send back your choices, and the AI lays out an hour-by-hour timeline with plans for rain and running late. You open the key metro changes, check opening times and bookings, and decide about Twin Hills.
-zh_hash: 8c63717407
+zh_hash: 6eccf8c959
 ---
 Round two: you just tell the AI your choices, and it draws up the timetable. Checking and booking are your job. This is the round where it's easiest to mistake an "estimate" for something "confirmed", so be clear which figures you can trust and which you need to open and check yourself.
 

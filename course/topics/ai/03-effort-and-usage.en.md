@@ -1,7 +1,7 @@
 ---
 title: Compare reasoning effort, then read a web page and your calendar
 summary: Compare effort levels on the same question, check the usage on the platform, then practise reading a public web page and reading your Mac's calendar without changing it.
-zh_hash: dfd6db774c
+zh_hash: fac9ba88a0
 ---
 In Lesson 2 you installed Harness, WeChat Input Method and the plugins. In this lesson you'll use **DeepSeek Harness** to practise with models, reasoning effort and usage on the platform. Then you'll practise two kinds of reading: reading a public web page, and reading the Calendar on your Mac without changing anything.
 

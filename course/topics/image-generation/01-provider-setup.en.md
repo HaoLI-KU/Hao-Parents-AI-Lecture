@@ -1,7 +1,7 @@
 ---
 title: Set up Seedream and dsh-image-gen
 summary: Sign up for Volcano Engine Ark, install dsh-image-gen, set up the provider and generate a test image.
-zh_hash: 027f6a9c62
+zh_hash: fcd4cfb39b
 ---
 This lesson does one job: it sets up image generation in DeepSeek Harness, then makes one simple test image to show that it really works. The living-room design and image editing come in the next lesson.
 

@@ -417,6 +417,10 @@ def check_curriculum(topics):
     actual_slugs = [topic["slug"] for topic in topics]
     if listed_slugs != actual_slugs:
         fail("课程地图专题顺序与 topic.md 的 order 不一致")
+    first_optional = next((topic for topic in topics if topic["optional"]), None)
+    for topic in topics:
+        if first_optional and not topic["optional"] and topic["order"] > first_optional["order"]:
+            fail(f"主路径专题 {topic['slug']} 排在按需专题 {first_optional['slug']} 后面；主路径专题的 order 要在所有按需专题前面（见内容规范）")
     for topic in topics:
         for session in topic["sessions"]:
             session_key = session["file"].relative_to(ROOT).as_posix()

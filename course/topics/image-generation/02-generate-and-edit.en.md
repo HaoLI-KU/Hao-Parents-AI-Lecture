@@ -1,7 +1,7 @@
 ---
 title: Practise generating and editing with a made-up living room
 summary: Use a made-up living room to practise generating an image, changing just one thing and comparing soft-furnishing ideas.
-zh_hash: 566e9ee6a7
+zh_hash: df0f436bed
 ---
 This lesson follows on from Lesson 1, "Set up Seedream and dsh-image-gen", so image generation should already be working. Today you'll use a made-up living room to practise composition, edit one part of a picture and try out soft-furnishing ideas. You won't use any real family photos today.
 

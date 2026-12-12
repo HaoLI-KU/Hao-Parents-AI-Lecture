@@ -1,7 +1,7 @@
 ---
 title: Converting a short section of Word and keeping the method
 summary: Convert a short section of Word faithfully into LaTeX, compile it, check it item by item, and write the steps that worked into a Skill.
-zh_hash: 26a25f73cc
+zh_hash: 2f1a8ab59e
 ---
 In Lesson 3 you chose and checked the Overleaf Chinese template. In Lesson 4 you set up the project folders, and in Lesson 5 you wrote the entry point, the roadmap and the content rules. Today you pick one subsection of the Word document on your Mac and go through the first full round: plan → do → compile and check → keep the method. The template already handles Chinese, so this lesson is all about converting this one passage faithfully. You'll widen the scope later.
 

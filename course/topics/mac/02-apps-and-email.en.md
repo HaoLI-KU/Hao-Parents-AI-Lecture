@@ -1,7 +1,7 @@
 ---
 title: Check your apps, set up email and test that it syncs
 summary: Check your apps and that you can join a meeting, add a 126 email account, then test sending and receiving in both directions.
-zh_hash: ef33c6bf91
+zh_hash: bfef5d42cc
 ---
 ### Check your apps and video calls
 

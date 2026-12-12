@@ -7,6 +7,7 @@
 - 内容只按专题组织：`course/topics/<英文slug>/`。新增专题建新文件夹和 `topic.md`；给已有专题加内容就继续加 `NN-slug.md`。不要重建 `course/lessons/`、`course/practices/` 或其它与 topics 平级的课程目录。
 - **工具家族放一个专题**：共用安装方式、命令行、MCP 或工作区规则的一组工具（例如 ArtCraft 的各个 Craft App）合成一个专题：第 1 讲讲共用的基础（是什么、怎么安装和校验、工作区规则、让 AI 调用命令行），之后每个真正用到的工具一讲。某个工具变成一个长期的真实项目，或需要 4 讲以上时，单独成专题（例如 CADCraft 是爸爸的工作任务，所以是独立的「和图纸对话」专题），并在家族专题里链接过去。新工具先按[调研与选路线规范](research.md)定路线，再写课。
 - `topic.md` frontmatter 必填 `title`、`subtitle`、`summary`、`order`；可选 `optional: true`（页面显示「按需」）和 `ai: practice`（专题卡显示「用 AI」）。正文可写一段专题说明。
+- `order` 决定专题在首页、专题总览和路径页里的顺序。属于某人主路径的专题（`optional: false`）排在所有按需专题前面，这样在路径页里紧跟它的前置专题；插入时顺延后面专题的 `order`。
 - 讲次文件名 `NN-slug.md`，编号在同一专题内唯一，只决定顺序。frontmatter 必填 `title`、`audience`（`dad|mom|both`）、`status`（`active|followup|draft`）、`summary`。
 - 页面显示「第 N 讲」，中文页不出现 Lesson 编号（英文页用 *Lesson N*）。
 - 每份中文文件旁边有英文版 `.en.md`，格式和规则见[中译英规范](translation.md)。
@@ -21,6 +22,8 @@
 - 跨讲引用写相对 Markdown 链接，例如 `[下一讲](02-read-a-drawing.md)`、`[上一专题](../ai/01-models-and-tools.md)`；构建器改成网页链接。
 - 素材放 `assets/topics/<slug>/`，课稿用 `../../../assets/topics/...` 引用；构建器只复制被引用的文件，并给非 HTML 素材加 `download`。配图规则见[图片规范](images.md)。
 - 示例用虚构或明确可分享的素材，规则见[隐私规范](privacy.md)。
+- 提示词下面写的预期结果（尺寸、张数、版本号、输出文字）必须来自一次真实运行，不按文档推算。
+- 练习素材（示例照片、示例图纸等）用仓库里已公开的素材制作，放 `assets/topics/<slug>/examples/`，来源写进 `LICENSE-CONTENT.md`。课里教的每条规则都要有一份素材能触发它，例如放一张本来就小的照片来检验「只缩不放」。
 
 ## 提示词
 

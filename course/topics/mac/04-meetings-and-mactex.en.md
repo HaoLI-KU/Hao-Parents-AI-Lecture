@@ -1,7 +1,7 @@
 ---
 title: Scheduling meetings, voice typing with WeChat Input Method, and MacTeX
 summary: Schedule a meeting and add it to the calendar, try voice typing in two situations with WeChat Input Method, and check Chinese typesetting in TeXShop.
-zh_hash: 1a846c9bf8
+zh_hash: 9549df4409
 ---
 Start by finishing anything left over from earlier lessons that you'll need today. Once Tencent Meeting (a video-call app widely used in China), WeChat and your Apple Account all open properly, move on to the practice below.
 

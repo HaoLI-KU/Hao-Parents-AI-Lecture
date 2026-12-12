@@ -1,7 +1,7 @@
 ---
 title: Process a set of photos in one go
 summary: Turn a set of iPhone photos (HEIC) into JPEGs, remove the shooting location and shrink them all in one go. Look first without changing anything, try one photo, then do the whole set, and finally count the files and spot-check a few.
-zh_hash: 088dd27340
+zh_hash: 548509ab23
 ---
 iPhones usually save photos in HEIC format, which some computers and websites can't open. Photos also often record where they were taken, so anyone you send them to can see where you were. In this lesson Harness processes a whole set of photos in one go: it converts them to JPEG, removes the shooting location and shrinks them to a size that suits WeChat.
 

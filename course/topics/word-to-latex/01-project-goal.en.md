@@ -1,7 +1,7 @@
 ---
 title: Setting the goal for Word to LaTeX
 summary: Pin down the original, the expected result, what content must be kept and the long-term workflow goal, and write it up as a one-page project brief.
-zh_hash: 8d187a9783
+zh_hash: 6897e7ff71
 ---
 We've chosen the first project: a Chinese technical document in Word, just over a hundred pages long, to be converted faithfully into LaTeX. In Lesson 3, Dad will pick a layout template from Overleaf, and we'll adapt it into a reusable Chinese template for a book with several chapters. Today we write down what's already settled (the input, the expected result and what we want to learn) in a one-page project brief. The public lesson uses placeholder names only.
 

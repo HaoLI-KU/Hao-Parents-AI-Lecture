@@ -73,9 +73,24 @@ def compute_asset_version():
 ASSET_VERSION = compute_asset_version()
 
 
+UNTRANSLATED_FIELDS = ("order", "audience", "status", "optional", "ai")
+
+
 def source_hash(path):
-    """Fingerprint of a Chinese source file, stored as zh_hash in its .en.md."""
-    return hashlib.sha1(Path(path).read_bytes()).hexdigest()[:10]
+    """Fingerprint of a Chinese source file, stored as zh_hash in its .en.md.
+
+    Frontmatter fields that exist only in the Chinese file (UNTRANSLATED_FIELDS)
+    are left out, so changing them does not mark the English version as stale.
+    """
+    text = Path(path).read_text(encoding="utf-8")
+    match = re.match(r"(?s)^(---\s*\n)(.*?)(\n---)", text)
+    if match:
+        kept = [
+            line for line in match.group(2).split("\n")
+            if not re.match(rf"^({'|'.join(UNTRANSLATED_FIELDS)}):", line)
+        ]
+        text = match.group(1) + "\n".join(kept) + match.group(3) + text[match.end():]
+    return hashlib.sha1(text.encode("utf-8")).hexdigest()[:10]
 
 
 def english_path(path):

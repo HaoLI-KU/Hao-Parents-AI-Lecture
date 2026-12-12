@@ -1,7 +1,7 @@
 ---
 title: Batch registers, cross-drawing checks and delivery
 summary: Ask Harness in plain language to build a read-only register for a set of drawings and list queries across them. Then pick one low-risk drawing, edit it with "plan, execute, check" and deliver it.
-zh_hash: 8e9f94de2a
+zh_hash: bebd1da903
 ---
 Once you can read and edit a single drawing accurately, the time-consuming part is looking at a whole set of drawings together. In this lesson you still only describe the task. Harness processes the whole batch and puts together the register. Your part is to judge the queries it raises, choose which drawing to edit and do the final check.
 

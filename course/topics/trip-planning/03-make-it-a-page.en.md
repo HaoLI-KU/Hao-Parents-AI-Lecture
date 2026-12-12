@@ -1,7 +1,7 @@
 ---
 title: The AI makes the page, you check and save it
 summary: Ask the AI to build a web page with the zine template and hand it back with a KML and an ICS file. You open it, check the cover, the day and the note card, then save all three.
-zh_hash: 81b60616bb
+zh_hash: 8529e529cf
 ---
 Round three: you ask for a web page, the AI renders it with the zine template (a small, magazine-style layout), and you check it, save it and share it. By now the plan itself is settled. The web page just puts it on a single page your family can open.
 

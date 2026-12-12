@@ -1,7 +1,7 @@
 ---
 title: Install CADCraft and its command-line tool, then look at your first drawing
 summary: Install the CADCraft app and cadcraft-cli once, hand the workspace rules to Harness, then read and preview your first fictional drawing with a single plain-language request.
-zh_hash: c5ddc32381
+zh_hash: 90dee63445
 ---
 This lesson starts from scratch. You don't need CADCraft on your Mac already, and you don't need to know how to use Terminal. Once everything is installed, **you just describe the task in plain language and Harness runs the commands underneath** (Harness is the DeepSeek Harness AI agent you set up in [Lesson 2 of Getting started with AI](../ai/02-harness-setup.md)). Your part is to confirm the scope and check the results.
 

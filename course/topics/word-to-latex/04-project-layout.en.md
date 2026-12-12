@@ -1,7 +1,7 @@
 ---
 title: Keeping the template source, the general template and the project apart
 summary: Set up the Technical-Publishing folder, keeping the original template, the working copy and the first Word document apart.
-zh_hash: 6441cf5923
+zh_hash: 22f0af2b73
 ---
 In Lesson 3 you saved two things on your Mac: a copy of the Overleaf template you chose, and a Chinese technical book template that passed its checks. Today you put them into a long-term project structure and give the first Word document a workspace of its own. The real files, paths and Lesson 3 check records stay on Dad's Mac.
 

@@ -1,7 +1,7 @@
 ---
 title: Let Harness read the layers, blocks and text
 summary: Ask Harness in plain language to read the layers, blocks, attributes, text and handles, with every finding traced back to evidence. Harness runs the commands; Dad checks the results.
-zh_hash: 219fc34780
+zh_hash: 0f1a1d14a7
 ---
 In the last lesson you installed the tools and looked at your first drawing. This lesson is about reading it accurately. You tell Harness clearly what you want, and it runs the commands. Your part is to make it show its evidence, and then check that evidence in CADCraft.
 

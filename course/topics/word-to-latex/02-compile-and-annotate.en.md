@@ -1,7 +1,7 @@
 ---
 title: Compiling Chinese LaTeX and annotating the PDF
 summary: Compile a Chinese PDF on your Mac, leave an annotation tied to a spot on the page, change the source, compile again and check the result.
-zh_hash: de653a2245
+zh_hash: 9afb902e99
 ---
 This lesson uses a made-up Chinese LaTeX manual with two chapters. The aim is to go round the whole loop once: open the project, compile it, leave an annotation on the PDF, find the matching place in the source, change it, compile again and check the PDF. Then you can take the same method to your own technical document.
 

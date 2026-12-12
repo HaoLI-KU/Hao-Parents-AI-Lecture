@@ -24,6 +24,16 @@ description: 本地预览网站，按宽度、缩放、键盘和打印检查页�
 6. 改了长课或样式：打印预览一节长课，提示词、表格和清单不被截断。
 7. 改了两种语言之一：用「中文 / EN」切换，确认落在对应页面和步骤。
 
+打不开浏览器窗口时（例如协作工具没有屏幕录制权限），用无界面的 Chrome 截图代替第 1、3、5 步，再逐张看截图：
+
+```sh
+(cd docs && python3 -m http.server 8765 &)
+"/Applications/Google Chrome.app/Contents/MacOS/Google Chrome" --headless=new --hide-scrollbars \
+  --window-size=1280,3000 --screenshot=/tmp/page-1280.png http://localhost:8765/<页面路径>
+```
+
+同一页再用 `--window-size=500,3800` 截一次看窄屏。看完用 `pkill -f "http.server 8765"` 停掉服务器。Tab 键、放大和打印这几项截图看不出来，交回时写明没查。
+
 ## 完成标准
 
 - 以上各项都看过；发现的问题已修，或明确记录为后续处理。
