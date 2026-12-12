@@ -22,9 +22,10 @@
 | [website-style.md](website-style.md) | 语言写法、视觉、设计变量、字体、布局、组件、拾趣页、可达性、打印 |
 | [images.md](images.md) | 四类图片、数量、目录和命名、尺寸、figure 写法、署名 |
 | [privacy.md](privacy.md) | 公开与私有边界、截图遮挡、真人信息和拾趣的确认、本地工作文件 |
+| [research.md](research.md) | 什么时候先调研、证据要求、动手试用、调研记录格式、谁来拍板 |
 | [cad.md](cad.md) | CADCraft 工作流、禁止 GUI 自动化、工作区模板 |
 | [translation.md](translation.md) | 中译英原则、英文文件格式、术语表 |
 
-课程计划文件不在这里：课程地图是 [`course/curriculum.md`](../course/curriculum.md)，长期技能地图是 [`course/skill-map.md`](../course/skill-map.md)。
+课程计划文件不在这里：课程地图是 [`course/curriculum.md`](../course/curriculum.md)，长期技能地图是 [`course/skill-map.md`](../course/skill-map.md)，调研记录在 [`course/research/`](../course/research/README.md)。
 
 本目录里的路径都相对仓库根目录：课程内容在 `course/topics/`，构建器在 `site/`，生成物在 `docs/`。

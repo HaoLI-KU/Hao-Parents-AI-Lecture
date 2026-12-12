@@ -28,6 +28,7 @@
 │   ├── website-style.md       # 语言写法、视觉、组件、可达性、打印
 │   ├── images.md              # 四类图片、目录命名、写法、署名
 │   ├── privacy.md             # 公开与私有边界、真人确认
+│   ├── research.md            # 新工具先调研、试用、定路线
 │   ├── cad.md                 # CADCraft 工作流
 │   └── translation.md         # 中译英原则和术语表
 ├── skills/<name>/SKILL.md     # 技能
@@ -35,6 +36,7 @@
 ├── course/
 │   ├── topics/<slug>/         # topic.md + NN-slug.md，各有 .en.md
 │   ├── gallery/               # 拾趣（中英文）
+│   ├── research/              # 调研记录（只写中文，不生成网页）
 │   ├── curriculum.md          # 课程地图（计划索引）
 │   └── skill-map.md           # 长期技能地图（两人的进度和目标）
 ├── assets/                    # topics/<slug>/、gallery/、site/
@@ -48,7 +50,7 @@
 
 1. **`docs/` 是生成物，不要手改**；改完任何源文件运行 `make all`，0 错误才算完成（[website](guidelines/website.md)）。
 2. **内容只按专题组织**：`course/topics/<slug>/`，不重建 `course/lessons/` 等平级目录；新增或修改讲次时同步课程地图、README「课程一览」、`course/skill-map.md` 和英文版（[content](guidelines/content.md#改内容时要同步的地方)）。
-3. **中英文逐页对应**：每份中文源文件都有 `.en.md`，英文给英文读者写，不逐字直译；中文改了就更新英文并 `make stamp`（[translation](guidelines/translation.md)）。
+3. **中英文逐页对应**：专题、讲次和拾趣的每份中文源文件都有 `.en.md`，英文给英文读者写，不逐字直译；中文改了就更新英文并 `make stamp`（[translation](guidelines/translation.md)）。
 4. **公开仓库，只放可公开的教学资料**：真实家庭媒体、账号、密钥、真实 CAD 图纸留在本机；公开真人信息前必须获得本人确认（[privacy](guidelines/privacy.md)）。
 5. **图片**按四类图片和数量规则；AI 图不得冒充真实界面或结果；不新增 `images/` 目录（[images](guidelines/images.md)）。
 6. **提示词**写清任务、材料或工具、操作范围、预期结果和亲手核对方法（[content](guidelines/content.md#提示词)）。
@@ -56,6 +58,7 @@
 8. **CAD 禁止 GUI 自动化，包括向 AutoCAD 键入命令**；用 CADCraft App + cadcraft-cli 在文件层工作（[cad](guidelines/cad.md)）。
 9. 保留课稿里的快捷键写法（如 `⌘C`）和课页的本节步骤、上一讲/下一讲导航。
 10. 推送 `main` 会公开发布：推送前先跑隐私检查，并先征得维护者同意（[publish](skills/publish/SKILL.md)）。
+11. **新工具先调研再写课**：路线没定时按 [explore-new-tool](workflows/explore-new-tool.md) 调研、试用；路线和课程计划都由维护者确认后才写课稿（[research](guidelines/research.md)）。
 
 ## 常用命令
 

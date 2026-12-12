@@ -38,7 +38,7 @@
 
 ```text
 .
-├── course/        课程内容：专题和讲次（中英文）、拾趣、课程地图、长期技能地图
+├── course/        课程内容：专题和讲次（中英文）、拾趣、课程地图、长期技能地图、调研记录
 ├── assets/        课稿图片、练习示例、拾趣图片、全站插画
 ├── site/          构建器、界面文字、检查脚本、样式和脚本
 ├── docs/          生成的网站，GitHub Pages 从这里发布（不要手改）
@@ -69,9 +69,9 @@ CAD 图纸专题使用外部 CADCraft App 和 CLI；课程默认由父亲用自�
 
 ## 维护文档
 
-- [维护规范](guidelines/README.md)：内容、网站、视觉、图片、隐私、CAD、翻译；以及[怎么学](guidelines/teaching.md)。
+- [维护规范](guidelines/README.md)：内容、网站、视觉、图片、隐私、调研、CAD、翻译；以及[怎么学](guidelines/teaching.md)。
 - [技能](skills/README.md) 和 [工作流](workflows/README.md)：遇到新材料、新专题、新照片或反馈时怎么做。
-- [课程地图](course/curriculum.md) 和 [长期技能地图](course/skill-map.md)。
+- [课程地图](course/curriculum.md)、[长期技能地图](course/skill-map.md) 和[调研记录](course/research/README.md)（新工具为什么选这条路线）。
 - [AGENTS.md](AGENTS.md)：协作工具的入口和硬规则。
 
 ## 许可

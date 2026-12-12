@@ -4,6 +4,8 @@
 
 | 技能 | 做什么 | 遵守 | 被哪些工作流调用 |
 |---|---|---|---|
+| [research-tool](research-tool/SKILL.md) | 调研并动手试用一个新工具，写进调研记录 | research, privacy, cad | explore-new-tool |
+| [decide-route](decide-route/SKILL.md) | 比较候选，定路线和课程计划草案，交维护者确认 | research, content, teaching | explore-new-tool |
 | [write-lesson](write-lesson/SKILL.md) | 写或改一讲课稿 | content, website-style, teaching, privacy | new-topic, new-lesson, revise-lesson, apply-feedback |
 | [write-ai-prompt](write-ai-prompt/SKILL.md) | 写可复制的提示词块 | content, privacy | new-lesson, revise-lesson |
 | [sync-indexes](sync-indexes/SKILL.md) | 同步课程地图、README、技能地图 | content | new-topic, new-lesson, revise-lesson, add-images, record-progress |

@@ -62,7 +62,8 @@ def compute_asset_version():
     digest = hashlib.sha1()
     sources = [ROOT / "site" / name for name in ("style.css", "ui.js", "search.js", "i18n.py")]
     sources.append(ROOT / "README.md")
-    sources.extend(sorted((ROOT / "course").rglob("*.md")))
+    research = ROOT / "course" / "research"
+    sources.extend(path for path in sorted((ROOT / "course").rglob("*.md")) if research not in path.parents)
     for path in sources:
         if path.is_file():
             digest.update(path.read_bytes())

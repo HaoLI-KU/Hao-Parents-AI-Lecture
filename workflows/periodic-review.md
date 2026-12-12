@@ -13,8 +13,9 @@ skills: verify-links, privacy-check, build-and-check, translate-page, visual-rev
 ## 步骤
 
 1. **外部链接**：`verify-links` 逐讲复查；失效的替换，英文版用英文官方页面。
-2. **工具和版本**：核对课稿里写死的版本和界面（例如 CADCraft CLI 版本、macOS 版本号、DeepSeek 模型名和价格页）；变了就转 [revise-lesson](revise-lesson.md)。
-3. **全部 Markdown 人工读一遍**：
+2. **调研记录**：逐条看 `course/research/` 里每份记录的「何时重查」；条件满足的按 [explore-new-tool](explore-new-tool.md) 的「重查已有路线」做。
+3. **工具和版本**：核对课稿里写死的版本和界面（例如 CADCraft CLI 版本、macOS 版本号、DeepSeek 模型名和价格页）；变了就转 [revise-lesson](revise-lesson.md)。
+4. **全部 Markdown 人工读一遍**：
    - 每个专题有 `topic.md` 和 `topic.en.md`，每讲 frontmatter 齐全、编号唯一；
    - `course/curriculum.md` 覆盖每个专题和每一讲，标题、受众、状态与课稿一致；
    - README「课程一览」与 `course/topics/` 一致；
@@ -22,9 +23,9 @@ skills: verify-links, privacy-check, build-and-check, translate-page, visual-rev
    - 规范之间没有互相矛盾或重复的规则（每条规则只在一个文件里）；
    - 技能和工作流仍然和规范一致，没有过时的步骤；
    - 没有 `course/lessons/`、`course/practices/` 或旧课稿残留。
-4. **隐私**：对整个仓库跑一次 `privacy-check`（不只是最近的改动）；确认真实图纸、账号和家庭资料没有进入仓库。
-5. **英文版**：`make check` 没有过期提醒；抽查每个专题一讲，看界面标签是否与当前英文系统一致。
-6. **构建和预览**：`build-and-check` → `visual-review`。
+5. **隐私**：对整个仓库跑一次 `privacy-check`（不只是最近的改动）；确认真实图纸、账号和家庭资料没有进入仓库。
+6. **英文版**：`make check` 没有过期提醒；抽查每个专题一讲，看界面标签是否与当前英文系统一致。
+7. **构建和预览**：`build-and-check` → `visual-review`。
 
 ## 完成标准
 

@@ -215,7 +215,7 @@ def check_english(topics, gallery):
 
 
 DOC_FILES = ("README.md", "AGENTS.md", "LICENSE-CONTENT.md", "assets/README.md")
-DOC_DIRS = ("guidelines", "skills", "workflows")
+DOC_DIRS = ("guidelines", "skills", "workflows", "course/research")
 
 
 def doc_markdown_files():

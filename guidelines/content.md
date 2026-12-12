@@ -5,6 +5,7 @@
 ## 专题和讲次
 
 - 内容只按专题组织：`course/topics/<英文slug>/`。新增专题建新文件夹和 `topic.md`；给已有专题加内容就继续加 `NN-slug.md`。不要重建 `course/lessons/`、`course/practices/` 或其它与 topics 平级的课程目录。
+- **工具家族放一个专题**：共用安装方式、命令行、MCP 或工作区规则的一组工具（例如 ArtCraft 的各个 Craft App）合成一个专题：第 1 讲讲共用的基础（是什么、怎么安装和校验、工作区规则、让 AI 调用命令行），之后每个真正用到的工具一讲。某个工具变成一个长期的真实项目，或需要 4 讲以上时，单独成专题（例如 CADCraft 是爸爸的工作任务，所以是独立的「和图纸对话」专题），并在家族专题里链接过去。新工具先按[调研与选路线规范](research.md)定路线，再写课。
 - `topic.md` frontmatter 必填 `title`、`subtitle`、`summary`、`order`；可选 `optional: true`（页面显示「按需」）和 `ai: practice`（专题卡显示「用 AI」）。正文可写一段专题说明。
 - 讲次文件名 `NN-slug.md`，编号在同一专题内唯一，只决定顺序。frontmatter 必填 `title`、`audience`（`dad|mom|both`）、`status`（`active|followup|draft`）、`summary`。
 - 页面显示「第 N 讲」，中文页不出现 Lesson 编号（英文页用 *Lesson N*）。

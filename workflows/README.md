@@ -4,6 +4,7 @@
 
 | 我手头有…… | 用这个工作流 |
 |---|---|
+| 想教一件新工具或新做法，但用什么、怎么装、怎么接 AI 还没定 | [explore-new-tool](explore-new-tool.md) |
 | 一个新的学习方向，需要一组新讲次 | [new-topic](new-topic.md) |
 | 已有专题里要加一讲 | [new-lesson](new-lesson.md) |
 | 要改一讲的内容、标题、受众、状态、顺序，或改名、删除 | [revise-lesson](revise-lesson.md) |
