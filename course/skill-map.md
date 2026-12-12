@@ -24,6 +24,9 @@
 - [ ] 注册 GitHub，建立私有 `plant-notes` 仓库，用 Harness 克隆、提交和推送，并确认仓库仍显示 Private。
 - [ ] 写 `AGENTS.md` 和 `guide/` 规则，开新会话验证 Harness 按规则只改 `plants.json`。
 - [ ] 用三段 prompt 安排一次家庭出行：说清条件、选候选、核对订位，让 AI 做成手机能看的网页。
+- [ ] 让 Harness 下载并核对 PhotoCraft 命令行，建 `~/Photo-Work/` 和 `AGENTS.md`，用一句话把一张练习照片调亮，在「预览」里对比改前改后。
+- [ ] 用一句话让 AI 裁剪、加中文字、只缩不放，做出一张能发微信的照片，用 `⌘I` 核对尺寸。
+- [ ] 把一组 iPhone 照片一次转成 JPEG、去掉拍摄地点、只缩不放：先只看、再试一张、最后整组，数张数并抽查。
 
 ## 爸爸的 AI 与技术写作
 

@@ -40,6 +40,14 @@
 | 03 | topics/cad/03-edit-and-verify.md | 按 handle 改图，写副本并核对 | 爸爸 | active | CAD 02 | 能用三段自然语言完成「先计划、再执行、后核对」，只改副本并验证 | 修改副本；前后预览；校验记录 | cad-attedit, cad-save-verify, cad-roundtrip | — |
 | 04 | topics/cad/04-batch-and-deliver.md | 批量梳理、跨图核对与交付 | 爸爸 | active | CAD 03 | 能用自然语言让 Harness 批量只读台账、列跨图疑点、选一张修改并交付 | 台账；疑点清单；交付目录 | cad-batch, cad-cross-check, cad-delivery | — |
 
+## 专题：artcraft｜让 AI 帮你修照片
+
+| 讲 | 文件 | 标题 | 受众 | 状态 | 前置 | 学完能做到 | 产出 / 验收 | 覆盖点 | 视觉 |
+|---|---|---|---|---|---|---|---|---|---|
+| 01 | topics/artcraft/01-install-and-first-photo.md | 装好 PhotoCraft，改第一张照片 | 妈妈 | active | AI 02 | 能让 Harness 下载、核对并装好 PhotoCraft 命令行，放好照片工作区规则，用一句话调亮一张照片 | 版本号；两行哈希一致；AGENTS.md 被读到；调亮的新照片，原图未变 | photocraft-install, photo-workspace, photo-brighten | 对照 |
+| 02 | topics/artcraft/02-one-sentence-edits.md | 一句话改照片 | 妈妈 | active | 修照片 01 | 能用一句话让 AI 裁剪、加中文字、只缩不放，做出一张发微信的照片 | 800 × 800 正方形；中文字完整；发微信版本；自己的一张照片 | photo-crop, photo-caption, photo-wechat | 结果图 |
+| 03 | topics/artcraft/03-batch-photos.md | 一组照片一起处理 | 妈妈 | active | 修照片 02 | 能让 AI 先只看再试一张，把一组 iPhone 照片转成 JPEG、去掉拍摄地点、只缩不放 | 张数一致；尺寸表；无拍摄地点；保存的批量做法 | photo-batch, heic-to-jpeg, location-scrub | — |
+
 ## 专题：image-generation｜把想法画出来
 
 | 讲 | 文件 | 标题 | 受众 | 状态 | 前置 | 学完能做到 | 产出 / 验收 | 覆盖点 | 视觉 |
@@ -64,4 +72,5 @@
 ## 待安排
 
 - 配图阶段：按每行 `视觉` 列逐讲补图；第一轮试点已完成：图片生成第 2 讲（3 张效果图）和版本管理第 1 讲（2 张 Git 示意图）。
+- 修照片 01–03：维护者在 Harness 里实测后，可各补 1 张 Harness 对话的真实截图（安装报告、复述规则、批量结果表格）。
 - 不把未制作的图写进学员课稿；图片构想先留在这里。

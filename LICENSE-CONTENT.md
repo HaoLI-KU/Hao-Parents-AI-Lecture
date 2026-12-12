@@ -41,6 +41,7 @@ MIT（代码）和 CC BY 4.0（课程内容）只覆盖作者自己的部分。�
 
 - `assets/site/whiteboard-lineart.svg`：白板画的整理版线稿，由 ChatGPT 生成。
 - `assets/topics/image-generation/screenshots/*.jpg`：课程练习中由图像生成服务生成的虚构房间图。
+- `assets/topics/artcraft/examples/practice-living-room.jpg`、`practice-iphone-photos.zip` 和 `assets/topics/artcraft/screenshots/*.jpg`：用上面的虚构房间图经 PhotoCraft 命令行裁剪、调暗或调亮制作的练习照片和实际结果；练习 HEIC 里的拍摄地点是虚构的。
 
 这些图按生成工具的服务条款使用；图注写明生成工具，不冒充真实照片或真实界面。
 

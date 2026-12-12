@@ -1,0 +1,252 @@
+<!doctype html>
+<html lang="zh-CN" data-page-dir="topics/artcraft/" data-page-path="topics/artcraft/01-install-and-first-photo.html">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>装好 PhotoCraft，改第一张照片 · 爸妈的 Mac 与 AI 课</title>
+<meta name="description" content="让 Harness 一次性下载、核对并装好 PhotoCraft 命令行，放好照片工作区规则，然后用一句话把一张偏暗的练习照片调亮，在「预览」里对比改前改后。">
+<meta name="theme-color" content="#f7f6f2">
+<link rel="alternate" hreflang="zh-CN" href="https://haoli-ku.github.io/Hao-Parents-AI-Lecture/topics/artcraft/01-install-and-first-photo.html">
+<link rel="alternate" hreflang="en-GB" href="https://haoli-ku.github.io/Hao-Parents-AI-Lecture/en/topics/artcraft/01-install-and-first-photo.html">
+<link rel="alternate" hreflang="x-default" href="https://haoli-ku.github.io/Hao-Parents-AI-Lecture/topics/artcraft/01-install-and-first-photo.html">
+<script data-embed-nav>
+(function () {
+  var site = "https://haoli-ku.github.io/Hao-Parents-AI-Lecture/";
+  var dir = "topics/artcraft/";
+  var embedded = false;
+  try { embedded = window.top !== window.self; } catch (error) { embedded = true; }
+  if (!embedded) return;
+  var base = document.createElement("base");
+  base.href = site + dir;
+  document.head.appendChild(base);
+  document.addEventListener("click", function (event) {
+    if (event.button !== 0 || event.defaultPrevented || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+    var link = event.target && event.target.closest ? event.target.closest("a[href]") : null;
+    if (!link || link.hasAttribute("download")) return;
+    if (link.target && link.target !== "_self") return;
+    var href = link.getAttribute("href");
+    if (!href || href.charAt(0) === "#" || /^(?:[a-z][a-z0-9+.-]*:|\/\/)/i.test(href)) return;
+    event.preventDefault();
+    window.location.assign(new URL(href, site + dir).href);
+  }, true);
+})();
+</script>
+<script>window.courseStrings = {"menu_open": "打开导航菜单", "menu_close": "关闭导航菜单", "copy": "复制", "copied": "已复制", "copy_failed": "请手动选择", "status_draft": "草稿", "status_followup": "后续课", "topic": "专题", "lesson_n": "第 {n} 讲", "sections_found": "找到 {n} 个段落", "search_index_missing": "搜索索引没有加载，请刷新页面。", "search_type": "输入关键词开始搜索。", "search_none": "没有找到相关内容。"};</script>
+<link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../assets/style.css?v=5878fa00f6">
+</head>
+<body class="page-session route-mom">
+<a class="skip-link" href="#main">跳到正文</a>
+<header class="site-header" data-site-header>
+<div class="wrap header-inner">
+<a class="brand" href="../../index.html"><span class="brand-mark" aria-hidden="true">AI</span><span class="brand-text"><span class="brand-name">爸妈的 AI 课</span><span class="brand-role">家庭课程</span></span></a>
+<nav class="site-nav" id="siteNav" aria-label="主导航"><a href="../../index.html">首页</a><a href="../../topics/index.html" class="is-active" aria-current="true">专题</a><a href="../../dad/index.html">爸爸</a><a href="../../mom/index.html">妈妈</a><a href="../../gallery/index.html">拾趣</a></nav>
+<form class="header-search" action="../../search.html" method="get" role="search">
+<label class="sr-only" for="header-q">搜索课程</label>
+<input id="header-q" name="q" type="search" placeholder="搜索课程" autocomplete="off">
+<button type="submit">搜索</button>
+</form>
+<nav class="lang-switch" aria-label="语言"><a href="../../topics/artcraft/01-install-and-first-photo.html" hreflang="zh-CN" lang="zh-CN" title="中文" aria-current="true">中文</a><a href="../../en/topics/artcraft/01-install-and-first-photo.html" hreflang="en-GB" lang="en-GB" title="English">EN</a></nav>
+<button class="menu-toggle" type="button" aria-label="打开导航菜单" aria-expanded="false" aria-controls="siteNav"><span class="menu-icon" aria-hidden="true"></span></button>
+</div>
+</header>
+<main id="main"><article class="lesson-page route-mom"><div class="wrap">
+<nav class="breadcrumb" aria-label="面包屑"><a href="../../index.html">首页</a><span aria-hidden="true">/</span><a href="../index.html">专题</a><span aria-hidden="true">/</span><a href="index.html">让 AI 帮你修照片</a><span aria-hidden="true">/</span><span>第 1 讲</span></nav>
+<header class="lesson-hero">
+<p class="eyebrow">专题 · 让 AI 帮你修照片 · 第 1 讲 · 妈妈</p>
+<h1>装好 PhotoCraft，改第一张照片</h1>
+<p class="lesson-summary">让 Harness 一次性下载、核对并装好 PhotoCraft 命令行，放好照片工作区规则，然后用一句话把一张偏暗的练习照片调亮，在「预览」里对比改前改后。</p>
+</header>
+<div class="lesson-layout">
+<aside class="toc" aria-label="本节步骤"><p class="toc-title">本节步骤</p><nav class="toc-nav"><a href="#step-1"><span class="toc-num">01</span><span>建照片工作区</span></a><a href="#step-2"><span class="toc-num">02</span><span>让 Harness 装好 PhotoCraft 命令行</span></a><a href="#step-3"><span class="toc-num">03</span><span>放好工作区规则</span></a><a href="#step-4"><span class="toc-num">04</span><span>放进第一张练习照片</span></a><a href="#step-5"><span class="toc-num">05</span><span>一句话把它调亮</span></a><a href="#step-6"><span class="toc-num">06</span><span>不满意就直接说</span></a><a href="#step-7"><span class="toc-num">07</span><span>安装出问题时先查这几件事</span></a><a href="#step-8"><span class="toc-num">08</span><span>检查清单</span></a></nav></aside>
+<div class="lesson-body" id="session"><p>这一讲做成两件事：让 Harness 把修图工具装好，再用一句话把第一张照片调亮。只有这一讲要装东西，最好请家人在旁边；以后改照片都只是和 Harness 说话。</p>
+<p>先认识几个名字：</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>名字</th>
+<th>是什么</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>ArtCraft</td>
+<td>一组免费、开源创作工具的总称，PhotoCraft 是其中之一</td>
+</tr>
+<tr>
+<td>PhotoCraft</td>
+<td>修图工具，功能类似 Photoshop</td>
+</tr>
+<tr>
+<td><code>photocraft-cli</code></td>
+<td>没有窗口的 PhotoCraft。Harness 用它改照片，你不需要打开它</td>
+</tr>
+<tr>
+<td>预览</td>
+<td>Mac 自带的看图应用，用来看改好的照片</td>
+</tr>
+</tbody>
+</table></div>
+<p>课稿里的命令块是「Harness 实际做了什么」的备查记录，不需要你自己输入。PhotoCraft 还是早期版本，所以我们<strong>只改照片副本，原图永远不动</strong>。</p>
+<h2 id="step-1">1. 建照片工作区</h2>
+<p>打开 Harness，新开一个会话，把下面这段发给它：</p>
+<div class="prompt"><div class="prompt-head"><span class="prompt-label">提示词</span><button class="prompt-copy" type="button" aria-label="复制提示词">复制</button></div><pre><code class="language-text">请在我的个人文件夹里建一个照片工作区 ~/Photo-Work/，里面建 tools、originals、output 三个文件夹，再在 tools 里建 recipes 文件夹。
+只建文件夹，不要动其他文件。做完列出 ~/Photo-Work/ 里有什么。
+</code></pre></div>
+<p>它应该列出这几个文件夹：</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>文件夹</th>
+<th>放什么</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>originals/</code></td>
+<td>放进来要改的照片，只读，不覆盖</td>
+</tr>
+<tr>
+<td><code>output/</code></td>
+<td>改好的照片</td>
+</tr>
+<tr>
+<td><code>tools/</code></td>
+<td>PhotoCraft 命令行</td>
+</tr>
+<tr>
+<td><code>tools/recipes/</code></td>
+<td>一组照片的批量做法（第 3 讲用）</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="step-2">2. 让 Harness 装好 PhotoCraft 命令行</h2>
+<p><strong>新开一个 Harness 会话，工作区选 <code>~/Photo-Work</code></strong>，发这段：</p>
+<div class="prompt"><div class="prompt-head"><span class="prompt-label">提示词</span><button class="prompt-copy" type="button" aria-label="复制提示词">复制</button></div><pre><code class="language-text">请帮我安装 PhotoCraft 的命令行版本 photocraft-cli，不要装 PhotoCraft App。
+1. 在 https://github.com/storytold/photocraft/releases/latest 找到最新版本，用 curl 把 macOS 命令行包（文件名像 photocraft-cli-&lt;版本&gt;-macos-universal.zip）和 SHA256SUMS.txt 下载到 ~/Downloads。如果这两个文件已经在 ~/Downloads 里，就不要再下载。
+2. 用 shasum -a 256 算 zip 的哈希，和 SHA256SUMS.txt 里对应那一行比较；不一致就停下来告诉我，不要继续。
+3. 解压到 ~/Photo-Work/tools/，保留里面的许可文件。
+4. 建一个包装脚本 ~/Photo-Work/tools/photocraft：用 exec 调用刚解压出来的 photocraft-cli，参数原样传过去；加上可执行权限。
+5. 运行 tools/photocraft --version。如果 macOS 说无法打开或已损坏，只对这一个 photocraft-cli 文件去掉隔离标记（xattr -d com.apple.quarantine），再试一次。
+只改 ~/Photo-Work/tools/ 和 ~/Downloads 里的这两个文件，不要改别的地方。
+做完告诉我：版本号、两行哈希是否完全一样、tools 里有哪些文件。
+</code></pre></div>
+<p>亲手核对：</p>
+<ul>
+<li>它报告的两行哈希<strong>完全一样</strong>；</li>
+<li>版本号像 <code>photocraft-cli 0.24.6 (3d66f4ef4, 2026-12-10)</code>，有更新的版本时数字会更大；</li>
+<li><code>tools/</code> 里有 <code>photocraft</code> 和一个 <code>photocraft-cli-…-macos-universal</code> 文件夹。</li>
+</ul>
+<p>命令行包约 143 MB，要从 GitHub 下载。国内下载很慢或失败时，请家人在能顺利访问 GitHub 的地方下好 zip 和 <code>SHA256SUMS.txt</code>，用微信电脑版发过来，存到「下载」；然后把上面这段原样再发一次，它会跳过下载，照样核对哈希。</p>
+<p>Harness 会运行类似下面的命令（备查，版本号以实际为准）：</p>
+<pre><code class="language-sh">cd ~/Downloads
+curl -LO https://github.com/storytold/photocraft/releases/download/v0.24.6/photocraft-cli-0.24.6-macos-universal.zip
+curl -LO https://github.com/storytold/photocraft/releases/download/v0.24.6/SHA256SUMS.txt
+shasum -a 256 photocraft-cli-0.24.6-macos-universal.zip
+grep photocraft-cli-0.24.6-macos-universal.zip SHA256SUMS.txt
+ditto -x -k photocraft-cli-0.24.6-macos-universal.zip ~/Photo-Work/tools/
+cat &gt; ~/Photo-Work/tools/photocraft &lt;&lt;'SH'
+#!/bin/sh
+exec &quot;$HOME/Photo-Work/tools/photocraft-cli-0.24.6-macos-universal/photocraft-cli&quot; &quot;$@&quot;
+SH
+chmod +x ~/Photo-Work/tools/photocraft
+~/Photo-Work/tools/photocraft --version
+</code></pre>
+<h2 id="step-3">3. 放好工作区规则</h2>
+<p>点这个链接下载课程模板：<a href="../../assets/topics/artcraft/examples/Photo-Work-AGENTS.md" download>Photo-Work-AGENTS.md</a>，它会出现在「下载」里。然后在同一个会话里说：</p>
+<div class="prompt"><div class="prompt-head"><span class="prompt-label">提示词</span><button class="prompt-copy" type="button" aria-label="复制提示词">复制</button></div><pre><code class="language-text">请把 ~/Downloads/Photo-Work-AGENTS.md 复制到 ~/Photo-Work/AGENTS.md。只复制这一个文件。
+</code></pre></div>
+<p>这份规则写着：<code>originals/</code> 只读，改好的照片只放 <code>output/</code>，缩小只缩不放，存照片时去掉拍摄地点，做完在「预览」里打开给你看，不上传照片。</p>
+<p>然后<strong>再新开一个会话，工作区选 <code>~/Photo-Work</code></strong>，发：</p>
+<div class="prompt"><div class="prompt-head"><span class="prompt-label">提示词</span><button class="prompt-copy" type="button" aria-label="复制提示词">复制</button></div><pre><code class="language-text">请先读当前工作区的 AGENTS.md，用自己的话告诉我：哪个文件夹不能动、改好的照片放哪里、缩小照片有什么规矩、做完要给我看什么。
+然后运行 tools/photocraft --version。不要修改任何文件。
+</code></pre></div>
+<p>它复述的内容应该和上面那段一致。如果它说没有找到 AGENTS.md，先确认这个会话的工作区是 <code>~/Photo-Work</code>，再试一次。</p>
+<h2 id="step-4">4. 放进第一张练习照片</h2>
+<p>下载课程的练习照片：<a href="../../assets/topics/artcraft/examples/practice-living-room.jpg" download>practice-living-room.jpg</a>。这是一张故意调暗的客厅图（原图由 AI 生成，不是真实照片），宽 1200、高 800 像素。</p>
+<p>在 Harness 里说：</p>
+<div class="prompt"><div class="prompt-head"><span class="prompt-label">提示词</span><button class="prompt-copy" type="button" aria-label="复制提示词">复制</button></div><pre><code class="language-text">请把 ~/Downloads/practice-living-room.jpg 复制到 originals/（复制，不是移动），然后告诉我它的宽和高。
+</code></pre></div>
+<p>它应该报告 <strong>1200 × 800</strong>。</p>
+<h2 id="step-5">5. 一句话把它调亮</h2>
+<div class="prompt"><div class="prompt-head"><span class="prompt-label">提示词</span><button class="prompt-copy" type="button" aria-label="复制提示词">复制</button></div><pre><code class="language-text">请把 originals/practice-living-room.jpg 调亮一点，颜色自然一点，存成 JPEG 放到 output/。
+按 AGENTS.md 的规则做。做完告诉我新文件在哪、做了什么，然后在「预览」里把原图和新照片一起打开。
+</code></pre></div>
+<p>「预览」会打开两张照片。亲手核对：</p>
+<ol>
+<li>新照片明显比原图亮，颜色没有发黄、发灰；</li>
+<li>新照片在 <code>output/</code> 里，文件名里有「调亮」之类的说明；</li>
+<li>原图还是暗的：Harness 只读了它，没有改。</li>
+</ol>
+<figure>
+  <img src="../../assets/topics/artcraft/screenshots/01-before-after.jpg"
+       alt="两张同一个客厅的照片并排：左边偏暗，右边更亮，墙面和沙发的颜色更清楚"
+       width="1816" height="600" loading="lazy">
+  <figcaption>左边是练习照片，右边是 PhotoCraft 命令行调亮后的实际结果（亮度 +45、对比度 +10、自然饱和度 +10）。练习照片由 AI 生成的客厅图调暗而来。</figcaption>
+</figure>
+
+<h2 id="step-6">6. 不满意就直接说</h2>
+<p>看着不对，就把你看到的说出来，例如：</p>
+<ul>
+<li>「还是有点暗，再亮一点。」</li>
+<li>「太亮了，窗外都发白了，退回去一点。」</li>
+<li>「颜色有点黄，自然一点。」</li>
+</ul>
+<p>它会再做一张新照片，不会覆盖刚才那张，你可以在「预览」里对比哪张更好。改照片不需要懂「亮度」「对比度」这些词，说你眼睛看到的就行。</p>
+<h2 id="step-7">7. 安装出问题时先查这几件事</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>现象</th>
+<th>先这样做</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>下载很慢或失败</td>
+<td>请家人下好 zip 和 <code>SHA256SUMS.txt</code> 发过来，放进「下载」，再发一次第 2 步的提示词</td>
+</tr>
+<tr>
+<td>哈希不一致</td>
+<td>文件没下完整或下错了；删掉重新下载，不要跳过核对</td>
+</tr>
+<tr>
+<td>提示「无法打开」或「已损坏」</td>
+<td>让 Harness 只对 <code>photocraft-cli</code> 去掉隔离标记，见第 2 步第 5 条</td>
+</tr>
+<tr>
+<td>Harness 说找不到 <code>tools/photocraft</code></td>
+<td>先确认会话的工作区是 <code>~/Photo-Work</code>，再让它报告 <code>tools/</code> 里有什么</td>
+</tr>
+<tr>
+<td>Harness 没按规则做（例如改了原图、没打开「预览」）</td>
+<td>新开会话、工作区选 <code>~/Photo-Work</code>，先让它复述 AGENTS.md 再做</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="step-8">检查清单</h2>
+<ul>
+<li class="task"><span class="task-box" aria-hidden="true"></span><span class="task-text"><code>~/Photo-Work/</code> 里有 <code>tools</code>、<code>originals</code>、<code>output</code> 三个文件夹。</span></li>
+<li class="task"><span class="task-box" aria-hidden="true"></span><span class="task-text">两行哈希完全一样；<code>tools/photocraft --version</code> 能显示版本号。</span></li>
+<li class="task"><span class="task-box" aria-hidden="true"></span><span class="task-text"><code>~/Photo-Work/AGENTS.md</code> 已放好，新会话能复述规则。</span></li>
+<li class="task"><span class="task-box" aria-hidden="true"></span><span class="task-text">练习照片在 <code>originals/</code> 里，尺寸是 1200 × 800。</span></li>
+<li class="task"><span class="task-box" aria-hidden="true"></span><span class="task-text">我只说了一句话，就在「预览」里看到了调亮前后的两张照片。</span></li>
+<li class="task"><span class="task-box" aria-hidden="true"></span><span class="task-text">原图没有变。</span></li>
+</ul>
+<p>下一讲：<a href="../../topics/artcraft/02-one-sentence-edits.html">一句话改照片</a>。</p>
+<p>备查：<a href="https://getartcraft.com/apps/photocraft" target="_blank" rel="noopener">PhotoCraft 官网</a> · <a href="https://github.com/storytold/photocraft/releases/latest" target="_blank" rel="noopener">最新版本</a> · <a href="https://github.com/storytold/photocraft" target="_blank" rel="noopener">GitHub 仓库</a></p></div>
+</div>
+<nav class="lesson-pager" aria-label="讲次导航">
+<span class="pager-link is-empty" aria-hidden="true"></span>
+<a class="pager-link pager-home" href="index.html"><span class="pager-label">专题</span><span class="pager-title">返回让 AI 帮你修照片</span></a>
+<a class="pager-link" href="02-one-sentence-edits.html"><span class="pager-label">下一讲</span><span class="pager-title">第 2 讲 · 一句话改照片</span></a>
+</nav>
+</div></article></main>
+<footer class="site-footer"><div class="wrap footer-inner">
+<div class="footer-brand"><span class="brand-mark" aria-hidden="true">AI</span><span><strong>爸妈的 Mac 与 AI 课</strong><small>家庭课程 · 持续更新</small></span></div>
+<nav class="footer-nav" aria-label="页脚导航"><a href="../../index.html">首页</a><a href="../../topics/index.html">专题</a><a href="../../dad/index.html">爸爸</a><a href="../../mom/index.html">妈妈</a><a href="../../gallery/index.html">拾趣</a><a href="../../search.html">搜索</a><a href="https://haoli-ku.github.io/Hao-Parents-AI-Lecture/topics/artcraft/01-install-and-first-photo.html" target="_blank" rel="noopener">在浏览器打开</a></nav>
+<p class="footer-copy" lang="zh-CN">© 2026 Hao Li · <a href="mailto:hli@sdu.dk">hli@sdu.dk</a> · 内容 <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a> · 代码 <a href="https://github.com/HaoLI-KU/Hao-Parents-AI-Lecture/blob/main/LICENSE" target="_blank" rel="noopener">MIT</a></p>
+</div></footer>
+<script defer src="../../assets/ui.js?v=5878fa00f6"></script>
+</body>
+</html>

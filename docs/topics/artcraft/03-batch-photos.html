@@ -1,0 +1,159 @@
+<!doctype html>
+<html lang="zh-CN" data-page-dir="topics/artcraft/" data-page-path="topics/artcraft/03-batch-photos.html">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>一组照片一起处理 · 爸妈的 Mac 与 AI 课</title>
+<meta name="description" content="把一组 iPhone 照片（HEIC）一次转成 JPEG、去掉拍摄地点、统一缩小：先只看不改，再试一张，然后处理整组，最后数张数、抽几张核对。">
+<meta name="theme-color" content="#f7f6f2">
+<link rel="alternate" hreflang="zh-CN" href="https://haoli-ku.github.io/Hao-Parents-AI-Lecture/topics/artcraft/03-batch-photos.html">
+<link rel="alternate" hreflang="en-GB" href="https://haoli-ku.github.io/Hao-Parents-AI-Lecture/en/topics/artcraft/03-batch-photos.html">
+<link rel="alternate" hreflang="x-default" href="https://haoli-ku.github.io/Hao-Parents-AI-Lecture/topics/artcraft/03-batch-photos.html">
+<script data-embed-nav>
+(function () {
+  var site = "https://haoli-ku.github.io/Hao-Parents-AI-Lecture/";
+  var dir = "topics/artcraft/";
+  var embedded = false;
+  try { embedded = window.top !== window.self; } catch (error) { embedded = true; }
+  if (!embedded) return;
+  var base = document.createElement("base");
+  base.href = site + dir;
+  document.head.appendChild(base);
+  document.addEventListener("click", function (event) {
+    if (event.button !== 0 || event.defaultPrevented || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+    var link = event.target && event.target.closest ? event.target.closest("a[href]") : null;
+    if (!link || link.hasAttribute("download")) return;
+    if (link.target && link.target !== "_self") return;
+    var href = link.getAttribute("href");
+    if (!href || href.charAt(0) === "#" || /^(?:[a-z][a-z0-9+.-]*:|\/\/)/i.test(href)) return;
+    event.preventDefault();
+    window.location.assign(new URL(href, site + dir).href);
+  }, true);
+})();
+</script>
+<script>window.courseStrings = {"menu_open": "打开导航菜单", "menu_close": "关闭导航菜单", "copy": "复制", "copied": "已复制", "copy_failed": "请手动选择", "status_draft": "草稿", "status_followup": "后续课", "topic": "专题", "lesson_n": "第 {n} 讲", "sections_found": "找到 {n} 个段落", "search_index_missing": "搜索索引没有加载，请刷新页面。", "search_type": "输入关键词开始搜索。", "search_none": "没有找到相关内容。"};</script>
+<link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../assets/style.css?v=5878fa00f6">
+</head>
+<body class="page-session route-mom">
+<a class="skip-link" href="#main">跳到正文</a>
+<header class="site-header" data-site-header>
+<div class="wrap header-inner">
+<a class="brand" href="../../index.html"><span class="brand-mark" aria-hidden="true">AI</span><span class="brand-text"><span class="brand-name">爸妈的 AI 课</span><span class="brand-role">家庭课程</span></span></a>
+<nav class="site-nav" id="siteNav" aria-label="主导航"><a href="../../index.html">首页</a><a href="../../topics/index.html" class="is-active" aria-current="true">专题</a><a href="../../dad/index.html">爸爸</a><a href="../../mom/index.html">妈妈</a><a href="../../gallery/index.html">拾趣</a></nav>
+<form class="header-search" action="../../search.html" method="get" role="search">
+<label class="sr-only" for="header-q">搜索课程</label>
+<input id="header-q" name="q" type="search" placeholder="搜索课程" autocomplete="off">
+<button type="submit">搜索</button>
+</form>
+<nav class="lang-switch" aria-label="语言"><a href="../../topics/artcraft/03-batch-photos.html" hreflang="zh-CN" lang="zh-CN" title="中文" aria-current="true">中文</a><a href="../../en/topics/artcraft/03-batch-photos.html" hreflang="en-GB" lang="en-GB" title="English">EN</a></nav>
+<button class="menu-toggle" type="button" aria-label="打开导航菜单" aria-expanded="false" aria-controls="siteNav"><span class="menu-icon" aria-hidden="true"></span></button>
+</div>
+</header>
+<main id="main"><article class="lesson-page route-mom"><div class="wrap">
+<nav class="breadcrumb" aria-label="面包屑"><a href="../../index.html">首页</a><span aria-hidden="true">/</span><a href="../index.html">专题</a><span aria-hidden="true">/</span><a href="index.html">让 AI 帮你修照片</a><span aria-hidden="true">/</span><span>第 3 讲</span></nav>
+<header class="lesson-hero">
+<p class="eyebrow">专题 · 让 AI 帮你修照片 · 第 3 讲 · 妈妈</p>
+<h1>一组照片一起处理</h1>
+<p class="lesson-summary">把一组 iPhone 照片（HEIC）一次转成 JPEG、去掉拍摄地点、统一缩小：先只看不改，再试一张，然后处理整组，最后数张数、抽几张核对。</p>
+</header>
+<div class="lesson-layout">
+<aside class="toc" aria-label="本节步骤"><p class="toc-title">本节步骤</p><nav class="toc-nav"><a href="#step-1"><span class="toc-num">01</span><span>放进一组练习照片</span></a><a href="#step-2"><span class="toc-num">02</span><span>先只看不改</span></a><a href="#step-3"><span class="toc-num">03</span><span>写好做法，先试一张</span></a><a href="#step-4"><span class="toc-num">04</span><span>处理整组</span></a><a href="#step-5"><span class="toc-num">05</span><span>自己核对</span></a><a href="#step-6"><span class="toc-num">06</span><span>下次直接用这个做法</span></a><a href="#step-7"><span class="toc-num">07</span><span>检查清单</span></a></nav></aside>
+<div class="lesson-body" id="session"><p>iPhone 拍的照片通常是 HEIC 格式，有些电脑和网站打不开；照片里还常常记着拍摄地点，发出去别人就能看到你在哪里拍的。这一讲让 Harness 把一组照片一次处理好：转成 JPEG、去掉拍摄地点、缩小到适合发微信。</p>
+<p>做法和上一讲一样是说话，只是对象从一张变成一组。规矩是<strong>先只看不改，再试一张，最后整组</strong>。</p>
+<h2 id="step-1">1. 放进一组练习照片</h2>
+<p>下载课程的练习照片包：<a href="../../assets/topics/artcraft/examples/practice-iphone-photos.zip" download>practice-iphone-photos.zip</a>。里面有 3 张 HEIC 照片：两张 2400 × 1600，一张 1200 × 1200。照片由 AI 生成的客厅图制作，里面写了一个虚构的拍摄地点（上海一处公园附近），用来练习去掉定位。</p>
+<p><strong>新开 Harness 会话，工作区选 <code>~/Photo-Work</code></strong>，发：</p>
+<div class="prompt"><div class="prompt-head"><span class="prompt-label">提示词</span><button class="prompt-copy" type="button" aria-label="复制提示词">复制</button></div><pre><code class="language-text">「下载」里有 practice-iphone-photos（可能是 zip，也可能已经被解压成文件夹）。
+请把里面的照片复制到 originals/iphone-练习/（复制，不是移动；是 zip 就先解压）。
+做完告诉我放进去了几张。
+</code></pre></div>
+<p>它应该报告 <strong>3 张</strong>。</p>
+<h2 id="step-2">2. 先只看不改</h2>
+<div class="prompt"><div class="prompt-head"><span class="prompt-label">提示词</span><button class="prompt-copy" type="button" aria-label="复制提示词">复制</button></div><pre><code class="language-text">请只读 originals/iphone-练习/ 里的照片，不要改任何东西。
+用表格告诉我每张的文件名、格式、宽和高，以及有没有拍摄地点（用 mdimport 和 mdls 查）。
+</code></pre></div>
+<p>它的表格应该显示：3 张都是 HEIC；IMG_0101 和 IMG_0102 是 2400 × 1600，IMG_0103 是 1200 × 1200；3 张都有拍摄地点（纬度 31.08 左右）。</p>
+<p>先看清楚再动手，就知道接下来哪些要缩小、哪些不用。</p>
+<h2 id="step-3">3. 写好做法，先试一张</h2>
+<div class="prompt"><div class="prompt-head"><span class="prompt-label">提示词</span><button class="prompt-copy" type="button" aria-label="复制提示词">复制</button></div><pre><code class="language-text">请为「发微信」写一个批量做法，存到 tools/recipes/微信.json：
+转成 JPEG；长边超过 1600 像素的按比例缩到 1600，本来就小的不放大；去掉拍摄地点等信息。
+先只用它处理 IMG_0101 这一张，结果放到 output/iphone-练习-微信/，在「预览」里打开给我看，并告诉我尺寸。
+</code></pre></div>
+<p>亲手核对：照片在「预览」里正常打开，没有转方向；按 <code>⌘I（Command + I）</code> 看尺寸是 <strong>1600 × 1067</strong>。</p>
+<p>试的这一张没问题，再往下做。有问题就照实说，让它改做法再试。</p>
+<h2 id="step-4">4. 处理整组</h2>
+<div class="prompt"><div class="prompt-head"><span class="prompt-label">提示词</span><button class="prompt-copy" type="button" aria-label="复制提示词">复制</button></div><pre><code class="language-text">做法没问题。请用 tools/recipes/微信.json 处理 originals/iphone-练习/ 里的全部照片，结果放到 output/iphone-练习-微信/。
+记住只缩不放：比 1600 小的照片只转格式、去定位，不放大。
+做完用表格告诉我：每张的新文件名和尺寸、有没有拍摄地点；进来几张、出来几张。然后打开输出文件夹。
+</code></pre></div>
+<p>它的表格应该是：</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>照片</th>
+<th>新尺寸</th>
+<th>拍摄地点</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>IMG_0101.jpg</td>
+<td>1600 × 1067</td>
+<td>无</td>
+</tr>
+<tr>
+<td>IMG_0102.jpg</td>
+<td>1600 × 1067</td>
+<td>无</td>
+</tr>
+<tr>
+<td>IMG_0103.jpg</td>
+<td>1200 × 1200（没放大）</td>
+<td>无</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="step-5">5. 自己核对</h2>
+<ol>
+<li>在打开的输出文件夹里数一数：<strong>3 个 JPEG</strong>，和放进去的一样多。</li>
+<li>随便挑一两张双击，在「预览」里看：方向对、颜色正常，没有模糊。</li>
+<li>按 <code>⌘I</code> 看尺寸，和它表格里的一致。</li>
+<li>看一眼 <code>originals/iphone-练习/</code>：还是原来那 3 张 HEIC，一张没少。</li>
+</ol>
+<p>张数对不上、哪张打不开、或者它说「做好了」却拿不出表格，就把看到的情况告诉它，让它查。</p>
+<h2 id="step-6">6. 下次直接用这个做法</h2>
+<p>做法已经存在 <code>tools/recipes/微信.json</code> 里，以后处理自己的照片就简单了：</p>
+<ol>
+<li>在 iPhone 上选好一组照片，用「隔空投送」发到这台 Mac；照片会出现在「下载」里。</li>
+<li>在 Harness 里说：</li>
+</ol>
+<div class="prompt"><div class="prompt-head"><span class="prompt-label">提示词</span><button class="prompt-copy" type="button" aria-label="复制提示词">复制</button></div><pre><code class="language-text">请把「下载」里刚收到的 iPhone 照片复制到 originals/&lt;今天的日期&gt;/，
+然后用 tools/recipes/微信.json 处理，结果放到 output/&lt;今天的日期&gt;-微信/。
+先告诉我有几张、各多大，再动手；做完报告张数，并打开输出文件夹。
+</code></pre></div>
+<p>把 <code>&lt;今天的日期&gt;</code> 换成真实日期，例如 <code>2026-12-26</code>。处理好的 JPEG 可以直接发微信；自己的照片只留在这台 Mac 上。</p>
+<h2 id="step-7">检查清单</h2>
+<ul>
+<li class="task"><span class="task-box" aria-hidden="true"></span><span class="task-text">3 张练习照片在 <code>originals/iphone-练习/</code> 里，先只看不改，表格里看到了它们有拍摄地点。</span></li>
+<li class="task"><span class="task-box" aria-hidden="true"></span><span class="task-text">试了一张，尺寸是 1600 × 1067，方向正常。</span></li>
+<li class="task"><span class="task-box" aria-hidden="true"></span><span class="task-text">整组处理后是 3 个 JPEG，小的那张没有放大，3 张都没有拍摄地点。</span></li>
+<li class="task"><span class="task-box" aria-hidden="true"></span><span class="task-text">原来的 3 张 HEIC 没有变。</span></li>
+<li class="task"><span class="task-box" aria-hidden="true"></span><span class="task-text"><code>tools/recipes/微信.json</code> 已经存好，我知道下次怎么用。</span></li>
+</ul>
+<p>上一讲：<a href="../../topics/artcraft/02-one-sentence-edits.html">一句话改照片</a>。</p></div>
+</div>
+<nav class="lesson-pager" aria-label="讲次导航">
+<a class="pager-link" href="02-one-sentence-edits.html"><span class="pager-label">上一讲</span><span class="pager-title">第 2 讲 · 一句话改照片</span></a>
+<a class="pager-link pager-home" href="index.html"><span class="pager-label">专题</span><span class="pager-title">返回让 AI 帮你修照片</span></a>
+<span class="pager-link is-empty" aria-hidden="true"></span>
+</nav>
+</div></article></main>
+<footer class="site-footer"><div class="wrap footer-inner">
+<div class="footer-brand"><span class="brand-mark" aria-hidden="true">AI</span><span><strong>爸妈的 Mac 与 AI 课</strong><small>家庭课程 · 持续更新</small></span></div>
+<nav class="footer-nav" aria-label="页脚导航"><a href="../../index.html">首页</a><a href="../../topics/index.html">专题</a><a href="../../dad/index.html">爸爸</a><a href="../../mom/index.html">妈妈</a><a href="../../gallery/index.html">拾趣</a><a href="../../search.html">搜索</a><a href="https://haoli-ku.github.io/Hao-Parents-AI-Lecture/topics/artcraft/03-batch-photos.html" target="_blank" rel="noopener">在浏览器打开</a></nav>
+<p class="footer-copy" lang="zh-CN">© 2026 Hao Li · <a href="mailto:hli@sdu.dk">hli@sdu.dk</a> · 内容 <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a> · 代码 <a href="https://github.com/HaoLI-KU/Hao-Parents-AI-Lecture/blob/main/LICENSE" target="_blank" rel="noopener">MIT</a></p>
+</div></footer>
+<script defer src="../../assets/ui.js?v=5878fa00f6"></script>
+</body>
+</html>

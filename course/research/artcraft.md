@@ -43,7 +43,7 @@ PhotoCraft 内部怎么接 AI，有几条路，试用时比较：
 | 自动化 | `photocraft-cli` 有 `run`、`batch`、`convert`、`info`、`commands`、`mcp`、`serve`；引擎命令 1040 条，每条用 `commands <id>` 查参数。MCP 服务 20 个工具（`doc_open`、`command_run`、`command_batch`、`render_preview`、`doc_save` 等），读写范围由启动参数 `--automation-read-root` / `--automation-write-root` 限定 |
 | 在中国能不能装 | 三种装法都从 GitHub 下载（见下表）。丹麦实测约 2 MB/s：CLI 包 143 MB 用 71 秒，DMG 412 MB 用 215 秒。国内：待国内实测 |
 | 中文 | 中文文字图层正常，不缺字（系统字体 Heiti SC、PingFang SC 可用）；App 内置简体中文界面（二进制里有「简体中文」），跟随系统语言，维护者 Mac 首选英文，未目视确认切换 |
-| 产出 | 读 JPEG、PNG、HEIC（iPhone 照片）、PSD 等；导出 JPEG（可设质量）、PNG、WebP、TIFF、PSD；`--metadata scrub` 可去掉 EXIF（含定位） |
+| 产出 | 读 JPEG、PNG、HEIC（iPhone 照片）、PSD 等；导出 JPEG（可设质量）、PNG、WebP、TIFF、PSD；默认（`--metadata all`）会把 EXIF 和定位原样写进新照片，`--metadata scrub` 才去掉（2026-12-12 写课时实测，`run`、`batch`、`convert` 都一样；照片方向在读入时已转正，去掉 EXIF 不会转歪）。工具自带中文字体 `Noto Sans CJK SC` |
 
 三种「从 GitHub 安装」的比较（2026-12-12）：
 

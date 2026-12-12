@@ -2,7 +2,7 @@
 
 **[打开公开课程网站](https://haoli-ku.github.io/Hao-Parents-AI-Lecture/)** · [English version](https://haoli-ku.github.io/Hao-Parents-AI-Lecture/en/) · [专题总览](https://haoli-ku.github.io/Hao-Parents-AI-Lecture/topics/) · [爸爸的学习路径](https://haoli-ku.github.io/Hao-Parents-AI-Lecture/dad/) · [妈妈的学习路径](https://haoli-ku.github.io/Hao-Parents-AI-Lecture/mom/)
 
-**7 个专题 / 24 讲** · Python + Markdown 静态站点 · 代码 MIT / 内容 CC BY 4.0
+**8 个专题 / 27 讲** · Python + Markdown 静态站点 · 代码 MIT / 内容 CC BY 4.0
 
 > A public family course on macOS, AI tools, Chinese LaTeX, CAD drawing review, image generation, version control and trip planning — a bilingual (Chinese/English) static site generated from Markdown. [Read it in English](https://haoli-ku.github.io/Hao-Parents-AI-Lecture/en/).
 
@@ -26,11 +26,12 @@
 | [AI 入门与基础](course/topics/ai/topic.md) | 从提问到 Harness 与 VS Code | 4 | 共同 |
 | [把技术文档做成书](course/topics/word-to-latex/topic.md) | 从 Word 到可维护的中文 LaTeX（用 AI） | 6 | 爸爸 |
 | [和图纸对话](course/topics/cad/topic.md) | 用 CADCraft 读懂、修改和核对工艺流程图（用 AI） | 4 | 爸爸 |
+| [让 AI 帮你修照片](course/topics/artcraft/topic.md) | 用 PhotoCraft 一句话调亮、裁剪、加字和批量处理照片（用 AI） | 3 | 妈妈 |
 | [把想法画出来](course/topics/image-generation/topic.md) | 图片生成与改图（用 AI，按需） | 2 | 共同 |
 | [版本管理与协作](course/topics/version-control/topic.md) | 用 GitHub 管好文件和改动（按需） | 1 | 共同 |
 | [把一次出门安排明白](course/topics/trip-planning/topic.md) | 用行程规划插件做一日行程（用 AI，按需） | 3 | 共同 |
 
-学习路径：爸爸主路径 14 讲（AI 4 + LaTeX 6 + 图纸 4），妈妈主路径 8 讲（Mac 4 + AI 4）；算上生图 2 讲、版本管理 1 讲和行程规划 3 讲三个按需专题，两条路径分别显示 20 讲和 14 讲，按需专题两边都可以随时插入。
+学习路径：爸爸主路径 14 讲（AI 4 + LaTeX 6 + 图纸 4），妈妈主路径 11 讲（Mac 4 + AI 4 + 修照片 3）；算上生图 2 讲、版本管理 1 讲和行程规划 3 讲三个按需专题，两条路径分别显示 20 讲和 17 讲，按需专题两边都可以随时插入。
 
 逐讲的顺序、前置、学完能做到、产出验收和覆盖点见[课程地图](course/curriculum.md)。可以从[第一个专题](course/topics/mac/topic.md)或[专题总览](https://haoli-ku.github.io/Hao-Parents-AI-Lecture/topics/)开始。
 

@@ -2,7 +2,7 @@
 title: 把一次出门安排明白
 subtitle: 用行程规划插件做一日行程
 summary: 从「3 个人、9 点出门、想去温室和吃日料」到候选、小时表和 zine 网页；每一轮都标清你做还是 AI 做。
-order: 7
+order: 8
 ai: practice
 optional: true
 ---

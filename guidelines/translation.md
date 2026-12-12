@@ -84,6 +84,7 @@
 | 把想法画出来 / 图片生成与改图 | Turning ideas into pictures / Generating and editing images |
 | 版本管理与协作 / 用 GitHub 管好文件和改动 | Version control and collaboration / Keep track of your files and changes with GitHub |
 | 把一次出门安排明白 / 用行程规划插件做一日行程 | Planning a day out, properly / A one-day itinerary with a trip-planner plugin |
+| 让 AI 帮你修照片 / 用 PhotoCraft 一句话调亮、裁剪、加字和批量处理 | Letting AI touch up your photos / Brighten, crop, caption and batch-process photos in one sentence with PhotoCraft |
 
 跨专题引用时用英文专题标题，例如 `[Lesson 2 of Getting started with AI](../ai/02-harness-setup.md)`；同一专题内也用 *Lesson N of <专题标题>* 的说法。
 
@@ -110,6 +111,9 @@
 | 已发送 | Sent |
 | 日程 | event |
 | 排版（TeXShop） | Typeset |
+| 预览（应用） | Preview |
+| 检查器（预览） | Inspector |
+| 隔空投送 | AirDrop |
 
 ### AI 与工具
 
@@ -133,6 +137,10 @@
 | 软装 | soft furnishings | |
 | 充值 | top up | |
 | 用量明细 | usage details | |
+| 照片工作区 | photo workspace | `~/Photo-Work/` |
+| 拍摄地点 / 定位 | shooting location | 照片里的 GPS 信息 |
+| 只缩不放 | only shrink, never enlarge | |
+| 批量做法 | batch recipe | `tools/recipes/*.json` |
 | 输入 / 输出 / 思考 token | input / output / reasoning tokens | |
 | 模型选择器 | model picker | |
 | 只读 | read-only | 动词句写 *read … without changing it* |
