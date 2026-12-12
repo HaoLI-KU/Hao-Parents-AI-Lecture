@@ -15,7 +15,7 @@ summary: 用自然语言让 Harness 对一批图纸做只读台账和跨图疑�
 ### 2. 一句话生成只读台账
 
 ```text
-工作区是 ~/CAD-Work/。请只读 originals/ 里的全部 DWG/DXF，不要修改任何文件。
+工作区是 ~/CAD-Work/。请只读 originals/ 里的全部 DWG/DXF，不要修改任何图纸；只在 notes/ 里写记录。
 对每张图运行 info 和 texts（limit 500），把原始结果放进 notes/<图号>-info.json 和 <图号>-texts.jsonl。
 然后生成 notes/ledger.md，每张图一行：文件、实体数、图层数、设备位号、仪表位号、readNotes/skipped、备注。
 先报告你实际运行了哪些命令，再给台账。读不全的写清楚，不要跳过。

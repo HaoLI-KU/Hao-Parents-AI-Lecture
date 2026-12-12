@@ -1,0 +1,189 @@
+<!doctype html>
+<html lang="en-GB" data-page-dir="en/topics/cad/" data-page-path="en/topics/cad/02-read-a-drawing.html">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Let Harness read the layers, blocks and text · Mac &amp; AI Lessons for Mum and Dad</title>
+<meta name="description" content="Ask Harness in plain language to read the layers, blocks, attributes, text and handles, with every finding traced back to evidence. Harness runs the commands; Dad checks the results.">
+<meta name="theme-color" content="#f7f6f2">
+<link rel="alternate" hreflang="zh-CN" href="https://haoli-ku.github.io/Hao-Parents-AI-Lecture/topics/cad/02-read-a-drawing.html">
+<link rel="alternate" hreflang="en-GB" href="https://haoli-ku.github.io/Hao-Parents-AI-Lecture/en/topics/cad/02-read-a-drawing.html">
+<link rel="alternate" hreflang="x-default" href="https://haoli-ku.github.io/Hao-Parents-AI-Lecture/topics/cad/02-read-a-drawing.html">
+<script data-embed-nav>
+(function () {
+  var site = "https://haoli-ku.github.io/Hao-Parents-AI-Lecture/";
+  var dir = "en/topics/cad/";
+  var embedded = false;
+  try { embedded = window.top !== window.self; } catch (error) { embedded = true; }
+  if (!embedded) return;
+  var base = document.createElement("base");
+  base.href = site + dir;
+  document.head.appendChild(base);
+  document.addEventListener("click", function (event) {
+    if (event.button !== 0 || event.defaultPrevented || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+    var link = event.target && event.target.closest ? event.target.closest("a[href]") : null;
+    if (!link || link.hasAttribute("download")) return;
+    if (link.target && link.target !== "_self") return;
+    var href = link.getAttribute("href");
+    if (!href || href.charAt(0) === "#" || /^(?:[a-z][a-z0-9+.-]*:|\/\/)/i.test(href)) return;
+    event.preventDefault();
+    window.location.assign(new URL(href, site + dir).href);
+  }, true);
+})();
+</script>
+<script>window.courseStrings = {"menu_open": "Open navigation menu", "menu_close": "Close navigation menu", "copy": "Copy", "copied": "Copied", "copy_failed": "Please select it manually", "status_draft": "Draft", "status_followup": "Follow-up", "topic": "Topic", "lesson_n": "Lesson {n}", "sections_found": "Found {n} section|Found {n} sections", "search_index_missing": "The search index didn't load. Please refresh the page.", "search_type": "Type a keyword to start searching.", "search_none": "Nothing found."};</script>
+<link rel="icon" href="../../../assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../../assets/style.css?v=25ded2cd75">
+</head>
+<body class="page-session route-dad">
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header" data-site-header>
+<div class="wrap header-inner">
+<a class="brand" href="../../index.html"><span class="brand-mark" aria-hidden="true">AI</span><span class="brand-text"><span class="brand-name">AI Lessons for Mum & Dad</span><span class="brand-role">Family course</span></span></a>
+<nav class="site-nav" id="siteNav" aria-label="Main navigation"><a href="../../index.html">Home</a><a href="../../topics/index.html" class="is-active" aria-current="true">Topics</a><a href="../../dad/index.html">Dad</a><a href="../../mom/index.html">Mum</a><a href="../../gallery/index.html">Odds & Ends</a></nav>
+<form class="header-search" action="../../search.html" method="get" role="search">
+<label class="sr-only" for="header-q">Search the course</label>
+<input id="header-q" name="q" type="search" placeholder="Search the course" autocomplete="off">
+<button type="submit">Search</button>
+</form>
+<nav class="lang-switch" aria-label="Language"><a href="../../../topics/cad/02-read-a-drawing.html" hreflang="zh-CN" lang="zh-CN" title="中文">中文</a><a href="../../../en/topics/cad/02-read-a-drawing.html" hreflang="en-GB" lang="en-GB" title="English" aria-current="true">EN</a></nav>
+<button class="menu-toggle" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="siteNav"><span class="menu-icon" aria-hidden="true"></span></button>
+</div>
+</header>
+<main id="main"><article class="lesson-page route-dad"><div class="wrap">
+<nav class="breadcrumb" aria-label="Breadcrumb"><a href="../../index.html">Home</a><span aria-hidden="true">/</span><a href="../index.html">Topics</a><span aria-hidden="true">/</span><a href="index.html">Talking to your drawings</a><span aria-hidden="true">/</span><span>Lesson 2</span></nav>
+<header class="lesson-hero">
+<p class="eyebrow">Topic · Talking to your drawings · Lesson 2 · Dad</p>
+<h1>Let Harness read the layers, blocks and text</h1>
+<p class="lesson-summary">Ask Harness in plain language to read the layers, blocks, attributes, text and handles, with every finding traced back to evidence. Harness runs the commands; Dad checks the results.</p>
+</header>
+<div class="lesson-layout">
+<aside class="toc" aria-label="Steps in this lesson"><p class="toc-title">Steps in this lesson</p><nav class="toc-nav"><a href="#step-1"><span class="toc-num">01</span><span>Start with an overview</span></a><a href="#step-2"><span class="toc-num">02</span><span>Read the text and block attributes</span></a><a href="#step-3"><span class="toc-num">03</span><span>Read the entities and handles</span></a><a href="#step-4"><span class="toc-num">04</span><span>Make every finding show its evidence</span></a><a href="#step-5"><span class="toc-num">05</span><span>Check in the app</span></a><a href="#step-6"><span class="toc-num">06</span><span>A trap with block attributes</span></a><a href="#step-7"><span class="toc-num">07</span><span>Reference commands: reading</span></a><a href="#step-8"><span class="toc-num">08</span><span>Checklist</span></a></nav></aside>
+<div class="lesson-body" id="session"><p>In the last lesson you installed the tools and looked at your first drawing. This lesson is about reading it accurately. You tell Harness clearly what you want, and it runs the commands. Your part is to make it show its evidence, and then check that evidence in CADCraft.</p>
+<p>You don't need to memorise any commands. You can copy the prompts below as they are; the command blocks are a record of what Harness will run, for reference.</p>
+<h2 id="step-1">1. Start with an overview</h2>
+<p>In the <code>~/CAD-Work</code> workspace, send:</p>
+<div class="prompt"><div class="prompt-head"><span class="prompt-label">Prompt</span><button class="prompt-copy" type="button" aria-label="Copy prompt">Copy</button></div><pre><code class="language-text">Read originals/sample-pfd.dxf, but don't change it or any other file.
+Run tools/cad info and report: the number of entities, the count for each entity type, the list of layers, the block definitions, textStyles, and readNotes and skipped.
+List the full commands you actually ran first, then give your findings.
+</code></pre></div>
+<p>It should report <strong>62 entities, 9 layers and 9 blocks</strong>. The fields to look at:</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Field</th>
+<th>What it means</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>entityCount</code></td>
+<td>The number of entities in model space and the layouts</td>
+</tr>
+<tr>
+<td><code>counts</code></td>
+<td>Counts by type: Line, Polyline, Text, MText, Block Reference and so on</td>
+</tr>
+<tr>
+<td><code>layers</code></td>
+<td>Layer name, colour, linetype, and whether it's on/off, frozen or locked</td>
+</tr>
+<tr>
+<td><code>blocks</code></td>
+<td>Block definition names</td>
+</tr>
+<tr>
+<td><code>readNotes</code> / <code>skipped</code></td>
+<td>What was skipped while reading; if these aren't empty, find out why before going on</td>
+</tr>
+</tbody>
+</table></div>
+<p>If <code>readNotes</code> or <code>skipped</code> isn't empty, ask it to list what's there and record it in <code>notes/</code>. Don't carry on and guess.</p>
+<h2 id="step-2">2. Read the text and block attributes</h2>
+<div class="prompt"><div class="prompt-head"><span class="prompt-label">Prompt</span><button class="prompt-copy" type="button" aria-label="Copy prompt">Copy</button></div><pre><code class="language-text">Keep reading originals/sample-pfd.dxf without changing it.
+Run texts (limit 500) and give me the equipment and instrument tag numbers and names. For each one, include the handle, the layer and the original text.
+Then list the drawing title, drawing number, revision and date from the title block separately, again with handles.
+Don't infer how the pipes connect, and don't fill in missing tag numbers. If something isn't in the file, write &quot;can't confirm from the file&quot;.
+</code></pre></div>
+<p>It should give you the equipment and instrument attributes, for example <code>TAG = V-101</code> and <code>NAME = 原料储罐</code> (raw material storage tank) on the block with handle <code>E4</code>, along with the title block text and its handles.</p>
+<p>You can follow up and narrow it down:</p>
+<div class="prompt"><div class="prompt-head"><span class="prompt-label">Prompt</span><button class="prompt-copy" type="button" aria-label="Copy prompt">Copy</button></div><pre><code class="language-text">List only the text on the TITLE layer, and show me the exact command you ran.
+</code></pre></div>
+<h2 id="step-3">3. Read the entities and handles</h2>
+<div class="prompt"><div class="prompt-head"><span class="prompt-label">Prompt</span><button class="prompt-copy" type="button" aria-label="Copy prompt">Copy</button></div><pre><code class="language-text">Keep reading originals/sample-pfd.dxf without changing it.
+Run drawing.inspect (entities: true, limit 80) and give me:
+1. the number of entities on each layer;
+2. the handle, layer and insertion point of each equipment and instrument block reference;
+3. which entities are Polyline, Line, Text or MText.
+Report only a summary and the key handles. Don't paste the whole JSON.
+</code></pre></div>
+<p>Make sure you understand these three fields:</p>
+<ul>
+<li><code>type</code>: Block Reference, Polyline, Line, Text or MText.</li>
+<li><code>layer</code>: which layer the entity is on.</li>
+<li><code>handle</code>: the entity's unique ID in the file. You'll use it to find the entity when you edit it later. "Roughly over there" isn't good enough.</li>
+</ul>
+<h2 id="step-4">4. Make every finding show its evidence</h2>
+<p>Use this as the checking rule for the lesson:</p>
+<div class="prompt"><div class="prompt-head"><span class="prompt-label">Prompt</span><button class="prompt-copy" type="button" aria-label="Copy prompt">Copy</button></div><pre><code class="language-text">From now on, after every finding, state the evidence: the handle, the layer or the original text.
+If a finding doesn't match, read the file again before you answer. Don't use &quot;it looks like&quot; in place of evidence.
+If you can't confirm something from the file, write &quot;can't confirm from the file&quot;.
+</code></pre></div>
+<p>Check its answers:</p>
+<ul>
+<li>Does every tag number have a handle?</li>
+<li>Does the title block information quote the original text?</li>
+<li>Is each layer's purpose judged only from its name and the entities on it?</li>
+<li>Has it presented any pipe connections as fact?</li>
+</ul>
+<h2 id="step-5">5. Check in the app</h2>
+<p>Open the CADCraft app and open the same DXF:</p>
+<ol>
+<li>Look at the layer manager. The number of layers should match <code>info</code>.</li>
+<li>Select a piece of equipment and check that TAG and NAME in its properties match Harness's report.</li>
+<li>Pick 3 handles. Ask Harness where each entity is, then find it in the app and confirm.</li>
+</ol>
+<p>Write the results of your own checks in <code>~/CAD-Work/notes/sample-pfd-阅读.md</code>:</p>
+<pre><code class="language-markdown"># sample-pfd reading notes
+- Entities / layers / blocks:
+- Equipment tag numbers and handles:
+- Instrument tag numbers and handles:
+- Title block information:
+- readNotes/skipped:
+- The 3 handles I checked:
+</code></pre>
+<h2 id="step-6">6. A trap with block attributes</h2>
+<p>In <code>texts</code>, the <code>handle</code> shown for a block attribute is <strong>the handle of the block reference</strong>, not a separate handle for the attribute itself. When you edit an attribute in the next lesson, Harness must use <code>attedit</code> on that handle, not <code>properties.set</code> on <code>text</code>. The next lesson tries both so you can compare.</p>
+<h2 id="step-7">7. Reference commands: reading</h2>
+<pre><code class="language-sh">~/CAD-Work/tools/cad info ~/CAD-Work/originals/sample-pfd.dxf
+~/CAD-Work/tools/cad run ~/CAD-Work/originals/sample-pfd.dxf --cmd 'texts {&quot;limit&quot;:500}'
+~/CAD-Work/tools/cad run ~/CAD-Work/originals/sample-pfd.dxf --cmd 'texts {&quot;layer&quot;:&quot;TITLE&quot;}'
+~/CAD-Work/tools/cad run ~/CAD-Work/originals/sample-pfd.dxf --cmd 'drawing.inspect {&quot;entities&quot;:true,&quot;limit&quot;:80}'
+</code></pre>
+<h2 id="step-8">Checklist</h2>
+<ul>
+<li class="task"><span class="task-box" aria-hidden="true"></span><span class="task-text">Using only plain language, I got Harness to report the number of entities, layers and blocks.</span></li>
+<li class="task"><span class="task-box" aria-hidden="true"></span><span class="task-text">The numbers from <code>info</code> match the app.</span></li>
+<li class="task"><span class="task-box" aria-hidden="true"></span><span class="task-text">Every tag number and piece of title block information from Harness has a handle or the original text.</span></li>
+<li class="task"><span class="task-box" aria-hidden="true"></span><span class="task-text">I picked 3 handles and checked their positions in the app.</span></li>
+<li class="task"><span class="task-box" aria-hidden="true"></span><span class="task-text"><code>readNotes</code>/<code>skipped</code> are recorded or explained.</span></li>
+<li class="task"><span class="task-box" aria-hidden="true"></span><span class="task-text"><code>notes/sample-pfd-阅读.md</code> is written.</span></li>
+<li class="task"><span class="task-box" aria-hidden="true"></span><span class="task-text">I haven't treated the AI's guesses as facts from the file.</span></li>
+</ul>
+<p>Previous lesson: <a href="../../topics/cad/01-install-and-inspect.html">Install CADCraft and its command-line tool</a> · Next lesson: <a href="../../topics/cad/03-edit-and-verify.html">Edit by handle and check the result</a>.</p>
+<p>For reference: <a href="https://github.com/storytold/cadcraft/blob/main/docs/cli.md" target="_blank" rel="noopener">CLI documentation</a> · <a href="https://github.com/storytold/cadcraft/blob/main/docs/mcp.md" target="_blank" rel="noopener">MCP documentation</a></p></div>
+</div>
+<nav class="lesson-pager" aria-label="Lesson navigation">
+<a class="pager-link" href="01-install-and-inspect.html"><span class="pager-label">Previous lesson</span><span class="pager-title">Lesson 1 · Install CADCraft and its command-line tool, then look at your first drawing</span></a>
+<a class="pager-link pager-home" href="index.html"><span class="pager-label">Topic</span><span class="pager-title">Back to Talking to your drawings</span></a>
+<a class="pager-link" href="03-edit-and-verify.html"><span class="pager-label">Next lesson</span><span class="pager-title">Lesson 3 · Edit by handle, save a copy and check it</span></a>
+</nav>
+</div></article></main>
+<footer class="site-footer"><div class="wrap footer-inner">
+<div class="footer-brand"><span class="brand-mark" aria-hidden="true">AI</span><span><strong>Mac & AI Lessons for Mum and Dad</strong><small>A family course · Updated as we go</small></span></div>
+<nav class="footer-nav" aria-label="Footer navigation"><a href="../../index.html">Home</a><a href="../../topics/index.html">Topics</a><a href="../../dad/index.html">Dad</a><a href="../../mom/index.html">Mum</a><a href="../../gallery/index.html">Odds & Ends</a><a href="../../search.html">Search</a><a href="https://haoli-ku.github.io/Hao-Parents-AI-Lecture/en/topics/cad/02-read-a-drawing.html" target="_blank" rel="noopener">Open in browser</a></nav>
+<p class="footer-copy" lang="en-GB">© 2026 Hao Li · <a href="mailto:hli@sdu.dk">hli@sdu.dk</a> · Content <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a> · Code <a href="https://github.com/HaoLI-KU/Hao-Parents-AI-Lecture/blob/main/LICENSE" target="_blank" rel="noopener">MIT</a></p>
+</div></footer>
+<script defer src="../../../assets/ui.js?v=25ded2cd75"></script>
+</body>
+</html>

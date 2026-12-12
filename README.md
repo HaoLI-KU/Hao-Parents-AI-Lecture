@@ -1,14 +1,14 @@
 # 爸妈的 Mac 与 AI 课
 
-**[打开公开课程网站](https://haoli-ku.github.io/Hao-Parents-AI-Lecture/)** · [专题总览](https://haoli-ku.github.io/Hao-Parents-AI-Lecture/topics/) · [爸爸的学习路径](https://haoli-ku.github.io/Hao-Parents-AI-Lecture/dad/) · [妈妈的学习路径](https://haoli-ku.github.io/Hao-Parents-AI-Lecture/mom/)
+**[打开公开课程网站](https://haoli-ku.github.io/Hao-Parents-AI-Lecture/)** · [English version](https://haoli-ku.github.io/Hao-Parents-AI-Lecture/en/) · [专题总览](https://haoli-ku.github.io/Hao-Parents-AI-Lecture/topics/) · [爸爸的学习路径](https://haoli-ku.github.io/Hao-Parents-AI-Lecture/dad/) · [妈妈的学习路径](https://haoli-ku.github.io/Hao-Parents-AI-Lecture/mom/)
 
 **7 个专题 / 24 讲** · Python + Markdown 静态站点 · 代码 MIT / 内容 CC BY 4.0
 
-> A public family course on macOS, AI tools, LaTeX, CAD drawing review and trip planning — a static site generated from Markdown.
+> A public family course on macOS, AI tools, Chinese LaTeX, CAD drawing review, image generation, version control and trip planning — a bilingual (Chinese/English) static site generated from Markdown. [Read it in English](https://haoli-ku.github.io/Hao-Parents-AI-Lecture/en/).
 
 ## 这是什么
 
-这是给爸爸妈妈做的家庭 AI 课，也是一份公开的课程网站。课程正文按**专题**维护在 `course/topics/<英文slug>/`，每讲是一份 Markdown；`site/build.py` 把它们生成静态页面，发布在 GitHub Pages。内容覆盖 Mac 基础、AI 工具、DeepSeek Harness 与 VS Code、中文 LaTeX、CAD 图纸（CADCraft）、图片生成、版本管理和行程规划。
+这是给爸爸妈妈做的家庭 AI 课，也是一份公开的课程网站。课程正文按**专题**维护在 `course/topics/<英文slug>/`，每讲是一份中文 Markdown，旁边一份英文版 `.en.md`；`site/build.py` 把它们生成中英文两套静态页面，发布在 GitHub Pages（英文在 `/en/`）。内容覆盖 Mac 基础、AI 工具、DeepSeek Harness 与 VS Code、中文 LaTeX、CAD 图纸（CADCraft）、图片生成、版本管理和行程规划。
 
 ## 怎么学
 
@@ -38,70 +38,30 @@
 
 ```text
 .
-├── README.md
-├── AGENTS.md / CLAUDE.md      # 协作工具读的仓库规则
-├── guidelines/                # 维护手册，不发布
-│   ├── README.md              # 手册索引
-│   ├── workflow.md            # 新增/修改课稿、素材、发布
-│   ├── website.md             # 站点结构、页面、搜索
-│   ├── website-style.md       # 语言、颜色、字体、图片、打印
-│   ├── teaching.md            # 怎么学：家庭训练模式
-│   └── skills.md              # 长期技能地图
-├── course/
-│   ├── topics/<slug>/         # 专题：topic.md + NN-slug.md
-│   ├── gallery/               # 拾趣
-│   ├── curriculum.md          # 课程地图
-│   └── archive/               # 历史核查记录
-├── assets/
-│   ├── topics/<slug>/         # 课稿图片、示例、工具箱
-│   ├── gallery/               # 拾趣图片
-│   └── site/                  # 全站插画和图标
-├── site/                      # 构建器与样式
-│   ├── build.py               # Markdown → HTML
-│   ├── check_site.py          # 链接、锚点、搜索、残留检查
-│   └── ...
-├── docs/                      # 生成的站点，GitHub Pages 从这里发布
-├── LICENSE
-├── LICENSE-CONTENT.md
-├── THIRD-PARTY.md
-├── CITATION.cff
-└── Makefile
+├── course/        课程内容：专题和讲次（中英文）、拾趣、课程地图、长期技能地图
+├── assets/        课稿图片、练习示例、拾趣图片、全站插画
+├── site/          构建器、界面文字、检查脚本、样式和脚本
+├── docs/          生成的网站，GitHub Pages 从这里发布（不要手改）
+├── guidelines/    维护规范：什么必须成立
+├── skills/        维护技能：怎样做好一件事
+├── workflows/     维护工作流：遇到某种情况按什么顺序做
+├── AGENTS.md      协作工具入口（CLAUDE.md 指向它）
+└── LICENSE / LICENSE-CONTENT.md / Makefile
 ```
 
-`docs/` 是生成物，不要手改；`guidelines/` 是维护文档，不发布到课程网站。
+详细地图和硬规则见 [AGENTS.md](AGENTS.md)。
 
 ## 快速开始
 
-首次使用时安装依赖：
-
 ```sh
-python3 -m venv .venv
-.venv/bin/python -m pip install -r site/requirements.txt
+make setup      # 第一次：建 .venv 并安装依赖（Python 3 + Markdown）
+make all        # 重建并检查链接、锚点、搜索、课程地图、英文版和维护文档
+make serve      # 打开 http://localhost:8000 预览（英文版 /en/）
 ```
 
-日常改完课稿或样式后，在仓库根目录运行：
-
-```sh
-make all                        # 重建并检查链接、锚点、搜索覆盖
-make serve                      # 打开 http://localhost:8000 预览
-make PYTHON=.venv/bin/python all  # 使用虚拟环境
-make build                      # 只重建
-make check                      # 只检查
-make clean                      # 清理 .DS_Store 和 __pycache__
-```
-
-技术栈：Python 3 + `Markdown==3.9`，无前端框架；生成的页面在 `docs/`，GitHub Pages 从 `main` 分支的 `/docs` 发布。修改网站后，提交课稿、专题文件和重建后的网页，再推送到 `main`。
+改完课稿或样式后运行 `make all`，0 错误后提交源文件和重建后的 `docs/`，推送到 `main`。具体怎么做，从 [工作流索引](workflows/README.md) 里找对应的情况，例如[新增一讲](workflows/new-lesson.md)、[加图片](workflows/add-images.md)、[更新英文版](workflows/translate.md)。
 
 CAD 图纸专题使用外部 CADCraft App 和 CLI；课程默认由父亲用自然语言交代任务、Harness 执行命令，父亲负责核对。课程不把二进制放进仓库，安装步骤见课稿第 1 讲。
-
-做网页批注时，从右侧 Files 面板直接打开对应的课页文件（例如 `docs/topics/mac/01-new-mac.html`）；批注按文件保存，改完发送给 Agent 即可。
-
-## 内容模型
-
-- **专题**：`course/topics/<slug>/topic.md` 定义标题、副标题、摘要、顺序，可选「按需」和「用 AI」。
-- **讲次**：同一目录下的 `NN-slug.md`，编号只决定顺序。frontmatter 必填 `title`、`audience`（`dad|mom|both`）、`status`（`active|followup|draft`）、`summary`。
-- **课程地图**：`course/curriculum.md` 只做计划索引，不复制正文；改讲次时同步地图和 frontmatter。
-- **新增或修改一讲**的完整步骤见[工作流程](guidelines/workflow.md)。
 
 ## 拾趣
 
@@ -109,17 +69,15 @@ CAD 图纸专题使用外部 CADCraft App 和 CLI；课程默认由父亲用自�
 
 ## 维护文档
 
-- [维护指南](guidelines/README.md)：五份手册的索引。
-- [工作流程](guidelines/workflow.md)、[网站设计](guidelines/website.md)、[网站语言与视觉规范](guidelines/website-style.md)。
-- [怎么学](guidelines/teaching.md)、[长期技能地图](guidelines/skills.md)。
-- [AGENTS.md](AGENTS.md) 与 [CLAUDE.md](CLAUDE.md)：协作工具的仓库规则。
-- [首版课稿核查记录（历史）](course/archive/audit-01-07.md)。
+- [维护规范](guidelines/README.md)：内容、网站、视觉、图片、隐私、CAD、翻译；以及[怎么学](guidelines/teaching.md)。
+- [技能](skills/README.md) 和 [工作流](workflows/README.md)：遇到新材料、新专题、新照片或反馈时怎么做。
+- [课程地图](course/curriculum.md) 和 [长期技能地图](course/skill-map.md)。
+- [AGENTS.md](AGENTS.md)：协作工具的入口和硬规则。
 
-## 许可与引用
+## 许可
 
 - **代码**（`site/` 等）：[MIT](LICENSE)。
-- **课程文字、原创插图和站点文案**：[CC BY 4.0](LICENSE-CONTENT.md)。转载或改编请署名并链接回本仓库。
-- **第三方素材**（字体、行程插件示例、白板原图和 AI 生成图）：按各自条款，见 [THIRD-PARTY.md](THIRD-PARTY.md)。
-- **引用格式**：[CITATION.cff](CITATION.cff)；GitHub 仓库页的 "Cite this repository" 会读取它。
+- **课程文字（中英文）、原创插图和站点文案**：[CC BY 4.0](LICENSE-CONTENT.md)。转载或改编请署名并链接回本仓库。
+- **第三方素材**（字体、行程插件示例、白板原图和 AI 生成图）：按各自条款，见 [LICENSE-CONTENT.md](LICENSE-CONTENT.md#第三方素材)。
 
 建议署名：Hao Li，《爸妈的 Mac 与 AI 课》，<https://github.com/HaoLI-KU/Hao-Parents-AI-Lecture>，CC BY 4.0。

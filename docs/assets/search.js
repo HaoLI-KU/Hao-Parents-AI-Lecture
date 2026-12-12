@@ -1,4 +1,14 @@
 (() => {
+  // Interface text comes from window.courseStrings (site/i18n.py), one set per language.
+  const uiText = (key, n) => {
+    const strings = window.courseStrings || {};
+    let value = strings[key] || key;
+    if (n !== undefined) {
+      const forms = value.split('|');
+      value = (forms.length > 1 && n !== 1 ? forms[1] : forms[0]).replace('{n}', n);
+    }
+    return value;
+  };
   const form = document.querySelector('#search-form');
   const input = document.querySelector('#course-query');
   if (!form || !input) return;
@@ -24,8 +34,8 @@
   const escapeRegExp = (text) => text.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
 
   const statusLabel = (entry) => {
-    if (entry.status === 'draft') return '草稿';
-    if (entry.status === 'followup') return '后续课';
+    if (entry.status === 'draft') return uiText('status_draft');
+    if (entry.status === 'followup') return uiText('status_followup');
     return '';
   };
 
@@ -72,11 +82,11 @@
       meta.className = 'search-result-meta';
       const topicChip = document.createElement('span');
       topicChip.className = 'chip';
-      topicChip.textContent = entry.topicName || '专题';
+      topicChip.textContent = entry.topicName || uiText('topic');
       meta.append(topicChip);
       if (entry.number) {
         const detail = document.createElement('span');
-        detail.textContent = `第 ${entry.number} 讲`;
+        detail.textContent = uiText('lesson_n', entry.number);
         meta.append(detail);
       }
       if (entry.audienceName) {
@@ -133,11 +143,11 @@
     empty.hidden = true;
 
     if (!index.length) {
-      status.textContent = '搜索索引没有加载，请刷新页面。';
+      status.textContent = uiText('search_index_missing');
       return;
     }
     if (!terms.length) {
-      status.textContent = '输入关键词开始搜索。';
+      status.textContent = uiText('search_type');
       return;
     }
 
@@ -155,8 +165,8 @@
     }).filter(Boolean).sort((a, b) => b.rank - a.rank);
 
     status.textContent = matches.length
-      ? `找到 ${matches.length} 个段落`
-      : '没有找到相关内容。';
+      ? uiText('sections_found', matches.length)
+      : uiText('search_none');
     empty.hidden = matches.length !== 0;
     render(matches, terms);
     updateUrl();

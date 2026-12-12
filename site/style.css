@@ -247,6 +247,26 @@ button { cursor: pointer; background: none; border: 0; }
 }
 .header-search button:hover { background: var(--accent-strong); }
 
+.lang-switch {
+  display: flex;
+  align-items: center;
+  gap: .1rem;
+  font-family: var(--font-mono);
+  font-size: .72rem;
+  letter-spacing: .08em;
+}
+.lang-switch a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  padding: 0 .45rem;
+  border-radius: 6px;
+  color: var(--muted);
+  text-decoration: none;
+}
+.lang-switch a:hover { color: var(--ink); background: var(--bg-soft); }
+.lang-switch a[aria-current="true"] { color: var(--accent); font-weight: 600; }
+
 .menu-toggle {
   display: none;
   width: 40px;
@@ -1236,6 +1256,7 @@ mark {
   .breadcrumb,
   .prompt-copy,
   .header-search,
+  .lang-switch,
   .menu-toggle,
   .hero::before,
   .hero::after { display: none !important; }

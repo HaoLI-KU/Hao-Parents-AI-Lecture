@@ -104,6 +104,6 @@ summary: 预定会议并同步日历、用微信输入法完成两种语音输�
 4. 在预览里核对封面、目录，以及「准备设备」「记录与复查」两个中文章节。看到本次生成的 PDF 就完成本节验证；妈妈本节不做 PDF 批注。
 5. 若排版报错，先看 TeXShop 日志窗口的第一条错误，记下文件名和提示。确认 MacTeX 已安装、TeXShop 是从「应用程序」打开的；修不了就记下错误，下节课一起看。
 
-如仍有待完成的基础操作，记下从哪一步接着做。豆包桌面版继续按需使用。工具选择与提示词的系统练习留到第 5、6 节。
+如仍有待完成的基础操作，记下从哪一步接着做。豆包桌面版继续按需使用。工具选择与提示词的系统练习在[「AI 入门与基础」专题](../ai/01-models-and-tools.md)。
 
 备查：[腾讯会议预定常规会议](https://meeting.tencent.com/support/topic/392/index.html) · [微信输入法官网](https://wetype.weixin.qq.com/) · [Apple 听写设置](https://support.apple.com/zh-cn/guide/mac-help/-kbdm162/mac) · [MacTeX 图形工具](https://www.tug.org/mactex/gui-link.html)

@@ -1,0 +1,372 @@
+<!doctype html>
+<html lang="en-GB" data-page-dir="en/topics/word-to-latex/" data-page-path="en/topics/word-to-latex/03-template.html">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Building a Chinese technical book template that compiles · Mac &amp; AI Lessons for Mum and Dad</title>
+<meta name="description" content="Choose an Overleaf template and adapt it into a Chinese template that covers chapters, figures, tables, formulas, TikZ, code and an index.">
+<meta name="theme-color" content="#f7f6f2">
+<link rel="alternate" hreflang="zh-CN" href="https://haoli-ku.github.io/Hao-Parents-AI-Lecture/topics/word-to-latex/03-template.html">
+<link rel="alternate" hreflang="en-GB" href="https://haoli-ku.github.io/Hao-Parents-AI-Lecture/en/topics/word-to-latex/03-template.html">
+<link rel="alternate" hreflang="x-default" href="https://haoli-ku.github.io/Hao-Parents-AI-Lecture/topics/word-to-latex/03-template.html">
+<script data-embed-nav>
+(function () {
+  var site = "https://haoli-ku.github.io/Hao-Parents-AI-Lecture/";
+  var dir = "en/topics/word-to-latex/";
+  var embedded = false;
+  try { embedded = window.top !== window.self; } catch (error) { embedded = true; }
+  if (!embedded) return;
+  var base = document.createElement("base");
+  base.href = site + dir;
+  document.head.appendChild(base);
+  document.addEventListener("click", function (event) {
+    if (event.button !== 0 || event.defaultPrevented || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+    var link = event.target && event.target.closest ? event.target.closest("a[href]") : null;
+    if (!link || link.hasAttribute("download")) return;
+    if (link.target && link.target !== "_self") return;
+    var href = link.getAttribute("href");
+    if (!href || href.charAt(0) === "#" || /^(?:[a-z][a-z0-9+.-]*:|\/\/)/i.test(href)) return;
+    event.preventDefault();
+    window.location.assign(new URL(href, site + dir).href);
+  }, true);
+})();
+</script>
+<script>window.courseStrings = {"menu_open": "Open navigation menu", "menu_close": "Close navigation menu", "copy": "Copy", "copied": "Copied", "copy_failed": "Please select it manually", "status_draft": "Draft", "status_followup": "Follow-up", "topic": "Topic", "lesson_n": "Lesson {n}", "sections_found": "Found {n} section|Found {n} sections", "search_index_missing": "The search index didn't load. Please refresh the page.", "search_type": "Type a keyword to start searching.", "search_none": "Nothing found."};</script>
+<link rel="icon" href="../../../assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../../assets/style.css?v=25ded2cd75">
+</head>
+<body class="page-session route-dad">
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header" data-site-header>
+<div class="wrap header-inner">
+<a class="brand" href="../../index.html"><span class="brand-mark" aria-hidden="true">AI</span><span class="brand-text"><span class="brand-name">AI Lessons for Mum & Dad</span><span class="brand-role">Family course</span></span></a>
+<nav class="site-nav" id="siteNav" aria-label="Main navigation"><a href="../../index.html">Home</a><a href="../../topics/index.html" class="is-active" aria-current="true">Topics</a><a href="../../dad/index.html">Dad</a><a href="../../mom/index.html">Mum</a><a href="../../gallery/index.html">Odds & Ends</a></nav>
+<form class="header-search" action="../../search.html" method="get" role="search">
+<label class="sr-only" for="header-q">Search the course</label>
+<input id="header-q" name="q" type="search" placeholder="Search the course" autocomplete="off">
+<button type="submit">Search</button>
+</form>
+<nav class="lang-switch" aria-label="Language"><a href="../../../topics/word-to-latex/03-template.html" hreflang="zh-CN" lang="zh-CN" title="中文">中文</a><a href="../../../en/topics/word-to-latex/03-template.html" hreflang="en-GB" lang="en-GB" title="English" aria-current="true">EN</a></nav>
+<button class="menu-toggle" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="siteNav"><span class="menu-icon" aria-hidden="true"></span></button>
+</div>
+</header>
+<main id="main"><article class="lesson-page route-dad"><div class="wrap">
+<nav class="breadcrumb" aria-label="Breadcrumb"><a href="../../index.html">Home</a><span aria-hidden="true">/</span><a href="../index.html">Topics</a><span aria-hidden="true">/</span><a href="index.html">Turning a technical document into a book</a><span aria-hidden="true">/</span><span>Lesson 3</span></nav>
+<header class="lesson-hero">
+<p class="eyebrow">Topic · Turning a technical document into a book · Lesson 3 · Dad</p>
+<h1>Building a Chinese technical book template that compiles</h1>
+<p class="lesson-summary">Choose an Overleaf template and adapt it into a Chinese template that covers chapters, figures, tables, formulas, TikZ, code and an index.</p>
+</header>
+<div class="lesson-layout">
+<aside class="toc" aria-label="Steps in this lesson"><p class="toc-title">Steps in this lesson</p><nav class="toc-nav"><a href="#step-1"><span class="toc-num">01</span><span>See what a book needs</span></a><a href="#step-2"><span class="toc-num">02</span><span>Choose a template and keep a record of where it came from</span></a><a href="#step-3"><span class="toc-num">03</span><span>Build the book&#x27;s skeleton</span></a><a href="#step-4"><span class="toc-num">04</span><span>Finish the body text layout</span></a><a href="#step-5"><span class="toc-num">05</span><span>Add figures, tables, formulas and units</span></a><a href="#step-6"><span class="toc-num">06</span><span>Add TikZ, code and note boxes</span></a><a href="#step-7"><span class="toc-num">07</span><span>Add references, appendices and an index</span></a><a href="#step-8"><span class="toc-num">08</span><span>Compile in two places, check and hand over the template</span></a></nav></aside>
+<div class="lesson-body" id="session"><p>In Lesson 2 you compiled a two-chapter Chinese practice project and had a first look at the Overleaf template gallery. Today isn't about adding a cover to those two chapters. It's about turning the template you choose into <strong>a Chinese technical book template that you can copy for the next Word document too</strong>.</p>
+<p>Start with two reference files:</p>
+<ul>
+<li><a href="../../../assets/topics/word-to-latex/examples/chinese-book-template.zip" download>Chinese technical book template (ZIP of the source)</a></li>
+<li><a href="../../../assets/topics/word-to-latex/examples/chinese-book-template-preview.pdf" download>Preview of the compiled result (PDF)</a></li>
+</ul>
+<p>The reference template uses made-up content only. It's there to compare against, so you can see what a book should have. It <strong>doesn't replace</strong> the template you pick on Overleaf. Your job is to fill in whatever your own template is missing. If a document class and a package clash, keep the feature and find another way to build it. Don't delete chapters just to get it to compile.</p>
+<h2 id="step-1">1. See what a book needs</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Group</th>
+<th>What a book usually has</th>
+<th>How this lesson handles it</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Front matter</td>
+<td>Cover, copyright/edition page, preface, table of contents, list of figures, list of tables, notation/glossary</td>
+<td>Build the skeleton first, and put all of these in the front matter</td>
+</tr>
+<tr>
+<td>Main text</td>
+<td>Parts/chapters/sections, chapter opening pages, headers and footers, page numbers, footnotes, lists, quotations</td>
+<td>Use Chinese fonts and one consistent set of heading levels</td>
+</tr>
+<tr>
+<td>Figures</td>
+<td>Single figures, subfigures, side-by-side figures, captions, references from the text</td>
+<td>Test images, subfigures, captions and cross-references once each</td>
+</tr>
+<tr>
+<td>Tables</td>
+<td>Three-line (booktabs-style) tables, fixed-width tables, numeric tables, wide landscape tables, tables that run over several pages</td>
+<td>Use <code>siunitx</code> for numeric tables and <code>pdflscape</code> for landscape pages</td>
+</tr>
+<tr>
+<td>Formulas/units</td>
+<td>Numbered equations, multi-line aligned equations, SI values and units</td>
+<td>Test equation numbers, <code>\qty</code> and a table with units once each</td>
+</tr>
+<tr>
+<td>TikZ</td>
+<td>Flowcharts/block diagrams, labelled coordinate plots, a timeline or a simple <code>pgfplots</code> chart</td>
+<td>Keep each diagram's source in its own file, with one shared style</td>
+</tr>
+<tr>
+<td>Code/notes</td>
+<td>Code listings, line numbers, line wrapping, tip/warning boxes</td>
+<td><code>listings</code> + <code>tcolorbox</code></td>
+</tr>
+<tr>
+<td>References/links</td>
+<td>PDF bookmarks, metadata, Chinese names for "figure", "table" and "equation"</td>
+<td><code>hyperref</code> + <code>cleveref</code></td>
+</tr>
+<tr>
+<td>Back matter</td>
+<td>Appendices A/B, bibliography, index, glossary</td>
+<td>Appendices and the index both appear in the table of contents</td>
+</tr>
+<tr>
+<td>Handover</td>
+<td>Template README, <code>latexmkrc</code>, compile command, version/licence, known issues</td>
+<td>Write it all down so the next document can reuse it straight away</td>
+</tr>
+</tbody>
+</table></div>
+<p>Build the skeleton first, then add features one group at a time. Compile after each group. If a group doesn't work, stop there and don't move on to the next one. Fill in the checklist from what you actually see in the PDF. Don't tick anything just because the AI says "done".</p>
+<h2 id="step-2">2. Choose a template and keep a record of where it came from</h2>
+<p>Open the <a href="https://www.overleaf.com/gallery/tagged/book" target="_blank" rel="noopener">Overleaf Books template gallery</a> and look at two or three candidates together. Dad picks out the cover, body text, chapter headings and page headers he likes. Then check that the template:</p>
+<ul>
+<li>compiles normally on Overleaf;</li>
+<li>lets you download the complete source as a ZIP, not just a PDF;</li>
+<li>has files, packages and dependencies you can understand;</li>
+<li>states its licence on its page, and the licence allows you to adapt it for these lessons;</li>
+<li>supports XeLaTeX/<code>ctex</code>, or is easy to switch to Chinese;</li>
+<li>isn't too complicated, so you can add appendices, a bibliography and TikZ bit by bit.</li>
+</ul>
+<p>Download the source ZIP from the project you've chosen. The source ZIP and the PDF are two separate downloads: a PDF is not the template's source. In a private place on Dad's Mac, create <code>Technical-Publishing/template/original-overleaf/</code> and <code>template/technical-book/</code>. The first holds the original ZIP, a note of the link it came from and an unzipped read-only copy. The second holds a copy of it that you can change. Check the chosen template's page for its actual licence and whether you may share it again. This course doesn't publish the source of the template Dad picks.</p>
+<h2 id="step-3">3. Build the book's skeleton</h2>
+<p>First get the <em>structure of the book</em> in place. Don't worry about the finishing touches yet. A working skeleton looks roughly like this:</p>
+<pre><code class="language-latex">\begin{document}
+\frontmatter
+\input{frontmatter/titlepage}
+\input{frontmatter/copyright}
+\input{frontmatter/preface}
+\tableofcontents
+\listoffigures
+\listoftables
+\input{frontmatter/notation}
+
+\mainmatter
+\input{chapters/chapter-01}
+\input{chapters/chapter-02}
+
+\appendix
+\input{appendix/appendix-a}
+\input{appendix/appendix-b}
+
+\backmatter
+\printbibliography[title=参考文献]
+\printindex
+\end{document}
+</code></pre>
+<p><code>参考文献</code> is the Chinese heading for the bibliography; it stays in Chinese because readers of the book will see it.</p>
+<p>At the same time, add:</p>
+<ul>
+<li>page setup: A4, inner and outer margins, binding offset;</li>
+<li>Chinese fonts: Song (a serif style) for body text, Hei (a sans-serif style) or Song for headings, and a monospaced font for code;</li>
+<li>page numbers: Roman numerals in the front matter, Arabic numerals in the main text, carrying on through the appendices;</li>
+<li>chapter opening pages, headers and footers, and how many heading levels the table of contents shows;</li>
+<li>a placeholder cover, a copyright/edition page, a preface and a notation/glossary page;</li>
+<li>two placeholder chapters in the main text and one placeholder appendix.</li>
+</ul>
+<p>Get just this skeleton to compile before adding any content. You can compare directly with <code>main.tex</code> and <code>frontmatter/</code> in the reference template.</p>
+<h2 id="step-4">4. Finish the body text layout</h2>
+<p>Check each of these:</p>
+<ol>
+<li>Chinese punctuation, mixed Chinese and English text, paragraph indents and line spacing;</li>
+<li>chapter/section/subsection levels and the spacing between them;</li>
+<li>footnotes, lists, quotations, and theorem/definition/example blocks;</li>
+<li>captions below figures and above tables, or another placement used consistently;</li>
+<li>page headers that show the chapter or section name, with page numbers that never repeat or skip.</li>
+</ol>
+<p>You can use <code>amsthm</code> for theorem-style blocks:</p>
+<pre><code class="language-latex">\newtheorem{definition}{定义}[chapter]
+\newtheorem{example}{例}[chapter]
+</code></pre>
+<p><code>定义</code> means "Definition" and <code>例</code> means "Example". They stay in Chinese because they're printed in the book.</p>
+<h2 id="step-5">5. Add figures, tables, formulas and units</h2>
+<p>This group is where things most often <em>look</em> fine but don't actually work. Go through it item by item:</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Item</th>
+<th>What made-up content to test with</th>
+<th>What to check in the PDF</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Single figure and subfigures</td>
+<td>One diagram, plus two subfigures each with its own caption</td>
+<td>Sharpness, subfigure numbering, main caption, references from the text</td>
+</tr>
+<tr>
+<td>Three-line table</td>
+<td>A sample table with decimals</td>
+<td>Header row, every cell's data, numbers lined up</td>
+</tr>
+<tr>
+<td>Wide landscape table</td>
+<td>A table with a lot of columns</td>
+<td>The landscape page is rotated correctly and the header is readable</td>
+</tr>
+<tr>
+<td>Multi-page table</td>
+<td>A data table that runs over several pages</td>
+<td>The header repeats on each new page and rows don't break badly</td>
+</tr>
+<tr>
+<td>Formulas</td>
+<td>One numbered equation and one multi-line aligned equation</td>
+<td>Numbering, alignment, references from the text</td>
+</tr>
+<tr>
+<td>SI units</td>
+<td><code>12.5 mm</code>, <code>23 °C</code>, <code>4.2 kW/m²</code></td>
+<td>No numbers or units go missing, and table columns line up using S columns</td>
+</tr>
+</tbody>
+</table></div>
+<p>A <code>siunitx</code> example:</p>
+<pre><code class="language-latex">\qty{12.5}{\milli\metre}
+\qty{23}{\celsius}
+\begin{tabular}{S[table-format=2.1]S[table-format=1.1]}
+\toprule
+{长度 / \si{\milli\metre}} &amp; {温度 / \si{\celsius}} \\
+\midrule
+12.5 &amp; 23.0 \\
+8.0  &amp; 22.4 \\
+\bottomrule
+\end{tabular}
+</code></pre>
+<p>The column headings <code>长度</code> and <code>温度</code> mean "length" and "temperature".</p>
+<p>Use <code>pdflscape</code> for landscape pages and <code>longtable</code> for long tables. Page through the PDF to check that the header and page number are the right way round on both.</p>
+<h2 id="step-6">6. Add TikZ, code and note boxes</h2>
+<p>For TikZ, make one flowchart first, then one labelled diagram with coordinates. The key points: <strong>each diagram's source in its own file, one shared style, and one reference to it from the text</strong>:</p>
+<pre><code class="language-latex">\tikzset{
+  box/.style={draw=teal,fill=teal!8,rounded corners=2pt,
+    minimum width=2.7cm,minimum height=1.1cm,align=center},
+  arrow/.style={-{Latex[length=2.4mm]},thick,draw=teal}
+}
+\begin{tikzpicture}[node distance=1.1cm and 1.2cm]
+  \node[box] (a) {采集输入};
+  \node[box,right=of a] (b) {检查条件};
+  \node[box,right=of b] (c) {执行任务};
+  \draw[arrow] (a) -- (b);
+  \draw[arrow] (b) -- (c);
+\end{tikzpicture}
+</code></pre>
+<p>The three boxes read "collect input", "check conditions" and "run the task".</p>
+<p>Then add:</p>
+<ul>
+<li>code listings with <code>listings</code>: line numbers, line wrapping and a caption. Put Chinese explanations in the body text, not inside the code;</li>
+<li>tip/warning boxes with <code>tcolorbox</code>, titled 「提示」 (Tip), 「注意」 (Caution) or 「核对」 (Check);</li>
+<li>one simple <code>pgfplots</code> chart or a timeline, to show the template can draw data charts and not just boxes.</li>
+</ul>
+<p>Don't put code or technical data from the real Word document into the template. Use made-up examples only.</p>
+<h2 id="step-7">7. Add references, appendices and an index</h2>
+<ul>
+<li><code>hyperref</code>: PDF bookmarks, title, author, link colours;</li>
+<li><code>cleveref</code>: Chinese names in cross-references: 图 (figure), 表 (table), 式 (equation), 章 (chapter) and 节 (section);</li>
+<li>bibliography: choose just one approach. The reference template uses <code>biblatex</code> + <code>biber</code>;</li>
+<li>appendices: after <code>\appendix</code>, add Appendix A (quick reference for diagrams and formulas) and Appendix B (terms and checklists), and make sure the appendices appear in the table of contents;</li>
+<li>index: <code>imakeidx</code> + <code>\index{}</code> + <code>\printindex</code>, with at least 10 entries;</li>
+<li>glossary: start with a table in an appendix. An automatic glossary with <code>glossaries</code> is optional; leaving it out avoids bringing in too many tools at once.</li>
+</ul>
+<p>Appendix skeleton:</p>
+<pre><code class="language-latex">\appendix
+\chapter{图示与公式速查}
+\chapter{术语与检查表}
+</code></pre>
+<p>The two Chinese chapter titles are "Quick reference: diagrams and formulas" and "Terms and checklists".</p>
+<p>If your Mac or Overleaf doesn't run <code>biber</code>/<code>makeindex</code> automatically, write down the compile command you actually used and the error. Don't skip the bibliography or the index and then record it as "passed".</p>
+<h2 id="step-8">8. Compile in two places, check and hand over the template</h2>
+<p>First compile on your Mac:</p>
+<pre><code class="language-sh">latexmk -xelatex main.tex
+</code></pre>
+<p>Then upload a working copy that contains <strong>only made-up content</strong> to your own Overleaf project and compile it once with XeLaTeX. Once both work, fill in the checklist item by item:</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Check</th>
+<th>Result</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Cover, copyright page, preface, table of contents, list of figures, list of tables</td>
+<td>To check</td>
+</tr>
+<tr>
+<td>Roman page numbers in the front matter, Arabic in the main text, continuing in the appendices</td>
+<td>To check</td>
+</tr>
+<tr>
+<td>Chinese punctuation, fonts embedded, no missing characters</td>
+<td>To check</td>
+</tr>
+<tr>
+<td>Single figures, subfigures, captions, references from the text</td>
+<td>To check</td>
+</tr>
+<tr>
+<td>Three-line tables, numeric tables, landscape tables, long tables</td>
+<td>To check</td>
+</tr>
+<tr>
+<td>Formulas, SI units, cross-references</td>
+<td>To check</td>
+</tr>
+<tr>
+<td>TikZ arrows, labels, size when printed</td>
+<td>To check</td>
+</tr>
+<tr>
+<td>Code listings, note boxes, theorems</td>
+<td>To check</td>
+</tr>
+<tr>
+<td>Bibliography, index, PDF bookmarks</td>
+<td>To check</td>
+</tr>
+<tr>
+<td>Compiles both on your Mac and on Overleaf</td>
+<td>To check</td>
+</tr>
+<tr>
+<td>Template README, version, licence, known issues</td>
+<td>To check</td>
+</tr>
+</tbody>
+</table></div>
+<p>Finally, write a <code>README.md</code> for the template that covers:</p>
+<ul>
+<li>the engine and the compile command;</li>
+<li>what each folder holds;</li>
+<li>the features it includes;</li>
+<li>known limitations;</li>
+<li>where it came from and its licence;</li>
+<li>the version date.</li>
+</ul>
+<p>You're done when Dad can find, in <code>template/technical-book/</code>, the main file, the two chapters, the appendices, TikZ, tables, code, the README and the latest PDF, and the checklist has no required items left open. Keep <code>original-overleaf/</code> read-only, and don't mistake the made-up sample for the Word document's text. In Lesson 4 this checked template goes into the long-term project folder, and the first Word document gets a workspace of its own.</p></div>
+</div>
+<nav class="lesson-pager" aria-label="Lesson navigation">
+<a class="pager-link" href="02-compile-and-annotate.html"><span class="pager-label">Previous lesson</span><span class="pager-title">Lesson 2 · Compiling Chinese LaTeX and annotating the PDF</span></a>
+<a class="pager-link pager-home" href="index.html"><span class="pager-label">Topic</span><span class="pager-title">Back to Turning a technical document into a book</span></a>
+<a class="pager-link" href="04-project-layout.html"><span class="pager-label">Next lesson</span><span class="pager-title">Lesson 4 · Keeping the template source, the general template and the project apart</span></a>
+</nav>
+</div></article></main>
+<footer class="site-footer"><div class="wrap footer-inner">
+<div class="footer-brand"><span class="brand-mark" aria-hidden="true">AI</span><span><strong>Mac & AI Lessons for Mum and Dad</strong><small>A family course · Updated as we go</small></span></div>
+<nav class="footer-nav" aria-label="Footer navigation"><a href="../../index.html">Home</a><a href="../../topics/index.html">Topics</a><a href="../../dad/index.html">Dad</a><a href="../../mom/index.html">Mum</a><a href="../../gallery/index.html">Odds & Ends</a><a href="../../search.html">Search</a><a href="https://haoli-ku.github.io/Hao-Parents-AI-Lecture/en/topics/word-to-latex/03-template.html" target="_blank" rel="noopener">Open in browser</a></nav>
+<p class="footer-copy" lang="en-GB">© 2026 Hao Li · <a href="mailto:hli@sdu.dk">hli@sdu.dk</a> · Content <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a> · Code <a href="https://github.com/HaoLI-KU/Hao-Parents-AI-Lecture/blob/main/LICENSE" target="_blank" rel="noopener">MIT</a></p>
+</div></footer>
+<script defer src="../../../assets/ui.js?v=25ded2cd75"></script>
+</body>
+</html>

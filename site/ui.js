@@ -1,4 +1,14 @@
 (() => {
+  // Interface text comes from window.courseStrings (site/i18n.py), one set per language.
+  const uiText = (key, n) => {
+    const strings = window.courseStrings || {};
+    let value = strings[key] || key;
+    if (n !== undefined) {
+      const forms = value.split('|');
+      value = (forms.length > 1 && n !== 1 ? forms[1] : forms[0]).replace('{n}', n);
+    }
+    return value;
+  };
 
 const SITE_URL = 'https://haoli-ku.github.io/Hao-Parents-AI-Lecture/';
 
@@ -46,12 +56,12 @@ absolutiseSiteLinks();
     const closeMenu = () => {
       nav.classList.remove('is-open');
       toggle.setAttribute('aria-expanded', 'false');
-      toggle.setAttribute('aria-label', '打开导航菜单');
+      toggle.setAttribute('aria-label', uiText('menu_open'));
     };
     toggle.addEventListener('click', () => {
       const open = nav.classList.toggle('is-open');
       toggle.setAttribute('aria-expanded', String(open));
-      toggle.setAttribute('aria-label', open ? '关闭导航菜单' : '打开导航菜单');
+      toggle.setAttribute('aria-label', uiText(open ? 'menu_close' : 'menu_open'));
     });
     document.addEventListener('keydown', (event) => {
       if (event.key === 'Escape') closeMenu();
@@ -111,8 +121,8 @@ absolutiseSiteLinks();
         }
         area.remove();
       }
-      button.textContent = copied ? '已复制' : '请手动选择';
-      setTimeout(() => { button.textContent = '复制'; }, 2200);
+      button.textContent = uiText(copied ? 'copied' : 'copy_failed');
+      setTimeout(() => { button.textContent = uiText('copy'); }, 2200);
     });
   });
 

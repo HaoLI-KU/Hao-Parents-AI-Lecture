@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en-GB" data-page-dir="en/topics/word-to-latex/" data-page-path="en/topics/word-to-latex/02-compile-and-annotate.html">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Compiling Chinese LaTeX and annotating the PDF · Mac &amp; AI Lessons for Mum and Dad</title>
+<meta name="description" content="Compile a Chinese PDF on your Mac, leave an annotation tied to a spot on the page, change the source, compile again and check the result.">
+<meta name="theme-color" content="#f7f6f2">
+<link rel="alternate" hreflang="zh-CN" href="https://haoli-ku.github.io/Hao-Parents-AI-Lecture/topics/word-to-latex/02-compile-and-annotate.html">
+<link rel="alternate" hreflang="en-GB" href="https://haoli-ku.github.io/Hao-Parents-AI-Lecture/en/topics/word-to-latex/02-compile-and-annotate.html">
+<link rel="alternate" hreflang="x-default" href="https://haoli-ku.github.io/Hao-Parents-AI-Lecture/topics/word-to-latex/02-compile-and-annotate.html">
+<script data-embed-nav>
+(function () {
+  var site = "https://haoli-ku.github.io/Hao-Parents-AI-Lecture/";
+  var dir = "en/topics/word-to-latex/";
+  var embedded = false;
+  try { embedded = window.top !== window.self; } catch (error) { embedded = true; }
+  if (!embedded) return;
+  var base = document.createElement("base");
+  base.href = site + dir;
+  document.head.appendChild(base);
+  document.addEventListener("click", function (event) {
+    if (event.button !== 0 || event.defaultPrevented || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+    var link = event.target && event.target.closest ? event.target.closest("a[href]") : null;
+    if (!link || link.hasAttribute("download")) return;
+    if (link.target && link.target !== "_self") return;
+    var href = link.getAttribute("href");
+    if (!href || href.charAt(0) === "#" || /^(?:[a-z][a-z0-9+.-]*:|\/\/)/i.test(href)) return;
+    event.preventDefault();
+    window.location.assign(new URL(href, site + dir).href);
+  }, true);
+})();
+</script>
+<script>window.courseStrings = {"menu_open": "Open navigation menu", "menu_close": "Close navigation menu", "copy": "Copy", "copied": "Copied", "copy_failed": "Please select it manually", "status_draft": "Draft", "status_followup": "Follow-up", "topic": "Topic", "lesson_n": "Lesson {n}", "sections_found": "Found {n} section|Found {n} sections", "search_index_missing": "The search index didn't load. Please refresh the page.", "search_type": "Type a keyword to start searching.", "search_none": "Nothing found."};</script>
+<link rel="icon" href="../../../assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../../assets/style.css?v=25ded2cd75">
+</head>
+<body class="page-session route-dad">
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header" data-site-header>
+<div class="wrap header-inner">
+<a class="brand" href="../../index.html"><span class="brand-mark" aria-hidden="true">AI</span><span class="brand-text"><span class="brand-name">AI Lessons for Mum & Dad</span><span class="brand-role">Family course</span></span></a>
+<nav class="site-nav" id="siteNav" aria-label="Main navigation"><a href="../../index.html">Home</a><a href="../../topics/index.html" class="is-active" aria-current="true">Topics</a><a href="../../dad/index.html">Dad</a><a href="../../mom/index.html">Mum</a><a href="../../gallery/index.html">Odds & Ends</a></nav>
+<form class="header-search" action="../../search.html" method="get" role="search">
+<label class="sr-only" for="header-q">Search the course</label>
+<input id="header-q" name="q" type="search" placeholder="Search the course" autocomplete="off">
+<button type="submit">Search</button>
+</form>
+<nav class="lang-switch" aria-label="Language"><a href="../../../topics/word-to-latex/02-compile-and-annotate.html" hreflang="zh-CN" lang="zh-CN" title="中文">中文</a><a href="../../../en/topics/word-to-latex/02-compile-and-annotate.html" hreflang="en-GB" lang="en-GB" title="English" aria-current="true">EN</a></nav>
+<button class="menu-toggle" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="siteNav"><span class="menu-icon" aria-hidden="true"></span></button>
+</div>
+</header>
+<main id="main"><article class="lesson-page route-dad"><div class="wrap">
+<nav class="breadcrumb" aria-label="Breadcrumb"><a href="../../index.html">Home</a><span aria-hidden="true">/</span><a href="../index.html">Topics</a><span aria-hidden="true">/</span><a href="index.html">Turning a technical document into a book</a><span aria-hidden="true">/</span><span>Lesson 2</span></nav>
+<header class="lesson-hero">
+<p class="eyebrow">Topic · Turning a technical document into a book · Lesson 2 · Dad</p>
+<h1>Compiling Chinese LaTeX and annotating the PDF</h1>
+<p class="lesson-summary">Compile a Chinese PDF on your Mac, leave an annotation tied to a spot on the page, change the source, compile again and check the result.</p>
+</header>
+<div class="lesson-layout">
+<aside class="toc" aria-label="Steps in this lesson"><p class="toc-title">Steps in this lesson</p><nav class="toc-nav"><a href="#step-1"><span class="toc-num">01</span><span>Open a practice copy</span></a><a href="#step-2"><span class="toc-num">02</span><span>Leave an annotation tied to a spot on the page</span></a><a href="#step-3"><span class="toc-num">03</span><span>Know where to find templates later</span></a></nav></aside>
+<div class="lesson-body" id="session"><p>This lesson uses a made-up Chinese LaTeX manual with two chapters. The aim is to go round the whole loop once: open the project, compile it, leave an annotation on the PDF, find the matching place in the source, change it, compile again and check the PDF. Then you can take the same method to your own technical document.</p>
+<h2 id="step-1">1. Open a practice copy</h2>
+<ol>
+<li>Download the <a href="../../../assets/topics/word-to-latex/examples/chinese-manual.zip" download>Chinese manual practice project (ZIP)</a> and unzip it into <strong>Documents</strong> in Finder. Keep the original ZIP and work only in the unzipped <code>chinese-manual</code> copy.</li>
+<li>Open the whole practice folder in DeepSeek Harness, and make sure the workspace points to the unzipped copy.</li>
+</ol>
+<p>Give Harness the task below. It should actually run the compile and tell you where it saved the new PDF.</p>
+<div class="prompt"><div class="prompt-head"><span class="prompt-label">Prompt</span><button class="prompt-copy" type="button" aria-label="Copy prompt">Copy</button></div><pre><code class="language-text">The current workspace is a Chinese LaTeX practice copy that I've just unzipped. First look at main.tex and the chapters/ folder, and work out which file is the compile entry point and how it brings in the two chapters.
+Compile the main file with XeLaTeX from the MacTeX already installed on this Mac, running it enough times for the table of contents to update. Actually run it, then tell me the path of the PDF this run produced and whether the compile succeeded.
+If it fails, point out the first important error in the log and the file it involves. Make only the fixes you need, and only inside this practice copy, then try again. If you need to install software or change any system settings, ask me first.
+I'll open the PDF from this run and check the cover, the table of contents and the two Chinese chapters.
+</code></pre></div>
+<p>When it has finished, open the PDF that Harness reported and check the cover, the table of contents and both Chinese chapters. Check the file's modified time to make sure it comes from this compile, not an older one.</p>
+<h2 id="step-2">2. Leave an annotation tied to a spot on the page</h2>
+<ol>
+<li>In the Harness preview, make sure the <code>dsh-quote-annotate-pro</code> plugin is turned on. Select the title on the cover and add this annotation: change it to 「爸爸的技术手册练习」 ("Dad's technical manual practice").</li>
+<li>In the list of annotations, check that the selected text is right, then send the annotation to the current conversation.</li>
+</ol>
+<p>Once the selected annotation has been sent, you can carry on giving instructions in the same conversation.</p>
+<div class="prompt"><div class="prompt-head"><span class="prompt-label">Prompt</span><button class="prompt-copy" type="button" aria-label="Copy prompt">Copy</button></div><pre><code class="language-text">Read the PDF annotation I've just sent. Before changing anything, tell me the original text it selects, which .tex source file that text is in, and the exact wording you plan to change it to. Keep the new title in Chinese, exactly as written in my annotation.
+Wait until I've checked the location. Then change only that one place and compile the main file again. Tell me the path of the PDF produced this time.
+I'll open the new PDF and check that the title has changed and that the table of contents and both Chinese chapters still read properly.
+</code></pre></div>
+<p>Dad checks the location Harness found against <code>main.tex</code>, then lets it make the change and compile again. Open the new PDF and check the new title, the table of contents and both chapters. If the annotation plugin can't find the spot on your Mac, just give Harness <code>main.tex</code> and the original title text, and practise with the same steps: locate, change, compile again.</p>
+<h2 id="step-3">3. Know where to find templates later</h2>
+<p>Today you used the Chinese LaTeX practice files that come with the lesson. Next lesson, we'll look through the <a href="https://www.overleaf.com/gallery/tagged/book" target="_blank" rel="noopener">Books category</a> of the <a href="https://www.overleaf.com/gallery" target="_blank" rel="noopener">official Overleaf template gallery</a> with Dad, pick a template he likes, and use made-up content to turn it into a multi-chapter Chinese technical book that compiles. Today, just browse the layouts and learn where to find them. You don't need to decide on one yet.</p>
+<p>This lesson is done when Dad can select text in the Harness preview, submit an annotation, and see the new title in the recompiled PDF. Check that the table of contents and both chapters still read properly. In Lesson 3 we'll choose an Overleaf template and build the Chinese technical book template that the rest of the course uses.</p></div>
+</div>
+<nav class="lesson-pager" aria-label="Lesson navigation">
+<a class="pager-link" href="01-project-goal.html"><span class="pager-label">Previous lesson</span><span class="pager-title">Lesson 1 · Setting the goal for Word to LaTeX</span></a>
+<a class="pager-link pager-home" href="index.html"><span class="pager-label">Topic</span><span class="pager-title">Back to Turning a technical document into a book</span></a>
+<a class="pager-link" href="03-template.html"><span class="pager-label">Next lesson</span><span class="pager-title">Lesson 3 · Building a Chinese technical book template that compiles</span></a>
+</nav>
+</div></article></main>
+<footer class="site-footer"><div class="wrap footer-inner">
+<div class="footer-brand"><span class="brand-mark" aria-hidden="true">AI</span><span><strong>Mac & AI Lessons for Mum and Dad</strong><small>A family course · Updated as we go</small></span></div>
+<nav class="footer-nav" aria-label="Footer navigation"><a href="../../index.html">Home</a><a href="../../topics/index.html">Topics</a><a href="../../dad/index.html">Dad</a><a href="../../mom/index.html">Mum</a><a href="../../gallery/index.html">Odds & Ends</a><a href="../../search.html">Search</a><a href="https://haoli-ku.github.io/Hao-Parents-AI-Lecture/en/topics/word-to-latex/02-compile-and-annotate.html" target="_blank" rel="noopener">Open in browser</a></nav>
+<p class="footer-copy" lang="en-GB">© 2026 Hao Li · <a href="mailto:hli@sdu.dk">hli@sdu.dk</a> · Content <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a> · Code <a href="https://github.com/HaoLI-KU/Hao-Parents-AI-Lecture/blob/main/LICENSE" target="_blank" rel="noopener">MIT</a></p>
+</div></footer>
+<script defer src="../../../assets/ui.js?v=25ded2cd75"></script>
+</body>
+</html>

@@ -6,6 +6,9 @@
 <title>在 VS Code 里用 Copilot Chat 接 DeepSeek · 爸妈的 Mac 与 AI 课</title>
 <meta name="description" content="安装 VS Code 和 Copilot Chat，用 Custom Endpoint 接入 DeepSeek，发测试并核对模型、推理档位和 Key 的存放。">
 <meta name="theme-color" content="#f7f6f2">
+<link rel="alternate" hreflang="zh-CN" href="https://haoli-ku.github.io/Hao-Parents-AI-Lecture/topics/ai/04-vscode-copilot.html">
+<link rel="alternate" hreflang="en-GB" href="https://haoli-ku.github.io/Hao-Parents-AI-Lecture/en/topics/ai/04-vscode-copilot.html">
+<link rel="alternate" hreflang="x-default" href="https://haoli-ku.github.io/Hao-Parents-AI-Lecture/topics/ai/04-vscode-copilot.html">
 <script data-embed-nav>
 (function () {
   var site = "https://haoli-ku.github.io/Hao-Parents-AI-Lecture/";
@@ -28,8 +31,9 @@
   }, true);
 })();
 </script>
+<script>window.courseStrings = {"menu_open": "打开导航菜单", "menu_close": "关闭导航菜单", "copy": "复制", "copied": "已复制", "copy_failed": "请手动选择", "status_draft": "草稿", "status_followup": "后续课", "topic": "专题", "lesson_n": "第 {n} 讲", "sections_found": "找到 {n} 个段落", "search_index_missing": "搜索索引没有加载，请刷新页面。", "search_type": "输入关键词开始搜索。", "search_none": "没有找到相关内容。"};</script>
 <link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="../../assets/style.css?v=4d410bd3fa">
+<link rel="stylesheet" href="../../assets/style.css?v=25ded2cd75">
 </head>
 <body class="page-session route-both">
 <a class="skip-link" href="#main">跳到正文</a>
@@ -42,6 +46,7 @@
 <input id="header-q" name="q" type="search" placeholder="搜索课程" autocomplete="off">
 <button type="submit">搜索</button>
 </form>
+<nav class="lang-switch" aria-label="语言"><a href="../../topics/ai/04-vscode-copilot.html" hreflang="zh-CN" lang="zh-CN" title="中文" aria-current="true">中文</a><a href="../../en/topics/ai/04-vscode-copilot.html" hreflang="en-GB" lang="en-GB" title="English">EN</a></nav>
 <button class="menu-toggle" type="button" aria-label="打开导航菜单" aria-expanded="false" aria-controls="siteNav"><span class="menu-icon" aria-hidden="true"></span></button>
 </div>
 </header>
@@ -58,7 +63,7 @@
 <p>先完成<a href="../../topics/ai/01-models-and-tools.html">AI 入门与基础第 1 讲</a>，手里有自己的 DeepSeek API Key。这一讲不需要 Harness，也不需要买 GitHub Copilot 订阅。</p>
 <h2 id="step-1">1. 安装 VS Code</h2>
 <ol>
-<li>打开 <a href="https://code.visualstudio.com/download" target="_blank" rel="noopener">VS Code 下载页</a>，选 macOS。Apple Silicon 选 Arm64，Intel 选 x64；下载后把应用拖进「应用程序」。</li>
+<li>打开 <a href="https://code.visualstudio.com/download" target="_blank" rel="noopener">VS Code 下载页</a>，选 macOS。Apple 芯片的 Mac 选 Apple silicon，Intel 芯片的 Mac 选 Intel（不确定就选 Universal）；下载后把应用拖进「应用程序」。</li>
 <li>打开 VS Code。如果侧边栏没有 Chat 图标，打开扩展视图，搜索并安装 GitHub Copilot Chat（发布者 GitHub）。装完重开 VS Code。</li>
 <li>打开 Chat。如果提示登录 GitHub，按提示登录自己的免费账户；这一讲只用 Chat 和 BYOK，不需要 Copilot 付费计划。登录后仍看不到 Chat 时，先更新 VS Code 再试。</li>
 </ol>
@@ -210,6 +215,6 @@
 <nav class="footer-nav" aria-label="页脚导航"><a href="../../index.html">首页</a><a href="../../topics/index.html">专题</a><a href="../../dad/index.html">爸爸</a><a href="../../mom/index.html">妈妈</a><a href="../../gallery/index.html">拾趣</a><a href="../../search.html">搜索</a><a href="https://haoli-ku.github.io/Hao-Parents-AI-Lecture/topics/ai/04-vscode-copilot.html" target="_blank" rel="noopener">在浏览器打开</a></nav>
 <p class="footer-copy" lang="zh-CN">© 2026 Hao Li · <a href="mailto:hli@sdu.dk">hli@sdu.dk</a> · 内容 <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a> · 代码 <a href="https://github.com/HaoLI-KU/Hao-Parents-AI-Lecture/blob/main/LICENSE" target="_blank" rel="noopener">MIT</a></p>
 </div></footer>
-<script defer src="../../assets/ui.js?v=4d410bd3fa"></script>
+<script defer src="../../assets/ui.js?v=25ded2cd75"></script>
 </body>
 </html>

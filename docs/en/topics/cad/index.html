@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en-GB" data-page-dir="en/topics/cad/" data-page-path="en/topics/cad/index.html">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Talking to your drawings · Mac &amp; AI Lessons for Mum and Dad</title>
+<meta name="description" content="Start by installing the CADCraft app and cadcraft-cli. Then read the layers, blocks, text and handles in a DWG/DXF file, make precise edits by handle, and re-read the file to check them.">
+<meta name="theme-color" content="#f7f6f2">
+<link rel="alternate" hreflang="zh-CN" href="https://haoli-ku.github.io/Hao-Parents-AI-Lecture/topics/cad/index.html">
+<link rel="alternate" hreflang="en-GB" href="https://haoli-ku.github.io/Hao-Parents-AI-Lecture/en/topics/cad/index.html">
+<link rel="alternate" hreflang="x-default" href="https://haoli-ku.github.io/Hao-Parents-AI-Lecture/topics/cad/index.html">
+<script data-embed-nav>
+(function () {
+  var site = "https://haoli-ku.github.io/Hao-Parents-AI-Lecture/";
+  var dir = "en/topics/cad/";
+  var embedded = false;
+  try { embedded = window.top !== window.self; } catch (error) { embedded = true; }
+  if (!embedded) return;
+  var base = document.createElement("base");
+  base.href = site + dir;
+  document.head.appendChild(base);
+  document.addEventListener("click", function (event) {
+    if (event.button !== 0 || event.defaultPrevented || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+    var link = event.target && event.target.closest ? event.target.closest("a[href]") : null;
+    if (!link || link.hasAttribute("download")) return;
+    if (link.target && link.target !== "_self") return;
+    var href = link.getAttribute("href");
+    if (!href || href.charAt(0) === "#" || /^(?:[a-z][a-z0-9+.-]*:|\/\/)/i.test(href)) return;
+    event.preventDefault();
+    window.location.assign(new URL(href, site + dir).href);
+  }, true);
+})();
+</script>
+<script>window.courseStrings = {"menu_open": "Open navigation menu", "menu_close": "Close navigation menu", "copy": "Copy", "copied": "Copied", "copy_failed": "Please select it manually", "status_draft": "Draft", "status_followup": "Follow-up", "topic": "Topic", "lesson_n": "Lesson {n}", "sections_found": "Found {n} section|Found {n} sections", "search_index_missing": "The search index didn't load. Please refresh the page.", "search_type": "Type a keyword to start searching.", "search_none": "Nothing found."};</script>
+<link rel="icon" href="../../../assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../../assets/style.css?v=25ded2cd75">
+</head>
+<body class="page-topics">
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header" data-site-header>
+<div class="wrap header-inner">
+<a class="brand" href="../../index.html"><span class="brand-mark" aria-hidden="true">AI</span><span class="brand-text"><span class="brand-name">AI Lessons for Mum & Dad</span><span class="brand-role">Family course</span></span></a>
+<nav class="site-nav" id="siteNav" aria-label="Main navigation"><a href="../../index.html">Home</a><a href="../../topics/index.html" class="is-active" aria-current="page">Topics</a><a href="../../dad/index.html">Dad</a><a href="../../mom/index.html">Mum</a><a href="../../gallery/index.html">Odds & Ends</a></nav>
+<form class="header-search" action="../../search.html" method="get" role="search">
+<label class="sr-only" for="header-q">Search the course</label>
+<input id="header-q" name="q" type="search" placeholder="Search the course" autocomplete="off">
+<button type="submit">Search</button>
+</form>
+<nav class="lang-switch" aria-label="Language"><a href="../../../topics/cad/index.html" hreflang="zh-CN" lang="zh-CN" title="中文">中文</a><a href="../../../en/topics/cad/index.html" hreflang="en-GB" lang="en-GB" title="English" aria-current="true">EN</a></nav>
+<button class="menu-toggle" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="siteNav"><span class="menu-icon" aria-hidden="true"></span></button>
+</div>
+</header>
+<main id="main"><section class="hero hero-route route-dad"><div class="wrap">
+<nav class="breadcrumb" aria-label="Breadcrumb"><a href="../../index.html">Home</a><span aria-hidden="true">/</span><a href="../index.html">Topics</a><span aria-hidden="true">/</span><span>Talking to your drawings</span></nav>
+<p class="eyebrow">Topic · 4 lessons · Dad · <span class="topic-ai">With AI</span></p>
+<h1>Talking to your drawings</h1>
+<p class="lead">Read, edit and check process flow diagrams with CADCraft</p>
+<p>Start by installing the CADCraft app and cadcraft-cli. Then read the layers, blocks, text and handles in a DWG/DXF file, make precise edits by handle, and re-read the file to check them.</p>
+<p class="hero-meta"><span class="chip">4 lessons</span></p>
+</div></section>
+<section class="wrap lesson-section"><div class="section-head"><div class="section-title"><p class="eyebrow">Lessons</p><h2>In order</h2></div><span class="section-note">4 lessons</span></div>
+<div class="lesson-list"><a class="lesson-row" href="01-install-and-inspect.html"><span class="lesson-num">Lesson 1</span><span class="lesson-main"><span class="lesson-title">Install CADCraft and its command-line tool, then look at your first drawing</span><span class="lesson-tags"><span class="chip audience-chip audience-dad">Dad</span></span></span><span class="lesson-arrow" aria-hidden="true">→</span></a><a class="lesson-row" href="02-read-a-drawing.html"><span class="lesson-num">Lesson 2</span><span class="lesson-main"><span class="lesson-title">Let Harness read the layers, blocks and text</span><span class="lesson-tags"><span class="chip audience-chip audience-dad">Dad</span></span></span><span class="lesson-arrow" aria-hidden="true">→</span></a><a class="lesson-row" href="03-edit-and-verify.html"><span class="lesson-num">Lesson 3</span><span class="lesson-main"><span class="lesson-title">Edit by handle, save a copy and check it</span><span class="lesson-tags"><span class="chip audience-chip audience-dad">Dad</span></span></span><span class="lesson-arrow" aria-hidden="true">→</span></a><a class="lesson-row" href="04-batch-and-deliver.html"><span class="lesson-num">Lesson 4</span><span class="lesson-main"><span class="lesson-title">Batch registers, cross-drawing checks and delivery</span><span class="lesson-tags"><span class="chip audience-chip audience-dad">Dad</span></span></span><span class="lesson-arrow" aria-hidden="true">→</span></a></div>
+</section><section class="wrap lesson-section topic-intro"><div class="section-title"><h2>About this topic</h2></div><p>In this topic you give instructions in plain language: you say what to read and what to change, and you ask for a plan first. Harness runs the CADCraft command-line tool and reports back with evidence. Your job is to confirm the scope and check the result in CADCraft or AutoCAD. You install everything once; after that you won't need to type commands yourself.</p></section></main>
+<footer class="site-footer"><div class="wrap footer-inner">
+<div class="footer-brand"><span class="brand-mark" aria-hidden="true">AI</span><span><strong>Mac & AI Lessons for Mum and Dad</strong><small>A family course · Updated as we go</small></span></div>
+<nav class="footer-nav" aria-label="Footer navigation"><a href="../../index.html">Home</a><a href="../../topics/index.html">Topics</a><a href="../../dad/index.html">Dad</a><a href="../../mom/index.html">Mum</a><a href="../../gallery/index.html">Odds & Ends</a><a href="../../search.html">Search</a><a href="https://haoli-ku.github.io/Hao-Parents-AI-Lecture/en/topics/cad/index.html" target="_blank" rel="noopener">Open in browser</a></nav>
+<p class="footer-copy" lang="en-GB">© 2026 Hao Li · <a href="mailto:hli@sdu.dk">hli@sdu.dk</a> · Content <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a> · Code <a href="https://github.com/HaoLI-KU/Hao-Parents-AI-Lecture/blob/main/LICENSE" target="_blank" rel="noopener">MIT</a></p>
+</div></footer>
+<script defer src="../../../assets/ui.js?v=25ded2cd75"></script>
+</body>
+</html>

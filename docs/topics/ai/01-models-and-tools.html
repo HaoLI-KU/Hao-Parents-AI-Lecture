@@ -6,6 +6,9 @@
 <title>认识两层 AI，用自己的账户跑通 Codex · 爸妈的 Mac 与 AI 课</title>
 <meta name="description" content="分清界面与模型，注册 DeepSeek 开放平台、创建密钥、发测试并核对用量。">
 <meta name="theme-color" content="#f7f6f2">
+<link rel="alternate" hreflang="zh-CN" href="https://haoli-ku.github.io/Hao-Parents-AI-Lecture/topics/ai/01-models-and-tools.html">
+<link rel="alternate" hreflang="en-GB" href="https://haoli-ku.github.io/Hao-Parents-AI-Lecture/en/topics/ai/01-models-and-tools.html">
+<link rel="alternate" hreflang="x-default" href="https://haoli-ku.github.io/Hao-Parents-AI-Lecture/topics/ai/01-models-and-tools.html">
 <script data-embed-nav>
 (function () {
   var site = "https://haoli-ku.github.io/Hao-Parents-AI-Lecture/";
@@ -28,8 +31,9 @@
   }, true);
 })();
 </script>
+<script>window.courseStrings = {"menu_open": "打开导航菜单", "menu_close": "关闭导航菜单", "copy": "复制", "copied": "已复制", "copy_failed": "请手动选择", "status_draft": "草稿", "status_followup": "后续课", "topic": "专题", "lesson_n": "第 {n} 讲", "sections_found": "找到 {n} 个段落", "search_index_missing": "搜索索引没有加载，请刷新页面。", "search_type": "输入关键词开始搜索。", "search_none": "没有找到相关内容。"};</script>
 <link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="../../assets/style.css?v=4d410bd3fa">
+<link rel="stylesheet" href="../../assets/style.css?v=25ded2cd75">
 </head>
 <body class="page-session route-both">
 <a class="skip-link" href="#main">跳到正文</a>
@@ -42,6 +46,7 @@
 <input id="header-q" name="q" type="search" placeholder="搜索课程" autocomplete="off">
 <button type="submit">搜索</button>
 </form>
+<nav class="lang-switch" aria-label="语言"><a href="../../topics/ai/01-models-and-tools.html" hreflang="zh-CN" lang="zh-CN" title="中文" aria-current="true">中文</a><a href="../../en/topics/ai/01-models-and-tools.html" hreflang="en-GB" lang="en-GB" title="English">EN</a></nav>
 <button class="menu-toggle" type="button" aria-label="打开导航菜单" aria-expanded="false" aria-controls="siteNav"><span class="menu-icon" aria-hidden="true"></span></button>
 </div>
 </header>
@@ -61,7 +66,13 @@
 <li><strong>界面把结果显示给你。</strong> 先试一句简单的问题，看看能否收到回复。</li>
 <li><strong>最后自己核对。</strong> 如果问的是事实，就对照原文。如果问的是操作，就亲手试一步。</li>
 </ol>
-<figure><img src="../../assets/ai-two-layers.svg" alt="上层是用来交代任务的电脑界面，下层是处理输入并生成回答的模型。" width="840" height="330"><figcaption>上层负责交互，下层生成回答。这台 Mac 的连接方式如下。</figcaption><div class="model-line"><span>上层 · Codex 界面</span><b aria-hidden="true">→</b><span>下层 · DeepSeek 模型</span></div></figure>
+<figure>
+  <img src="../../assets/topics/ai/illustrations/ai-two-layers.svg"
+       alt="上层是用来交代任务的电脑界面，下层是处理输入并生成回答的模型。"
+       width="840" height="330">
+  <figcaption>示意图：上层负责交互，下层生成回答。这台 Mac 的连接方式如下。</figcaption>
+  <div class="model-line"><span>上层 · Codex 界面</span><b aria-hidden="true">→</b><span>下层 · DeepSeek 模型</span></div>
+</figure>
 
 <p>备查：在中国大陆，普通对话用当地可用的 DeepSeek 入口。本地 Codex 接入是否正常，用测试请求和 DeepSeek 账户用量核对。 <a href="https://help.openai.com/en/articles/7947663-chatgpt-supported-countries" target="_blank" rel="noopener">OpenAI 服务支持地区</a></p>
 <h2 id="step-2">2. 用自己的 DeepSeek 账户跑通 Codex</h2>
@@ -131,6 +142,6 @@
 <nav class="footer-nav" aria-label="页脚导航"><a href="../../index.html">首页</a><a href="../../topics/index.html">专题</a><a href="../../dad/index.html">爸爸</a><a href="../../mom/index.html">妈妈</a><a href="../../gallery/index.html">拾趣</a><a href="../../search.html">搜索</a><a href="https://haoli-ku.github.io/Hao-Parents-AI-Lecture/topics/ai/01-models-and-tools.html" target="_blank" rel="noopener">在浏览器打开</a></nav>
 <p class="footer-copy" lang="zh-CN">© 2026 Hao Li · <a href="mailto:hli@sdu.dk">hli@sdu.dk</a> · 内容 <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a> · 代码 <a href="https://github.com/HaoLI-KU/Hao-Parents-AI-Lecture/blob/main/LICENSE" target="_blank" rel="noopener">MIT</a></p>
 </div></footer>
-<script defer src="../../assets/ui.js?v=4d410bd3fa"></script>
+<script defer src="../../assets/ui.js?v=25ded2cd75"></script>
 </body>
 </html>

@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="en-GB" data-page-dir="en/topics/word-to-latex/" data-page-path="en/topics/word-to-latex/05-project-rules.html">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Writing the project&#x27;s entry point, roadmap and content rules · Mac &amp; AI Lessons for Mum and Dad</title>
+<meta name="description" content="Write AGENTS.md, ROADMAP.md and the standards, then open a new conversation to check what Harness actually read.">
+<meta name="theme-color" content="#f7f6f2">
+<link rel="alternate" hreflang="zh-CN" href="https://haoli-ku.github.io/Hao-Parents-AI-Lecture/topics/word-to-latex/05-project-rules.html">
+<link rel="alternate" hreflang="en-GB" href="https://haoli-ku.github.io/Hao-Parents-AI-Lecture/en/topics/word-to-latex/05-project-rules.html">
+<link rel="alternate" hreflang="x-default" href="https://haoli-ku.github.io/Hao-Parents-AI-Lecture/topics/word-to-latex/05-project-rules.html">
+<script data-embed-nav>
+(function () {
+  var site = "https://haoli-ku.github.io/Hao-Parents-AI-Lecture/";
+  var dir = "en/topics/word-to-latex/";
+  var embedded = false;
+  try { embedded = window.top !== window.self; } catch (error) { embedded = true; }
+  if (!embedded) return;
+  var base = document.createElement("base");
+  base.href = site + dir;
+  document.head.appendChild(base);
+  document.addEventListener("click", function (event) {
+    if (event.button !== 0 || event.defaultPrevented || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+    var link = event.target && event.target.closest ? event.target.closest("a[href]") : null;
+    if (!link || link.hasAttribute("download")) return;
+    if (link.target && link.target !== "_self") return;
+    var href = link.getAttribute("href");
+    if (!href || href.charAt(0) === "#" || /^(?:[a-z][a-z0-9+.-]*:|\/\/)/i.test(href)) return;
+    event.preventDefault();
+    window.location.assign(new URL(href, site + dir).href);
+  }, true);
+})();
+</script>
+<script>window.courseStrings = {"menu_open": "Open navigation menu", "menu_close": "Close navigation menu", "copy": "Copy", "copied": "Copied", "copy_failed": "Please select it manually", "status_draft": "Draft", "status_followup": "Follow-up", "topic": "Topic", "lesson_n": "Lesson {n}", "sections_found": "Found {n} section|Found {n} sections", "search_index_missing": "The search index didn't load. Please refresh the page.", "search_type": "Type a keyword to start searching.", "search_none": "Nothing found."};</script>
+<link rel="icon" href="../../../assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../../assets/style.css?v=25ded2cd75">
+</head>
+<body class="page-session route-dad">
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header" data-site-header>
+<div class="wrap header-inner">
+<a class="brand" href="../../index.html"><span class="brand-mark" aria-hidden="true">AI</span><span class="brand-text"><span class="brand-name">AI Lessons for Mum & Dad</span><span class="brand-role">Family course</span></span></a>
+<nav class="site-nav" id="siteNav" aria-label="Main navigation"><a href="../../index.html">Home</a><a href="../../topics/index.html" class="is-active" aria-current="true">Topics</a><a href="../../dad/index.html">Dad</a><a href="../../mom/index.html">Mum</a><a href="../../gallery/index.html">Odds & Ends</a></nav>
+<form class="header-search" action="../../search.html" method="get" role="search">
+<label class="sr-only" for="header-q">Search the course</label>
+<input id="header-q" name="q" type="search" placeholder="Search the course" autocomplete="off">
+<button type="submit">Search</button>
+</form>
+<nav class="lang-switch" aria-label="Language"><a href="../../../topics/word-to-latex/05-project-rules.html" hreflang="zh-CN" lang="zh-CN" title="中文">中文</a><a href="../../../en/topics/word-to-latex/05-project-rules.html" hreflang="en-GB" lang="en-GB" title="English" aria-current="true">EN</a></nav>
+<button class="menu-toggle" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="siteNav"><span class="menu-icon" aria-hidden="true"></span></button>
+</div>
+</header>
+<main id="main"><article class="lesson-page route-dad"><div class="wrap">
+<nav class="breadcrumb" aria-label="Breadcrumb"><a href="../../index.html">Home</a><span aria-hidden="true">/</span><a href="../index.html">Topics</a><span aria-hidden="true">/</span><a href="index.html">Turning a technical document into a book</a><span aria-hidden="true">/</span><span>Lesson 5</span></nav>
+<header class="lesson-hero">
+<p class="eyebrow">Topic · Turning a technical document into a book · Lesson 5 · Dad</p>
+<h1>Writing the project&#x27;s entry point, roadmap and content rules</h1>
+<p class="lesson-summary">Write AGENTS.md, ROADMAP.md and the standards, then open a new conversation to check what Harness actually read.</p>
+</header>
+<div class="lesson-layout">
+<aside class="toc" aria-label="Steps in this lesson"><p class="toc-title">Steps in this lesson</p><nav class="toc-nav"><a href="#step-1"><span class="toc-num">01</span><span>Tell six kinds of record apart</span></a><a href="#step-2"><span class="toc-num">02</span><span>Let Harness draft them, and write them once Dad agrees</span></a><a href="#step-3"><span class="toc-num">03</span><span>Open a new conversation and check what it read</span></a></nav></aside>
+<div class="lesson-body" id="session"><p>In Lesson 4 you put the chosen Overleaf Chinese template and the first Word document in separate places. Today you write only the three Markdown files you need right now: the project entry point <code>AGENTS.md</code>, the roadmap <code>ROADMAP.md</code>, and the content-preservation rules <code>standards/word-conversion.md</code>. Markdown files open in any ordinary text editor. A line starting with <code>#</code> is a heading, and a line starting with <code>-</code> is an item in a list.</p>
+<h2 id="step-1">1. Tell six kinds of record apart</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Name</th>
+<th>What question it answers</th>
+<th>What this lesson does with it</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>AGENTS.md</code></td>
+<td>What should Harness read first in this project, where may it make changes, and how should it report back?</td>
+<td>Goes in the root of <code>Technical-Publishing/</code>, with the long-term boundaries and an index of files</td>
+</tr>
+<tr>
+<td><code>ROADMAP.md</code></td>
+<td>Which stage are we at, and what's the next small step?</td>
+<td>Sets out the order: the checked template, converting the first section, then converting the rest in batches</td>
+</tr>
+<tr>
+<td>Standard</td>
+<td>What content or layout requirements have been agreed?</td>
+<td>Start with a few settled rules in <code>standards/word-conversion.md</code></td>
+</tr>
+<tr>
+<td>Development</td>
+<td>What important problems came up, and why was a particular fix chosen?</td>
+<td>Created in Lesson 6 once there's a real decision, so it isn't filled in advance with made-up lessons</td>
+</tr>
+<tr>
+<td>Skill</td>
+<td>Which steps do you repeat next time you do the same kind of task?</td>
+<td>Written in Lesson 6, after one conversion has been checked</td>
+</tr>
+<tr>
+<td>Tests</td>
+<td>How do you check that a change hasn't broken something that already worked?</td>
+<td>Written in Lesson 6, from real compiles and checks</td>
+</tr>
+</tbody>
+</table></div>
+<p>In short: the entry point sets the boundaries, the roadmap tracks the stage, the Standard holds the requirements, the Skill holds the steps, the Tests check the work, and Development explains why decisions were made. <code>CLAUDE.md</code> is another file that some tools, and some Harness setups, may read as project instructions. This project uses a single <code>AGENTS.md</code> and doesn't keep a second copy of the same content. What matters is which files a new conversation on Dad's Mac actually reads. For reference: <a href="https://github.com/deepseek-ai/deepseek-harness/blob/master/packages/context/agent-instructions/README.md" target="_blank" rel="noopener">Harness guide to project instructions</a></p>
+<h2 id="step-2">2. Let Harness draft them, and write them once Dad agrees</h2>
+<p>Open the one-page project brief from Lesson 1 that you saved on your Mac. Ask Harness to read it and the Lesson 4 folders, and <strong>only to propose drafts in the conversation</strong>. It shouldn't write any files yet.</p>
+<div class="prompt"><div class="prompt-head"><span class="prompt-label">Prompt</span><button class="prompt-copy" type="button" aria-label="Copy prompt">Copy</button></div><pre><code class="language-text">The current workspace is Technical-Publishing/. First read the project brief I wrote in Lesson 1, which is saved on this Mac. Then look through the template/ and projects/book-001/ folders without changing anything. If you can't find the project brief, ask me where it is. Don't guess what it says.
+In this conversation, draft three files: AGENTS.md in the project root, ROADMAP.md, and standards/word-conversion.md. Don't create or change any files yet.
+AGENTS.md should say which existing files to read first; that only working copies such as template/technical-book/ and projects/book-001/latex/ may be changed; that the originals and reference copies must never be overwritten; and that each round starts with a plan and ends with a report of what was checked.
+ROADMAP.md should separate three stages: the Overleaf Chinese template, which has already been checked; the next step, converting a short section of the Word document; and later, converting the rest in batches and reusing the workflow. The Standard should contain only the content-preservation rules that are already settled. Mark any layout details that aren't decided yet as &quot;to be decided&quot;.
+List what you propose for each file and what it's based on. Then wait while I check it against the project brief and Finder.
+</code></pre></div>
+<p>Dad goes through the drafts line by line. Do the folder names really exist? Is the Word document's technical content treated as the input? Is the scope of the checked general template and of the project's own copy described correctly? Has an undecided font or figure style been written down as a rule by mistake? Once he's happy, tell Harness: "Write the three drafts we've just agreed, each to its own path. Create only the <code>standards/</code> folder that's needed, and don't touch anything else." Then open all three files from Finder and check them. If Harness can't write the files, Dad can paste the agreed text into a text editor on his Mac and save it himself.</p>
+<p>You can start the three files from the <strong>public examples</strong> below, then change them to match Dad's own project brief and folders.</p>
+<pre><code class="language-markdown"># AGENTS.md | Project entry point
+Read ROADMAP.md first; before converting anything, also read standards/word-conversion.md.
+The originals, template/original-overleaf/ and projects/book-001/original/ are for reading and checking only. Never overwrite them.
+In this round you may copy the template from template/technical-book/ into projects/book-001/latex/ as the project copy. The general template must not contain any private text.
+Before you start, list the files you'll read and change and how you'll check them; when you finish, report the results and any open problems.
+</code></pre>
+<pre><code class="language-markdown"># ROADMAP.md | Stages
+Goal: convert the Word document faithfully, and build a Chinese LaTeX template and workflow that can be reused for years.
+Now: the Overleaf template chosen in Lesson 3 has passed its checks for Chinese text, multiple chapters and the full feature set.
+Next: convert a short section of book-001, compile it and check it item by item.
+Later: convert the whole document in batches, check figures, tables and references, then reuse the template and workflow for the next document.
+</code></pre>
+<pre><code class="language-markdown"># standards/word-conversion.md | Agreed rules
+- Don't overwrite the Word original or the template originals, and don't change the reference copy inside the project.
+- When converting, keep the body text, numbers, units, formulas, table data and technical conclusions.
+- Tables may be laid out again. Figures may be redrawn, but only after a person approves, and the data and technical connections must not change.
+- Keep a traceable link between the original's numbering and the LaTeX references. Keep language polishing separate from format conversion, and ask Dad before changing any wording.
+</code></pre>
+<p>Each of the three files does one job. <code>AGENTS.md</code> only gives the working boundaries and an index; it doesn't repeat the whole Standard. <code>ROADMAP.md</code> only records the stages. The Standard records requirements you can use again and again. If you find in Lesson 6 that a rule needs changing, check the real results first, then change the file.</p>
+<h2 id="step-3">3. Open a new conversation and check what it read</h2>
+<p>Close the current conversation, open a new Harness conversation from the project's root folder, and send this read-only prompt:</p>
+<div class="prompt"><div class="prompt-head"><span class="prompt-label">Prompt</span><button class="prompt-copy" type="button" aria-label="Copy prompt">Copy</button></div><pre><code class="language-text">First read AGENTS.md in the root of the current project, the ROADMAP.md it points to, and standards/word-conversion.md. Don't change any files or start converting yet.
+In your own words, list the current stage, the next small step, the working copies you may change and the originals you must not overwrite. Give the relative paths of the files you actually read. If you can't find a file, say so. Don't fill in the gaps from memory.
+I'll open the three Markdown files and the folders in Finder, check each point against them, and then decide on the next step.
+</code></pre></div>
+<p>Dad checks each point against the three files and Finder. If Harness didn't read them, first check that the Harness workspace is <code>Technical-Publishing/</code>. Then try again, giving the file paths explicitly, and note which files Harness loaded on your Mac. You're done when the new conversation gets the project stage and the boundaries around the originals right, and Dad can say where steps, checks and important decisions will each be kept from now on.</p></div>
+</div>
+<nav class="lesson-pager" aria-label="Lesson navigation">
+<a class="pager-link" href="04-project-layout.html"><span class="pager-label">Previous lesson</span><span class="pager-title">Lesson 4 · Keeping the template source, the general template and the project apart</span></a>
+<a class="pager-link pager-home" href="index.html"><span class="pager-label">Topic</span><span class="pager-title">Back to Turning a technical document into a book</span></a>
+<a class="pager-link" href="06-convert-segment.html"><span class="pager-label">Next lesson</span><span class="pager-title">Lesson 6 · Converting a short section of Word and keeping the method</span></a>
+</nav>
+</div></article></main>
+<footer class="site-footer"><div class="wrap footer-inner">
+<div class="footer-brand"><span class="brand-mark" aria-hidden="true">AI</span><span><strong>Mac & AI Lessons for Mum and Dad</strong><small>A family course · Updated as we go</small></span></div>
+<nav class="footer-nav" aria-label="Footer navigation"><a href="../../index.html">Home</a><a href="../../topics/index.html">Topics</a><a href="../../dad/index.html">Dad</a><a href="../../mom/index.html">Mum</a><a href="../../gallery/index.html">Odds & Ends</a><a href="../../search.html">Search</a><a href="https://haoli-ku.github.io/Hao-Parents-AI-Lecture/en/topics/word-to-latex/05-project-rules.html" target="_blank" rel="noopener">Open in browser</a></nav>
+<p class="footer-copy" lang="en-GB">© 2026 Hao Li · <a href="mailto:hli@sdu.dk">hli@sdu.dk</a> · Content <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a> · Code <a href="https://github.com/HaoLI-KU/Hao-Parents-AI-Lecture/blob/main/LICENSE" target="_blank" rel="noopener">MIT</a></p>
+</div></footer>
+<script defer src="../../../assets/ui.js?v=25ded2cd75"></script>
+</body>
+</html>

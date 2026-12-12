@@ -10,7 +10,7 @@ summary: 安装 VS Code 和 Copilot Chat，用 Custom Endpoint 接入 DeepSeek�
 
 ### 1. 安装 VS Code
 
-1. 打开 [VS Code 下载页](https://code.visualstudio.com/download)，选 macOS。Apple Silicon 选 Arm64，Intel 选 x64；下载后把应用拖进「应用程序」。
+1. 打开 [VS Code 下载页](https://code.visualstudio.com/download)，选 macOS。Apple 芯片的 Mac 选 Apple silicon，Intel 芯片的 Mac 选 Intel（不确定就选 Universal）；下载后把应用拖进「应用程序」。
 2. 打开 VS Code。如果侧边栏没有 Chat 图标，打开扩展视图，搜索并安装 GitHub Copilot Chat（发布者 GitHub）。装完重开 VS Code。
 3. 打开 Chat。如果提示登录 GitHub，按提示登录自己的免费账户；这一讲只用 Chat 和 BYOK，不需要 Copilot 付费计划。登录后仍看不到 Chat 时，先更新 VS Code 再试。
 

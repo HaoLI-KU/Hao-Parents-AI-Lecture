@@ -1,4 +1,4 @@
-"""Check generated topic pages, links, anchors and search coverage."""
+"""Check generated pages (both languages), links, anchors, search coverage and the maintenance docs."""
 from html import unescape
 import itertools
 import json
@@ -11,6 +11,7 @@ ROOT = Path(__file__).resolve().parents[1]
 DOCS = ROOT / "docs"
 sys.path.insert(0, str(ROOT / "site"))
 import build  # noqa: E402
+from i18n import DEFAULT_LANG, LANGS, STRINGS  # noqa: E402
 
 errors = []
 warnings = []
@@ -57,11 +58,21 @@ def check_link(page, raw_href):
             fail(f"{page}: 锚点不存在 {href}")
 
 
+def page_language(page):
+    relative = page.relative_to(DOCS).as_posix()
+    for code, info in LANGS.items():
+        if info["dir"] and relative.startswith(info["dir"]):
+            return code, relative[len(info["dir"]):]
+    return DEFAULT_LANG, relative
+
+
 def check_page(page):
     html = page.read_text(encoding="utf-8")
     relative = page.relative_to(DOCS).as_posix()
-    if 'lang="zh-CN"' not in html:
-        fail(f"{relative}: 缺少 lang=\"zh-CN\"")
+    lang, path = page_language(page)
+    html_lang = LANGS[lang]["html"]
+    if f'<html lang="{html_lang}"' not in html:
+        fail(f"{relative}: 缺少 lang=\"{html_lang}\"")
     if len(re.findall(r"<h1[ >]", html)) != 1:
         fail(f"{relative}: 应恰好有一个 h1")
     if '<a class="skip-link" href="#main">' not in html:
@@ -70,8 +81,16 @@ def check_page(page):
         fail(f"{relative}: 缺少 data-page-dir / data-page-path")
     if 'data-embed-nav' not in html:
         fail(f"{relative}: 缺少嵌入式导航脚本")
-    if '在浏览器打开' not in html:
+    if STRINGS[lang]["open_in_browser"] not in html:
         fail(f"{relative}: 缺少“在浏览器打开”外链")
+    if 'class="lang-switch"' not in html:
+        fail(f"{relative}: 缺少语言切换")
+    for code, info in LANGS.items():
+        counterpart = DOCS / info["dir"] / path
+        if not counterpart.is_file():
+            fail(f"{relative}: 缺少 {code} 对应页 {info['dir']}{path}")
+        if f'hreflang="{info["html"]}" href="{build.SITE_URL}{info["dir"]}{path}"' not in html:
+            fail(f"{relative}: 缺少指向 {code} 的 hreflang")
     ids = page_ids(html)
     duplicates = sorted({value for value in ids if ids.count(value) > 1})
     if duplicates:
@@ -153,6 +172,123 @@ def text_similarity(left, right):
         return 0.0
     return len(a & b) / len(a | b)
 
+
+
+HEADING = re.compile(r"(?m)^###\s+")
+
+
+def check_english(topics, gallery):
+    """Every Chinese source has an up-to-date .en.md with the same steps (guidelines/translation.md)."""
+    records = []
+    for topic in topics:
+        records.append((topic["file"], build.EN_TOPIC_FIELDS))
+        records.extend((session["file"], build.EN_SESSION_FIELDS) for session in topic["sessions"])
+    records.extend((item["file"], ("title", "summary", "alt")) for item in gallery)
+    expected = set()
+    for source, fields in records:
+        english = build.english_path(source)
+        expected.add(english)
+        name = english.relative_to(ROOT)
+        if not english.is_file():
+            fail(f"缺少英文版：{name}")
+            continue
+        meta, body = build.parse_frontmatter(english)
+        _, chinese_body = build.parse_frontmatter(source)
+        for field in fields:
+            if not meta.get(field):
+                fail(f"{name} 缺少 {field}")
+        extra = set(meta) - set(fields) - {"zh_hash"} - set(build.EN_GALLERY_FIELDS)
+        if extra:
+            fail(f"{name} 有只应写在中文文件里的字段：{', '.join(sorted(extra))}")
+        if re.search(r"[\u4e00-\u9fff]", meta.get("title", "")):
+            fail(f"{name} 的 title 仍是中文")
+        if len(HEADING.findall(body)) != len(HEADING.findall(chinese_body)):
+            fail(f"{name} 的 ### 步骤数和中文不一致")
+        stamp = meta.get("zh_hash", "")
+        if not stamp or stamp == "pending":
+            fail(f"{name} 没有写入 zh_hash，运行 make stamp FILE={name}")
+        elif stamp != build.source_hash(source):
+            warn(f"英文版过期：{name}（中文改过，更新英文后运行 make stamp FILE={name}）")
+    for english in (ROOT / "course").rglob("*.en.md"):
+        if english not in expected:
+            fail(f"英文文件没有对应的中文：{english.relative_to(ROOT)}")
+
+
+DOC_FILES = ("README.md", "AGENTS.md", "LICENSE-CONTENT.md", "assets/README.md")
+DOC_DIRS = ("guidelines", "skills", "workflows")
+
+
+def doc_markdown_files():
+    files = [ROOT / name for name in DOC_FILES]
+    for folder in DOC_DIRS:
+        files.extend(sorted((ROOT / folder).rglob("*.md")))
+    files.extend(sorted((ROOT / "course").glob("*.md")))
+    return [path for path in files if path.is_file()]
+
+
+def check_doc_links():
+    """Relative links in the maintenance docs must point at files that exist."""
+    for path in doc_markdown_files():
+        text = re.sub(r"(?s)```.*?```", "", path.read_text(encoding="utf-8"))
+        text = re.sub(r"`[^`\n]*`", "", text)
+        for target in re.findall(r"\]\(([^)\s]+)\)", text):
+            if target.startswith(("http://", "https://", "mailto:", "#")):
+                continue
+            file_part = unquote(target.split("#", 1)[0])
+            if not (path.parent / file_part).exists():
+                fail(f"{path.relative_to(ROOT)}: 链接目标不存在 {target}")
+
+
+def check_skills_and_workflows():
+    skills = {}
+    for skill_file in sorted((ROOT / "skills").glob("*/SKILL.md")):
+        meta, _ = build.parse_frontmatter(skill_file)
+        folder = skill_file.parent.name
+        if meta.get("name") != folder:
+            fail(f"{skill_file.relative_to(ROOT)}: name 应为 {folder}")
+        if not meta.get("description"):
+            fail(f"{skill_file.relative_to(ROOT)}: 缺少 description")
+        skills[folder] = skill_file
+    for folder in (ROOT / "skills").iterdir():
+        if folder.is_dir() and folder.name not in skills:
+            fail(f"skills/{folder.name}/ 缺少 SKILL.md")
+    index = (ROOT / "skills/README.md").read_text(encoding="utf-8")
+    for name in skills:
+        if f"]({name}/SKILL.md)" not in index:
+            fail(f"skills/README.md 没有列出技能 {name}")
+    workflow_index = (ROOT / "workflows/README.md").read_text(encoding="utf-8")
+    for workflow in sorted((ROOT / "workflows").glob("*.md")):
+        if workflow.name == "README.md":
+            continue
+        meta, _ = build.parse_frontmatter(workflow)
+        name = workflow.relative_to(ROOT)
+        if meta.get("name") != workflow.stem:
+            fail(f"{name}: name 应为 {workflow.stem}")
+        if not meta.get("when"):
+            fail(f"{name}: 缺少 when")
+        for skill in filter(None, (value.strip() for value in meta.get("skills", "").split(","))):
+            if skill not in skills:
+                fail(f"{name}: 引用了不存在的技能 {skill}")
+        if f"]({workflow.name})" not in workflow_index:
+            fail(f"workflows/README.md 没有列出工作流 {workflow.stem}")
+
+
+def check_readme_counts(topics):
+    readme = (ROOT / "README.md").read_text(encoding="utf-8")
+    total = sum(len(topic["sessions"]) for topic in topics)
+    summary = re.search(r"\*\*(\d+) 个专题 / (\d+) 讲\*\*", readme)
+    if not summary:
+        fail("README.md 缺少「N 个专题 / M 讲」")
+    elif (int(summary.group(1)), int(summary.group(2))) != (len(topics), total):
+        fail(f"README.md 计数应为 {len(topics)} 个专题 / {total} 讲")
+    for topic in topics:
+        row = re.search(rf"^\|[^\n]*\(course/topics/{re.escape(topic['slug'])}/topic\.md\)[^\n]*$", readme, re.M)
+        if not row:
+            fail(f"README.md 课程一览缺少专题 {topic['slug']}")
+            continue
+        cells = [cell.strip() for cell in row.group(0).strip("|").split("|")]
+        if str(len(topic["sessions"])) not in cells:
+            fail(f"README.md 课程一览 {topic['slug']} 的讲数应为 {len(topic['sessions'])}")
 
 
 def check_source_images(topics):
@@ -298,89 +434,95 @@ def main():
         check_page(page)
     check_curriculum(topics)
     check_source_images(topics)
+    check_english(topics, gallery)
+    check_doc_links()
+    check_skills_and_workflows()
+    check_readme_counts(topics)
 
     if not (DOCS / ".nojekyll").is_file():
         fail("缺少 docs/.nojekyll")
     if (ROOT / "course/lessons").exists() or (ROOT / "course/practices").exists():
         fail("源码树仍有 course/lessons 或 course/practices")
     for path in (ROOT / "course/topics").glob("*/**/*.md"):
-        if path.name == "topic.md":
+        if path.name in ("topic.md", "topic.en.md"):
             continue
-        if not re.match(r"\d{2}-.+\.md$", path.name):
+        if not re.match(r"\d{2}-[^.]+(\.en)?\.md$", path.name):
             fail(f"课稿命名不合规则：{path}")
 
-    search = DOCS / "search.html"
-    if not search.is_file():
-        fail("缺少 docs/search.html")
-    else:
-        search_html = search.read_text(encoding="utf-8")
-        for needle in ('id="course-query"', "assets/search.js", "assets/search-index.js"):
-            if needle not in search_html:
-                fail(f"search.html 缺少 {needle}")
-
-    index_file = DOCS / "assets/search-index.js"
     entries = []
-    if not index_file.is_file():
-        fail("缺少 docs/assets/search-index.js")
-    else:
-        raw = index_file.read_text(encoding="utf-8").strip()
-        try:
-            entries = json.loads(raw.split("=", 1)[1].rstrip().rstrip(";"))
-        except (IndexError, json.JSONDecodeError) as error:
-            fail(f"search-index.js 解析失败：{error}")
-    entry_pages = {entry.get("url", "").split("#", 1)[0] for entry in entries}
-    for entry in entries:
-        url = entry.get("url", "")
-        path, _, fragment = url.partition("#")
-        target = (DOCS / path).resolve()
-        if not target.is_file():
-            fail(f"搜索索引指向不存在的页面：{url}")
-        elif fragment and f'id="{fragment}"' not in target.read_text(encoding="utf-8"):
-            fail(f"搜索索引指向不存在的锚点：{url}")
+    entry_pages = set()
+    for code, info in LANGS.items():
+        prefix = info["dir"]
+        index_name = "search-index.js" if code == DEFAULT_LANG else f"search-index.{code}.js"
+        search = DOCS / prefix / "search.html"
+        if not search.is_file():
+            fail(f"缺少 docs/{prefix}search.html")
+        else:
+            search_html = search.read_text(encoding="utf-8")
+            for needle in ('id="course-query"', "assets/search.js", f"assets/{index_name}"):
+                if needle not in search_html:
+                    fail(f"{prefix}search.html 缺少 {needle}")
+        index_file = DOCS / "assets" / index_name
+        lang_entries = []
+        if not index_file.is_file():
+            fail(f"缺少 docs/assets/{index_name}")
+        else:
+            raw = index_file.read_text(encoding="utf-8").strip()
+            try:
+                lang_entries = json.loads(raw.split("=", 1)[1].rstrip().rstrip(";"))
+            except (IndexError, json.JSONDecodeError) as error:
+                fail(f"{index_name} 解析失败：{error}")
+        entries.extend(lang_entries)
+        pages_in_index = {entry.get("url", "").split("#", 1)[0] for entry in lang_entries}
+        entry_pages.update(prefix + page for page in pages_in_index)
+        for entry in lang_entries:
+            url = entry.get("url", "")
+            path, _, fragment = url.partition("#")
+            target = (DOCS / prefix / path).resolve()
+            if not target.is_file():
+                fail(f"{index_name} 指向不存在的页面：{url}")
+            elif fragment and f'id="{fragment}"' not in target.read_text(encoding="utf-8"):
+                fail(f"{index_name} 指向不存在的锚点：{url}")
 
-    expected = {"index.html", "search.html", "topics/index.html",
-                "dad/index.html", "mom/index.html", "gallery/index.html"}
-    for route in build.ROUTES:
-        if not (DOCS / f"{route}/index.html").is_file():
-            fail(f"缺少 {route}/index.html")
-    for topic in topics:
-        page = f"topics/{topic['slug']}/index.html"
-        expected.add(page)
-        if not (DOCS / page).is_file():
-            fail(f"缺少专题页：{page}")
-        if page not in entry_pages:
-            fail(f"搜索索引没有覆盖专题页：{page}")
-        for session in topic["sessions"]:
-            page = build.session_path(session)
+    expected = set()
+    for code, info in LANGS.items():
+        prefix = info["dir"]
+        expected.update(prefix + page for page in ("index.html", "search.html", "topics/index.html",
+                                                   "dad/index.html", "mom/index.html", "gallery/index.html"))
+        for topic in topics:
+            page = prefix + f"topics/{topic['slug']}/index.html"
             expected.add(page)
-            if not (DOCS / page).is_file():
-                fail(f"缺少课页：{page}")
             if page not in entry_pages:
-                fail(f"搜索索引没有覆盖课页：{page}")
-    for slug in [item["slug"] for item in gallery]:
-        page = f"gallery/{slug}.html"
-        expected.add(page)
-        if not (DOCS / page).is_file():
-            fail(f"缺少拾趣作品页：{page}")
-        if page not in entry_pages:
-            fail(f"搜索索引没有覆盖拾趣页：{page}")
+                fail(f"搜索索引没有覆盖专题页：{page}")
+            for session in topic["sessions"]:
+                page = prefix + build.session_path(session)
+                expected.add(page)
+                if page not in entry_pages:
+                    fail(f"搜索索引没有覆盖课页：{page}")
+        for slug in [item["slug"] for item in gallery]:
+            page = prefix + f"gallery/{slug}.html"
+            expected.add(page)
+            if page not in entry_pages:
+                fail(f"搜索索引没有覆盖拾趣页：{page}")
     for page in sorted(expected):
         if not (DOCS / page).is_file():
             fail(f"缺少页面：{page}")
 
-
-    for folder in (ROOT / "course", DOCS):
+    for folder in (ROOT / "course/topics", ROOT / "course/gallery", DOCS):
         for path in folder.rglob("*"):
             if path.is_file() and path.suffix in {".md", ".html"}:
                 text = path.read_text(encoding="utf-8")
                 if any(word in text for word in ("养花小站", "我的养花笔记", "plant-notes", "plants.json")):
                     fail(f"仍残留养花草稿：{path.relative_to(ROOT)}")
-    for name in ("README.md", "guidelines/website.md", "guidelines/workflow.md", "guidelines/teaching.md"):
-        text = (ROOT / name).read_text(encoding="utf-8")
+    for path in doc_markdown_files():
+        if path.name == "skill-map.md":
+            continue  # 妈妈的长期技能里保留养花目标
+        name = path.relative_to(ROOT)
+        text = path.read_text(encoding="utf-8")
         if any(word in text for word in ("养花小站", "我的养花笔记", "plant-notes", "plants.json")):
             fail(f"规则文件仍残留养花草稿：{name}")
 
-    for page in DOCS.glob("topics/*/*.html"):
+    for page in [*DOCS.glob("topics/*/*.html"), *DOCS.glob("en/topics/*/*.html")]:
         eyebrow = re.search(r'<p class="eyebrow">(.*?)</p>', page.read_text(encoding="utf-8"), re.S)
         if eyebrow and ("腾讯会议" in eyebrow.group(1) or "上海家中" in eyebrow.group(1)):
             fail(f"{page.relative_to(DOCS)} 的 eyebrow 仍有排课方式")
@@ -390,10 +532,11 @@ def main():
         "topics/mac/03-shortcuts-and-sharing.html": ("⌘C", "⌘V", "⌘S", "⌘W", "⌘Q", "⇧⌘4"),
     }
     for page, needles in shortcuts.items():
-        html = (DOCS / page).read_text(encoding="utf-8")
-        for needle in needles:
-            if needle not in html:
-                fail(f"{page}: 快捷键 {needle} 没有保留")
+        for info in LANGS.values():
+            html = (DOCS / info["dir"] / page).read_text(encoding="utf-8")
+            for needle in needles:
+                if needle not in html:
+                    fail(f"{info['dir']}{page}: 快捷键 {needle} 没有保留")
 
     if len(entries) < len(expected):
         warn("搜索条目少于页面数量，请确认每讲都有可搜索正文")

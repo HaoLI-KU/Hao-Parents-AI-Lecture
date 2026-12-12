@@ -50,7 +50,7 @@ summary: 开通火山方舟、安装 dsh-image-gen，配置 Provider 并生成�
 2. 填入第 2 步创建的 API Key。
 3. Endpoint / Base URL 保持默认；若为空，填 `https://ark.cn-beijing.volces.com/api/v3`。
 4. 模型先填 `doubao-seedream-5-0-pro-260628`，或点「拉取模型」后选可用的 5.5 / 5.0 Lite。
-5. 点「测试连接」。通过后再点「拉取模型」核对模型列表；失败先看第 8 步的排错。
+5. 点「测试连接」。通过后再点「拉取模型」核对模型列表；失败先看第 6 步的排错。
 6. 设置输出格式（PNG/JPEG）、水印开关和保存工作区。水印是否可关以模型和条款为准；课堂先用默认。
 7. 保存后，回到会话输入框旁确认 Provider 是 Seedream，不要误用 ChatGPT 订阅通道。
 

@@ -1,0 +1,220 @@
+<!doctype html>
+<html lang="en-GB" data-page-dir="en/topics/image-generation/" data-page-path="en/topics/image-generation/01-provider-setup.html">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Set up Seedream and dsh-image-gen · Mac &amp; AI Lessons for Mum and Dad</title>
+<meta name="description" content="Sign up for Volcano Engine Ark, install dsh-image-gen, set up the provider and generate a test image.">
+<meta name="theme-color" content="#f7f6f2">
+<link rel="alternate" hreflang="zh-CN" href="https://haoli-ku.github.io/Hao-Parents-AI-Lecture/topics/image-generation/01-provider-setup.html">
+<link rel="alternate" hreflang="en-GB" href="https://haoli-ku.github.io/Hao-Parents-AI-Lecture/en/topics/image-generation/01-provider-setup.html">
+<link rel="alternate" hreflang="x-default" href="https://haoli-ku.github.io/Hao-Parents-AI-Lecture/topics/image-generation/01-provider-setup.html">
+<script data-embed-nav>
+(function () {
+  var site = "https://haoli-ku.github.io/Hao-Parents-AI-Lecture/";
+  var dir = "en/topics/image-generation/";
+  var embedded = false;
+  try { embedded = window.top !== window.self; } catch (error) { embedded = true; }
+  if (!embedded) return;
+  var base = document.createElement("base");
+  base.href = site + dir;
+  document.head.appendChild(base);
+  document.addEventListener("click", function (event) {
+    if (event.button !== 0 || event.defaultPrevented || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+    var link = event.target && event.target.closest ? event.target.closest("a[href]") : null;
+    if (!link || link.hasAttribute("download")) return;
+    if (link.target && link.target !== "_self") return;
+    var href = link.getAttribute("href");
+    if (!href || href.charAt(0) === "#" || /^(?:[a-z][a-z0-9+.-]*:|\/\/)/i.test(href)) return;
+    event.preventDefault();
+    window.location.assign(new URL(href, site + dir).href);
+  }, true);
+})();
+</script>
+<script>window.courseStrings = {"menu_open": "Open navigation menu", "menu_close": "Close navigation menu", "copy": "Copy", "copied": "Copied", "copy_failed": "Please select it manually", "status_draft": "Draft", "status_followup": "Follow-up", "topic": "Topic", "lesson_n": "Lesson {n}", "sections_found": "Found {n} section|Found {n} sections", "search_index_missing": "The search index didn't load. Please refresh the page.", "search_type": "Type a keyword to start searching.", "search_none": "Nothing found."};</script>
+<link rel="icon" href="../../../assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../../assets/style.css?v=25ded2cd75">
+</head>
+<body class="page-session route-both">
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header" data-site-header>
+<div class="wrap header-inner">
+<a class="brand" href="../../index.html"><span class="brand-mark" aria-hidden="true">AI</span><span class="brand-text"><span class="brand-name">AI Lessons for Mum & Dad</span><span class="brand-role">Family course</span></span></a>
+<nav class="site-nav" id="siteNav" aria-label="Main navigation"><a href="../../index.html">Home</a><a href="../../topics/index.html" class="is-active" aria-current="true">Topics</a><a href="../../dad/index.html">Dad</a><a href="../../mom/index.html">Mum</a><a href="../../gallery/index.html">Odds & Ends</a></nav>
+<form class="header-search" action="../../search.html" method="get" role="search">
+<label class="sr-only" for="header-q">Search the course</label>
+<input id="header-q" name="q" type="search" placeholder="Search the course" autocomplete="off">
+<button type="submit">Search</button>
+</form>
+<nav class="lang-switch" aria-label="Language"><a href="../../../topics/image-generation/01-provider-setup.html" hreflang="zh-CN" lang="zh-CN" title="中文">中文</a><a href="../../../en/topics/image-generation/01-provider-setup.html" hreflang="en-GB" lang="en-GB" title="English" aria-current="true">EN</a></nav>
+<button class="menu-toggle" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="siteNav"><span class="menu-icon" aria-hidden="true"></span></button>
+</div>
+</header>
+<main id="main"><article class="lesson-page route-both"><div class="wrap">
+<nav class="breadcrumb" aria-label="Breadcrumb"><a href="../../index.html">Home</a><span aria-hidden="true">/</span><a href="../index.html">Topics</a><span aria-hidden="true">/</span><a href="index.html">Turning ideas into pictures</a><span aria-hidden="true">/</span><span>Lesson 1</span></nav>
+<header class="lesson-hero">
+<p class="eyebrow">Topic · Turning ideas into pictures · Lesson 1 · Both</p>
+<h1>Set up Seedream and dsh-image-gen</h1>
+<p class="lesson-summary">Sign up for Volcano Engine Ark, install dsh-image-gen, set up the provider and generate a test image.</p>
+</header>
+<div class="lesson-layout">
+<aside class="toc" aria-label="Steps in this lesson"><p class="toc-title">Steps in this lesson</p><nav class="toc-nav"><a href="#step-1"><span class="toc-num">01</span><span>Four names to tell apart</span></a><a href="#step-2"><span class="toc-num">02</span><span>Sign up for Volcano Engine Ark and switch on Seedream</span></a><a href="#step-3"><span class="toc-num">03</span><span>Install and turn on dsh-image-gen</span></a><a href="#step-4"><span class="toc-num">04</span><span>Set up the Seedream provider</span></a><a href="#step-5"><span class="toc-num">05</span><span>Generate a test image</span></a><a href="#step-6"><span class="toc-num">06</span><span>Costs, privacy and troubleshooting</span></a><a href="#step-7"><span class="toc-num">07</span><span>Checklist</span></a></nav></aside>
+<div class="lesson-body" id="session"><p>This lesson does one job: it sets up image generation in DeepSeek Harness, then makes one simple test image to show that it really works. The living-room design and image editing come in the next lesson.</p>
+<p>The public lesson pages only use made-up content and sample text. Real family photos, house numbers, delivery labels and family belongings stay on your Mac.</p>
+<h2 id="step-1">1. Four names to tell apart</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Name</th>
+<th>What it is</th>
+<th>How this lesson uses it</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Seedream / SeeDream</strong></td>
+<td>An image model from ByteDance's Seed team. It can make an image from text, make a new image from a reference picture, edit part of an image and produce a set of images</td>
+<td>The model this lesson calls</td>
+</tr>
+<tr>
+<td><strong>Jimeng AI (即梦)</strong></td>
+<td>ByteDance's consumer image website and app, which runs on Seedream. Its membership is a consumer subscription</td>
+<td>Fine to play with on your own, but it <strong>can't</strong> be used as the API for the DSH plugin</td>
+</tr>
+<tr>
+<td><strong>Volcano Engine Ark (火山方舟)</strong></td>
+<td>Volcano Engine's model API platform, run by ByteDance. You switch models on, create API keys and pay for what you use</td>
+<td>The route this lesson uses (required)</td>
+</tr>
+<tr>
+<td><strong>dsh-image-gen</strong></td>
+<td>An image-generation plugin for DeepSeek Harness that supports the Seedream / Volcano Engine Ark provider</td>
+<td>The plugin you install and set up in this lesson</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>About subscriptions</strong>: a Jimeng membership and the Volcano Engine Ark API are billed separately. The DSH plugin needs an Ark API key and is charged per image, so you don't need to buy a Jimeng membership first. Volcano Engine also sells an Agent Plan, a different subscription that may include some Seedream Lite allowance. Before relying on it, check that it gives you an API key that works with <code>/api/v3</code>, and don't treat it as image credit. Only think about a Jimeng membership if you just want to make the odd image on the website.</p>
+<h2 id="step-2">2. Sign up for Volcano Engine Ark and switch on Seedream</h2>
+<ol>
+<li>Open the <a href="https://console.volcengine.com/ark/region:cn-beijing" target="_blank" rel="noopener">Volcano Engine Ark console</a> (in Chinese) and sign in with your own Volcano Engine account. Follow the on-screen steps for real-name verification and activation.</li>
+<li>Find <strong>Seedream</strong> in the model marketplace or under 开通管理 (activation management), and switch on the version you want. In class, start with <strong>Seedream 5.0 Lite</strong> or <strong>5.0 Pro</strong>. Once the process works, move on to 5.5 or higher resolutions.</li>
+<li>Open <a href="https://console.volcengine.com/ark/region:cn-beijing/apiKey" target="_blank" rel="noopener">API Key management</a> (in Chinese) and create a key just for this Mac, with a name such as <code>dsh-image-gen-dad</code> or <code>dsh-image-gen-mom</code>. Stop screen sharing first, and copy the key yourself. Never put the key in a chat, a screenshot or the course repository.</li>
+<li>Go back to the console and check the billing method and your balance. The API is pay-as-you-go, and you're billed afterwards. Set aside a small amount of your budget for practice, and turn on usage or balance alerts.</li>
+<li>Note down the region and the endpoint. The default endpoint for image generation is <code>https://ark.cn-beijing.volces.com/api/v3</code>. Go by what the console shows and what the plugin finds when it fetches models.</li>
+</ol>
+<p>Common model IDs at the moment (go by what the console or the plugin shows):</p>
+<ul>
+<li><code>doubao-seedream-5-5-261028</code>: Seedream 5.5, released on 9 November 2026, with API access opening up gradually.</li>
+<li><code>doubao-seedream-5-0-pro-260628</code>: Seedream 5.0 Pro, one of the plugin's current defaults.</li>
+<li><code>doubao-seedream-5-0-260128</code> / <code>doubao-seedream-5-0-lite-260128</code>: Seedream 5.0 Lite.</li>
+</ul>
+<p>Example prices (official figures checked on 15 November 2026; the order page has the final word): Seedream 5.0 Pro costs about 0.3 yuan per image for outputs up to 2.36 megapixels, and about 0.6 yuan per image for anything larger. Seedream 5.5 costs about 0.28 yuan to edit a 2K square image. Lite is cheaper. Try out the composition with Lite at 1K, and switch to Pro or 5.5 at 2K once you're happy with it.</p>
+<h2 id="step-3">3. Install and turn on dsh-image-gen</h2>
+<ol>
+<li>In DeepSeek Harness, open the <strong>Plugins</strong> panel on the left. Go to <strong>Installed</strong> or the plugin marketplace and search for <code>dsh-image-gen</code>.</li>
+<li>Install or turn it on, then restart Harness. The plugin's details page should now show an <strong>Image Generation</strong> settings form, and an image button appears next to the message box.</li>
+<li>The plugin's README has a <code>--profile web</code> command. Don't copy it for the Desktop app; installing through the interface is all you need. If you can't find the plugin in the interface, check your Harness version first. Then ask a family member to help you install it from plugin management.</li>
+<li>You only install it once. After a plugin update, open the details page again and check that the provider and model are still there.</li>
+</ol>
+<h2 id="step-4">4. Set up the Seedream provider</h2>
+<p>On the plugin's details page:</p>
+<ol>
+<li>For the default provider, choose <strong>ByteDance Seedream / 火山方舟</strong> (Volcano Engine Ark). The interface may show 字节 Seedream (ByteDance Seedream) instead.</li>
+<li>Paste in the API key you created in step 2.</li>
+<li>Leave the endpoint (Base URL) as it is. If it's empty, enter <code>https://ark.cn-beijing.volces.com/api/v3</code>.</li>
+<li>For the model, enter <code>doubao-seedream-5-0-pro-260628</code> to start with, or click <strong>Fetch models</strong> (拉取模型) and choose an available 5.5 or 5.0 Lite model.</li>
+<li>Click <strong>Test connection</strong> (测试连接). When it passes, click <strong>Fetch models</strong> to check the model list. If it fails, see the troubleshooting table in step 6.</li>
+<li>Set the output format (PNG or JPEG), the watermark switch and the workspace where images are saved. Whether you can turn the watermark off depends on the model and its terms; in class, keep the default.</li>
+<li>After saving, go back to the message box in your conversation and check that the provider is Seedream, not the ChatGPT subscription option.</li>
+</ol>
+<p>The key is stored only in DSH's credentials on your Mac. Don't put it in a lesson page, the repository, a chat or a screenshot just because it would be handy.</p>
+<h2 id="step-5">5. Generate a test image</h2>
+<p>Once it's set up, don't jump straight to the living room. Check that everything works with the simplest possible image: a red apple on white paper, with no text and nothing busy in the background.</p>
+<div class="prompt"><div class="prompt-head"><span class="prompt-label">Prompt</span><button class="prompt-copy" type="button" aria-label="Copy prompt">Copy</button></div><pre><code class="language-text">Please generate a minimalist product photo: one red apple on plain white paper, soft natural light, seen from the front and slightly above, 1:1 square. No text, no brands and no other objects.
+</code></pre></div>
+<p>When the image appears, check three things: the request didn't give an error, the image opens from the gallery or the workspace, and you can say which model it used and roughly what it cost. This test image is only for checking the setup. It doesn't go on the course website.</p>
+<h2 id="step-6">6. Costs, privacy and troubleshooting</h2>
+<p><strong>Costs</strong></p>
+<ul>
+<li>You pay per image. Try the composition with Lite at 1K first, then use Pro or 5.5 at 2K for the final image.</li>
+<li>Check usage, balance and bills in the Volcano Engine Ark console. Set a budget alert so you don't generate too many images in one go.</li>
+<li>Seedream 5.0 Pro costs about 0.3 yuan per image up to 2.36 megapixels and about 0.6 yuan for larger sizes. Seedream 5.5 costs about 0.28 yuan per 2K edit. The console has the final word.</li>
+</ul>
+<p><strong>Privacy</strong></p>
+<ul>
+<li>Never put the API key in a screenshot, a chat or the repository. Keep it only in DSH's credentials on your Mac.</li>
+<li>Don't upload real family photos to the public repository. Handle images according to Volcano Engine Ark's terms.</li>
+<li>If your screen is being shown in class, stop sharing before you paste the key.</li>
+</ul>
+<p><strong>Troubleshooting</strong></p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>What you see</th>
+<th>Check first</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>401/403</td>
+<td>Was the whole key copied? Is the model switched on? Is there an unpaid bill on the account? Do your real-name verification and region match?</td>
+</tr>
+<tr>
+<td>404, model not found</td>
+<td>Is the model ID out of date? Click <strong>Fetch models</strong> and pick a current ID. Has 5.5 been opened to your account yet?</td>
+</tr>
+<tr>
+<td>429</td>
+<td>You've hit the rate limit. Wait a little, and send fewer requests at once or smaller batches.</td>
+</tr>
+<tr>
+<td>Test connection fails</td>
+<td>Does the endpoint end in <code>/api/v3</code>? Does the key belong to this region? Can your network reach Volcano Engine Ark?</td>
+</tr>
+<tr>
+<td>It says it worked, but you can't see the image</td>
+<td>Where do the gallery and workspace save images? Is the right provider selected? Refresh, or close and reopen the plugin.</td>
+</tr>
+<tr>
+<td>Small text in the image (especially Chinese) comes out garbled</td>
+<td>Ask for less text in the picture. Add any important text afterwards rather than relying on the model to write small text.</td>
+</tr>
+<tr>
+<td>An edit changes too much</td>
+<td>Write "Only change …, keep …" in the prompt, and mark the area with a selection. Ask for fewer changes at a time.</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="step-7">7. Checklist</h2>
+<ul>
+<li class="task"><span class="task-box" aria-hidden="true"></span><span class="task-text">You can say straight away that Seedream (also written SeeDream) is the official model name.</span></li>
+<li class="task"><span class="task-box" aria-hidden="true"></span><span class="task-text">Seedream is switched on in your Volcano Engine Ark account, and the API key is stored only on your Mac.</span></li>
+<li class="task"><span class="task-box" aria-hidden="true"></span><span class="task-text">dsh-image-gen is installed and turned on, with ByteDance Seedream / 火山方舟 as the provider.</span></li>
+<li class="task"><span class="task-box" aria-hidden="true"></span><span class="task-text"><strong>Test connection</strong> passes, and <strong>Fetch models</strong> shows the available models.</span></li>
+<li class="task"><span class="task-box" aria-hidden="true"></span><span class="task-text">You've generated a simple test image and can say which model, what size and roughly what it cost.</span></li>
+<li class="task"><span class="task-box" aria-hidden="true"></span><span class="task-text">You know what must stay private: the key, real photos and billing records.</span></li>
+</ul>
+<h4>For reference</h4>
+<ul>
+<li><a href="https://docs.volcengine.com/docs/ark/seedream-5-5?lang=zh" target="_blank" rel="noopener">Seedream 5.5 guide</a> (in Chinese)</li>
+<li><a href="https://docs.volcengine.com/docs/ark/seedream-5-0-pro?lang=zh" target="_blank" rel="noopener">Seedream 5.0 Pro guide</a> (in Chinese)</li>
+<li><a href="https://docs.volcengine.com/docs/ark/image-generation-tutorial?lang=zh" target="_blank" rel="noopener">Image generation guide</a> (in Chinese)</li>
+<li><a href="https://docs.volcengine.com/docs/ark/model-pricing?lang=zh" target="_blank" rel="noopener">Model pricing</a> (in Chinese)</li>
+<li><a href="https://console.volcengine.com/ark/region:cn-beijing/apiKey" target="_blank" rel="noopener">API Key management</a> (in Chinese)</li>
+<li><a href="https://github.com/shanliuling/dsh-image-gen/blob/main/README.en.md" target="_blank" rel="noopener">dsh-image-gen plugin</a></li>
+</ul></div>
+</div>
+<nav class="lesson-pager" aria-label="Lesson navigation">
+<span class="pager-link is-empty" aria-hidden="true"></span>
+<a class="pager-link pager-home" href="index.html"><span class="pager-label">Topic</span><span class="pager-title">Back to Turning ideas into pictures</span></a>
+<a class="pager-link" href="02-generate-and-edit.html"><span class="pager-label">Next lesson</span><span class="pager-title">Lesson 2 · Practise generating and editing with a made-up living room</span></a>
+</nav>
+</div></article></main>
+<footer class="site-footer"><div class="wrap footer-inner">
+<div class="footer-brand"><span class="brand-mark" aria-hidden="true">AI</span><span><strong>Mac & AI Lessons for Mum and Dad</strong><small>A family course · Updated as we go</small></span></div>
+<nav class="footer-nav" aria-label="Footer navigation"><a href="../../index.html">Home</a><a href="../../topics/index.html">Topics</a><a href="../../dad/index.html">Dad</a><a href="../../mom/index.html">Mum</a><a href="../../gallery/index.html">Odds & Ends</a><a href="../../search.html">Search</a><a href="https://haoli-ku.github.io/Hao-Parents-AI-Lecture/en/topics/image-generation/01-provider-setup.html" target="_blank" rel="noopener">Open in browser</a></nav>
+<p class="footer-copy" lang="en-GB">© 2026 Hao Li · <a href="mailto:hli@sdu.dk">hli@sdu.dk</a> · Content <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a> · Code <a href="https://github.com/HaoLI-KU/Hao-Parents-AI-Lecture/blob/main/LICENSE" target="_blank" rel="noopener">MIT</a></p>
+</div></footer>
+<script defer src="../../../assets/ui.js?v=25ded2cd75"></script>
+</body>
+</html>

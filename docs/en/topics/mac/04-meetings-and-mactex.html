@@ -1,0 +1,195 @@
+<!doctype html>
+<html lang="en-GB" data-page-dir="en/topics/mac/" data-page-path="en/topics/mac/04-meetings-and-mactex.html">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Scheduling meetings, voice typing with WeChat Input Method, and MacTeX · Mac &amp; AI Lessons for Mum and Dad</title>
+<meta name="description" content="Schedule a meeting and add it to the calendar, try voice typing in two situations with WeChat Input Method, and check Chinese typesetting in TeXShop.">
+<meta name="theme-color" content="#f7f6f2">
+<link rel="alternate" hreflang="zh-CN" href="https://haoli-ku.github.io/Hao-Parents-AI-Lecture/topics/mac/04-meetings-and-mactex.html">
+<link rel="alternate" hreflang="en-GB" href="https://haoli-ku.github.io/Hao-Parents-AI-Lecture/en/topics/mac/04-meetings-and-mactex.html">
+<link rel="alternate" hreflang="x-default" href="https://haoli-ku.github.io/Hao-Parents-AI-Lecture/topics/mac/04-meetings-and-mactex.html">
+<script data-embed-nav>
+(function () {
+  var site = "https://haoli-ku.github.io/Hao-Parents-AI-Lecture/";
+  var dir = "en/topics/mac/";
+  var embedded = false;
+  try { embedded = window.top !== window.self; } catch (error) { embedded = true; }
+  if (!embedded) return;
+  var base = document.createElement("base");
+  base.href = site + dir;
+  document.head.appendChild(base);
+  document.addEventListener("click", function (event) {
+    if (event.button !== 0 || event.defaultPrevented || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+    var link = event.target && event.target.closest ? event.target.closest("a[href]") : null;
+    if (!link || link.hasAttribute("download")) return;
+    if (link.target && link.target !== "_self") return;
+    var href = link.getAttribute("href");
+    if (!href || href.charAt(0) === "#" || /^(?:[a-z][a-z0-9+.-]*:|\/\/)/i.test(href)) return;
+    event.preventDefault();
+    window.location.assign(new URL(href, site + dir).href);
+  }, true);
+})();
+</script>
+<script>window.courseStrings = {"menu_open": "Open navigation menu", "menu_close": "Close navigation menu", "copy": "Copy", "copied": "Copied", "copy_failed": "Please select it manually", "status_draft": "Draft", "status_followup": "Follow-up", "topic": "Topic", "lesson_n": "Lesson {n}", "sections_found": "Found {n} section|Found {n} sections", "search_index_missing": "The search index didn't load. Please refresh the page.", "search_type": "Type a keyword to start searching.", "search_none": "Nothing found."};</script>
+<link rel="icon" href="../../../assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../../assets/style.css?v=25ded2cd75">
+</head>
+<body class="page-session route-mom">
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header" data-site-header>
+<div class="wrap header-inner">
+<a class="brand" href="../../index.html"><span class="brand-mark" aria-hidden="true">AI</span><span class="brand-text"><span class="brand-name">AI Lessons for Mum & Dad</span><span class="brand-role">Family course</span></span></a>
+<nav class="site-nav" id="siteNav" aria-label="Main navigation"><a href="../../index.html">Home</a><a href="../../topics/index.html" class="is-active" aria-current="true">Topics</a><a href="../../dad/index.html">Dad</a><a href="../../mom/index.html">Mum</a><a href="../../gallery/index.html">Odds & Ends</a></nav>
+<form class="header-search" action="../../search.html" method="get" role="search">
+<label class="sr-only" for="header-q">Search the course</label>
+<input id="header-q" name="q" type="search" placeholder="Search the course" autocomplete="off">
+<button type="submit">Search</button>
+</form>
+<nav class="lang-switch" aria-label="Language"><a href="../../../topics/mac/04-meetings-and-mactex.html" hreflang="zh-CN" lang="zh-CN" title="中文">中文</a><a href="../../../en/topics/mac/04-meetings-and-mactex.html" hreflang="en-GB" lang="en-GB" title="English" aria-current="true">EN</a></nav>
+<button class="menu-toggle" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="siteNav"><span class="menu-icon" aria-hidden="true"></span></button>
+</div>
+</header>
+<main id="main"><article class="lesson-page route-mom"><div class="wrap">
+<nav class="breadcrumb" aria-label="Breadcrumb"><a href="../../index.html">Home</a><span aria-hidden="true">/</span><a href="../index.html">Topics</a><span aria-hidden="true">/</span><a href="index.html">Getting comfortable with your Mac</a><span aria-hidden="true">/</span><span>Lesson 4</span></nav>
+<header class="lesson-hero">
+<p class="eyebrow">Topic · Getting comfortable with your Mac · Lesson 4 · Mum</p>
+<h1>Scheduling meetings, voice typing with WeChat Input Method, and MacTeX</h1>
+<p class="lesson-summary">Schedule a meeting and add it to the calendar, try voice typing in two situations with WeChat Input Method, and check Chinese typesetting in TeXShop.</p>
+</header>
+<div class="lesson-layout">
+<aside class="toc" aria-label="Steps in this lesson"><p class="toc-title">Steps in this lesson</p><nav class="toc-nav"><a href="#step-1"><span class="toc-num">01</span><span>Schedule a meeting and add it to the calendar</span></a><a href="#step-2"><span class="toc-num">02</span><span>Voice typing with WeChat Input Method</span></a><a href="#step-3"><span class="toc-num">03</span><span>Check MacTeX</span></a></nav></aside>
+<div class="lesson-body" id="session"><p>Start by finishing anything left over from earlier lessons that you'll need today. Once Tencent Meeting (a video-call app widely used in China), WeChat and your Apple Account all open properly, move on to the practice below.</p>
+<h2 id="step-1">Schedule a meeting and add it to the calendar</h2>
+<ol>
+<li>On the home screen of the Tencent Meeting app for Mac, click <strong>预定会议</strong> (Schedule meeting). Fill in the topic and time, then click <strong>预定</strong> (Schedule) to save it. Copy the meeting ID and link from the meeting details or the invite menu. Email the date, time zone and link to the family member you're meeting, and ask them to check what time it shows for them in Copenhagen.</li>
+<li>In Apple's <strong>Calendar</strong>, create a test event. Use the coloured marker in the top-right corner of the event to choose a shared calendar you can edit. Double-click the event and paste the meeting link into <strong>Add Notes, URL or Attachments</strong>. If you need to set a time zone, go to <strong>Calendar → Settings → Advanced</strong> and select <strong>Turn on time zone support</strong>. Then click the event's date and choose the Shanghai time zone. Ask the family member in Copenhagen to check the local start time on their own device, and to open the link to make sure it's the same meeting. <a href="https://support.apple.com/en-gb/guide/calendar/icalwr13-events/mac" target="_blank" rel="noopener">Add, change or delete events in Calendar</a></li>
+</ol>
+<h2 id="step-2">Voice typing with WeChat Input Method</h2>
+<p>This section uses <strong>WeChat Input Method (WeType)</strong>, not the speech-to-text button in WeChat's chat window. WeChat Input Method is a separate keyboard input method for macOS, made by the company behind WeChat. Once it's installed, you can press a shortcut and speak into any text box.</p>
+<h4>Three things not to mix up</h4>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Name</th>
+<th>What it is</th>
+<th>How this lesson uses it</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>WeChat Input Method</td>
+<td>A separate macOS input method that lets you type by voice in any text box</td>
+<td><strong>Used in this lesson</strong></td>
+</tr>
+<tr>
+<td>Voice input in the WeChat app</td>
+<td>The voice and speech-to-text feature in WeChat's chat window</td>
+<td>Not used in this lesson. Its shortcut may clash with WeChat Input Method</td>
+</tr>
+<tr>
+<td>macOS Dictation</td>
+<td>The dictation built into macOS</td>
+<td>Backup only. If it also uses Fn, give it a different key from WeChat Input Method</td>
+</tr>
+</tbody>
+</table></div>
+<h4>Install and set up</h4>
+<ol>
+<li>Go to the <a href="https://wetype.weixin.qq.com/" target="_blank" rel="noopener">WeChat Input Method website</a> (in Chinese), then download and install the macOS version.</li>
+<li>Open <strong>System Settings → Keyboard → Text Input</strong> and check that WeChat Input Method is in the list of input sources. Switch to it if you need to.</li>
+<li>The first time you use voice input, allow microphone access when macOS asks.</li>
+<li>Open WeChat Input Method's settings and find <strong>语音输入</strong> (Voice input) and <strong>快捷键</strong> (Shortcuts).</li>
+<li>Set the voice input shortcut to <strong>Fn</strong>. If Fn is already used by macOS or another app, choose a different key in WeChat Input Method, such as a Control combination, and write down which key you chose.</li>
+<li>In the voice input settings, check these four things:</li>
+</ol>
+<ul>
+<li>whether you hold the key while you talk, or press once to start and once more to stop;</li>
+<li>whether there's a hands-free or continuous input mode;</li>
+<li>whether there's an AI tidy-up option (it may be called 「AI 整理」 or 「语音智能整理」);</li>
+<li>the settings for punctuation and for mixing Chinese and English.</li>
+</ul>
+<p>The settings screen varies between versions, so go by what your Mac shows.</p>
+<p>The goal is: <strong>press Fn once to start speaking, press Fn again to stop, and the text appears in the text box you're using</strong>. If your version only offers hold-to-talk, hold Fn while you speak and let go to stop. What you're checking in Scenarios A and B stays the same.</p>
+<h4>Scenario A: finish speaking in the same text box</h4>
+<ol>
+<li>Open <strong>TextEdit</strong> or <strong>Notes</strong> and click in the main text area.</li>
+<li>Press Fn once (or hold it down) and start speaking.</li>
+<li>Say a test sentence that mixes Chinese and English:</li>
+</ol>
+<blockquote>
+<p>明天给薄荷浇水，check the leaves。</p>
+</blockquote>
+<p>(In English: "Water the mint tomorrow, check the leaves.")</p>
+<ol start="4">
+<li>Press Fn again (or let go) to stop voice input.</li>
+<li>Check that the text went into <strong>the text box you were using</strong>, and that you can edit it and undo it.</li>
+<li>If AI tidy-up is on, check that it hasn't changed what you meant. Never send text you haven't checked.</li>
+</ol>
+<h4>Scenario B: do something else on the desktop while you're still speaking</h4>
+<p>This is the most important check in this lesson. It tests whether voice input keeps going when the window you started in is no longer in front.</p>
+<ol>
+<li>Click in the text box in <strong>TextEdit</strong>, press Fn and start speaking.</li>
+<li>Don't click into another text box. Just switch to Finder, the desktop or another ordinary window, and do one or two simple things there.</li>
+<li>Watch whether voice input is still running and whether the original text box is still there.</li>
+<li>Go back to the text box in <strong>TextEdit</strong> and press Fn to stop.</li>
+<li>Check that the text still went into the place where you started.</li>
+</ol>
+<p>How to judge the result:</p>
+<ul>
+<li>If your version supports a hands-free or continuous mode, this scenario should work.</li>
+<li>If voice input stops when you switch windows, write down what actually happened. Don't record it as a success.</li>
+<li>If the text ends up in the wrong text box, the focus has moved. Go back to the original text box before you stop.</li>
+<li>This is the scenario that matters most to you, so do it twice in a row to make sure it didn't just work by luck.</li>
+</ul>
+<h4>Avoid clashes with macOS Dictation and the WeChat app</h4>
+<ol>
+<li><strong>macOS Dictation</strong>
+   - Open <strong>System Settings → Keyboard</strong> and find <strong>Dictation</strong>.
+   - If Dictation also uses Fn, turn it off or change its shortcut.
+   - In this lesson, WeChat Input Method is the only voice typing tool you rely on.</li>
+<li><strong>Voice input in the WeChat app</strong>
+   - The WeChat app's voice input shortcut may also use Fn.
+   - In WeChat's settings, turn off or change any voice input shortcut that clashes with Fn.
+   - You don't need to turn off WeChat's voice messages. Just stop WeChat from using the same key.</li>
+<li><strong>Other input methods</strong>
+   - Before you start, check that the current input source is WeChat Input Method.
+   - If macOS already uses Fn, choose another key in WeChat Input Method's settings and write down the key you chose in the checklist.</li>
+</ol>
+<h4>Checklist</h4>
+<ul>
+<li class="task"><span class="task-box" aria-hidden="true"></span><span class="task-text">I can explain the difference between WeChat Input Method and voice input in the WeChat app.</span></li>
+<li class="task"><span class="task-box" aria-hidden="true"></span><span class="task-text">WeChat Input Method is installed and added to the macOS input sources list.</span></li>
+<li class="task"><span class="task-box" aria-hidden="true"></span><span class="task-text">Microphone access is allowed.</span></li>
+<li class="task"><span class="task-box" aria-hidden="true"></span><span class="task-text">I know what Fn actually does: hold to talk, or press once to start and once more to stop.</span></li>
+<li class="task"><span class="task-box" aria-hidden="true"></span><span class="task-text">Scenario A: when I finish speaking, the text goes into the text box I'm using.</span></li>
+<li class="task"><span class="task-box" aria-hidden="true"></span><span class="task-text">Scenario B: after switching to another window on the desktop, I come back, press Fn, and the text still goes into the original text box.</span></li>
+<li class="task"><span class="task-box" aria-hidden="true"></span><span class="task-text">Clashing shortcuts for macOS Dictation and the WeChat app are turned off or changed.</span></li>
+<li class="task"><span class="task-box" aria-hidden="true"></span><span class="task-text">I've checked any AI-tidied text myself and haven't sent it without checking.</span></li>
+</ul>
+<h2 id="step-3">Check MacTeX</h2>
+<p>This section only uses TeXShop, which is already installed on your Mac. You don't need DeepSeek Harness.</p>
+<ol>
+<li>Download the <a href="../../../assets/topics/word-to-latex/examples/chinese-manual.zip" download>Chinese manual practice project (ZIP)</a> and the <a href="../../../assets/topics/word-to-latex/examples/mom-mactex-test.tex" download>test file</a>. Unzip the ZIP into <strong>Documents</strong>, and put the test file in the same place in <strong>Documents</strong>.</li>
+<li>Double-click the test file to open it in TeXShop. Click <strong>Typeset</strong> in the toolbar and wait for the preview window. If you can see 「MacTeX 练习」 ("MacTeX practice") with a line of Chinese text underneath, Chinese typesetting is working.</li>
+<li>In TeXShop, open <code>chinese-manual/main.tex</code> from the unzipped folder. The first line of the file tells TeXShop to use XeLaTeX, so just click <strong>Typeset</strong> to compile it. The table of contents may be empty the first time. Click <strong>Typeset</strong> again to fill it in.</li>
+<li>In the preview, check the cover, the table of contents and the two Chinese chapters, 「准备设备」 ("Preparing the equipment") and 「记录与复查」 ("Recording and reviewing"). Once you can see the PDF you've just made, this check is done. You won't add annotations to the PDF in this lesson.</li>
+<li>If typesetting fails, look at the first error in TeXShop's log window and note the file name and message. Check that MacTeX is installed and that you opened TeXShop from <strong>Applications</strong>. If you can't fix it, write the error down and we'll look at it together next lesson.</li>
+</ol>
+<p>If any basic steps are still unfinished, note which step to start from next time. Keep using the Doubao desktop app (ByteDance's AI assistant) whenever it helps. You'll practise choosing tools and writing prompts properly in the <a href="../../topics/ai/01-models-and-tools.html">Getting started with AI</a> topic.</p>
+<p>For reference: <a href="https://meeting.tencent.com/support/topic/392/index.html" target="_blank" rel="noopener">Schedule a regular meeting in Tencent Meeting</a> (in Chinese) · <a href="https://wetype.weixin.qq.com/" target="_blank" rel="noopener">WeChat Input Method website</a> (in Chinese) · <a href="https://support.apple.com/en-gb/guide/mac-help/-kbdm162/mac" target="_blank" rel="noopener">Apple Keyboard settings, including Dictation</a> · <a href="https://www.tug.org/mactex/gui-link.html" target="_blank" rel="noopener">MacTeX graphical tools</a></p></div>
+</div>
+<nav class="lesson-pager" aria-label="Lesson navigation">
+<a class="pager-link" href="03-shortcuts-and-sharing.html"><span class="pager-label">Previous lesson</span><span class="pager-title">Lesson 3 · Practise shortcuts, the trackpad and family sharing</span></a>
+<a class="pager-link pager-home" href="index.html"><span class="pager-label">Topic</span><span class="pager-title">Back to Getting comfortable with your Mac</span></a>
+<span class="pager-link is-empty" aria-hidden="true"></span>
+</nav>
+</div></article></main>
+<footer class="site-footer"><div class="wrap footer-inner">
+<div class="footer-brand"><span class="brand-mark" aria-hidden="true">AI</span><span><strong>Mac & AI Lessons for Mum and Dad</strong><small>A family course · Updated as we go</small></span></div>
+<nav class="footer-nav" aria-label="Footer navigation"><a href="../../index.html">Home</a><a href="../../topics/index.html">Topics</a><a href="../../dad/index.html">Dad</a><a href="../../mom/index.html">Mum</a><a href="../../gallery/index.html">Odds & Ends</a><a href="../../search.html">Search</a><a href="https://haoli-ku.github.io/Hao-Parents-AI-Lecture/en/topics/mac/04-meetings-and-mactex.html" target="_blank" rel="noopener">Open in browser</a></nav>
+<p class="footer-copy" lang="en-GB">© 2026 Hao Li · <a href="mailto:hli@sdu.dk">hli@sdu.dk</a> · Content <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a> · Code <a href="https://github.com/HaoLI-KU/Hao-Parents-AI-Lecture/blob/main/LICENSE" target="_blank" rel="noopener">MIT</a></p>
+</div></footer>
+<script defer src="../../../assets/ui.js?v=25ded2cd75"></script>
+</body>
+</html>

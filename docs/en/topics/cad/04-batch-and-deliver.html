@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="en-GB" data-page-dir="en/topics/cad/" data-page-path="en/topics/cad/04-batch-and-deliver.html">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Batch registers, cross-drawing checks and delivery · Mac &amp; AI Lessons for Mum and Dad</title>
+<meta name="description" content="Ask Harness in plain language to build a read-only register for a set of drawings and list queries across them. Then pick one low-risk drawing, edit it with &quot;plan, execute, check&quot; and deliver it.">
+<meta name="theme-color" content="#f7f6f2">
+<link rel="alternate" hreflang="zh-CN" href="https://haoli-ku.github.io/Hao-Parents-AI-Lecture/topics/cad/04-batch-and-deliver.html">
+<link rel="alternate" hreflang="en-GB" href="https://haoli-ku.github.io/Hao-Parents-AI-Lecture/en/topics/cad/04-batch-and-deliver.html">
+<link rel="alternate" hreflang="x-default" href="https://haoli-ku.github.io/Hao-Parents-AI-Lecture/topics/cad/04-batch-and-deliver.html">
+<script data-embed-nav>
+(function () {
+  var site = "https://haoli-ku.github.io/Hao-Parents-AI-Lecture/";
+  var dir = "en/topics/cad/";
+  var embedded = false;
+  try { embedded = window.top !== window.self; } catch (error) { embedded = true; }
+  if (!embedded) return;
+  var base = document.createElement("base");
+  base.href = site + dir;
+  document.head.appendChild(base);
+  document.addEventListener("click", function (event) {
+    if (event.button !== 0 || event.defaultPrevented || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+    var link = event.target && event.target.closest ? event.target.closest("a[href]") : null;
+    if (!link || link.hasAttribute("download")) return;
+    if (link.target && link.target !== "_self") return;
+    var href = link.getAttribute("href");
+    if (!href || href.charAt(0) === "#" || /^(?:[a-z][a-z0-9+.-]*:|\/\/)/i.test(href)) return;
+    event.preventDefault();
+    window.location.assign(new URL(href, site + dir).href);
+  }, true);
+})();
+</script>
+<script>window.courseStrings = {"menu_open": "Open navigation menu", "menu_close": "Close navigation menu", "copy": "Copy", "copied": "Copied", "copy_failed": "Please select it manually", "status_draft": "Draft", "status_followup": "Follow-up", "topic": "Topic", "lesson_n": "Lesson {n}", "sections_found": "Found {n} section|Found {n} sections", "search_index_missing": "The search index didn't load. Please refresh the page.", "search_type": "Type a keyword to start searching.", "search_none": "Nothing found."};</script>
+<link rel="icon" href="../../../assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../../assets/style.css?v=25ded2cd75">
+</head>
+<body class="page-session route-dad">
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header" data-site-header>
+<div class="wrap header-inner">
+<a class="brand" href="../../index.html"><span class="brand-mark" aria-hidden="true">AI</span><span class="brand-text"><span class="brand-name">AI Lessons for Mum & Dad</span><span class="brand-role">Family course</span></span></a>
+<nav class="site-nav" id="siteNav" aria-label="Main navigation"><a href="../../index.html">Home</a><a href="../../topics/index.html" class="is-active" aria-current="true">Topics</a><a href="../../dad/index.html">Dad</a><a href="../../mom/index.html">Mum</a><a href="../../gallery/index.html">Odds & Ends</a></nav>
+<form class="header-search" action="../../search.html" method="get" role="search">
+<label class="sr-only" for="header-q">Search the course</label>
+<input id="header-q" name="q" type="search" placeholder="Search the course" autocomplete="off">
+<button type="submit">Search</button>
+</form>
+<nav class="lang-switch" aria-label="Language"><a href="../../../topics/cad/04-batch-and-deliver.html" hreflang="zh-CN" lang="zh-CN" title="中文">中文</a><a href="../../../en/topics/cad/04-batch-and-deliver.html" hreflang="en-GB" lang="en-GB" title="English" aria-current="true">EN</a></nav>
+<button class="menu-toggle" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="siteNav"><span class="menu-icon" aria-hidden="true"></span></button>
+</div>
+</header>
+<main id="main"><article class="lesson-page route-dad"><div class="wrap">
+<nav class="breadcrumb" aria-label="Breadcrumb"><a href="../../index.html">Home</a><span aria-hidden="true">/</span><a href="../index.html">Topics</a><span aria-hidden="true">/</span><a href="index.html">Talking to your drawings</a><span aria-hidden="true">/</span><span>Lesson 4</span></nav>
+<header class="lesson-hero">
+<p class="eyebrow">Topic · Talking to your drawings · Lesson 4 · Dad</p>
+<h1>Batch registers, cross-drawing checks and delivery</h1>
+<p class="lesson-summary">Ask Harness in plain language to build a read-only register for a set of drawings and list queries across them. Then pick one low-risk drawing, edit it with &quot;plan, execute, check&quot; and deliver it.</p>
+</header>
+<div class="lesson-layout">
+<aside class="toc" aria-label="Steps in this lesson"><p class="toc-title">Steps in this lesson</p><nav class="toc-nav"><a href="#step-1"><span class="toc-num">01</span><span>Put the set of drawings in the workspace</span></a><a href="#step-2"><span class="toc-num">02</span><span>Build a read-only register with one request</span></a><a href="#step-3"><span class="toc-num">03</span><span>Ask it only to list queries</span></a><a href="#step-4"><span class="toc-num">04</span><span>Pick one low-risk drawing to edit</span></a><a href="#step-5"><span class="toc-num">05</span><span>Ask it to assemble the delivery folder</span></a><a href="#step-6"><span class="toc-num">06</span><span>One last look</span></a><a href="#step-7"><span class="toc-num">07</span><span>About MCP</span></a><a href="#step-8"><span class="toc-num">08</span><span>Checklist</span></a></nav></aside>
+<div class="lesson-body" id="session"><p>Once you can read and edit a single drawing accurately, the time-consuming part is looking at a whole set of drawings together. In this lesson you still only describe the task. Harness processes the whole batch and puts together the register. Your part is to judge the queries it raises, choose which drawing to edit and do the final check.</p>
+<h2 id="step-1">1. Put the set of drawings in the workspace</h2>
+<p>Put copies of 3–5 related drawings into <code>~/CAD-Work/originals/</code>, named by drawing number. You can also ask Harness to copy them and list the files it can see.</p>
+<p>This step is read-only analysis. Don't edit any drawings yet.</p>
+<h2 id="step-2">2. Build a read-only register with one request</h2>
+<div class="prompt"><div class="prompt-head"><span class="prompt-label">Prompt</span><button class="prompt-copy" type="button" aria-label="Copy prompt">Copy</button></div><pre><code class="language-text">The workspace is ~/CAD-Work/. Read all the DWG/DXF files in originals/ without changing any of them.
+For each drawing, run info and texts (limit 500), and save the raw output to notes/&lt;drawing number&gt;-info.json and notes/&lt;drawing number&gt;-texts.jsonl.
+Then create notes/ledger.md with one row per drawing: file, number of entities, number of layers, equipment tag numbers, instrument tag numbers, readNotes/skipped, and remarks.
+Tell me the commands you actually ran first, then give me the register. If a drawing can't be read in full, say so clearly. Don't skip it.
+</code></pre></div>
+<p>The commands it runs (for reference):</p>
+<pre><code class="language-sh">cd ~/CAD-Work
+for f in originals/*.dwg; do
+  name=$(basename &quot;$f&quot; .dwg)
+  tools/cad info &quot;$f&quot; &gt; &quot;notes/$name-info.json&quot;
+  tools/cad run &quot;$f&quot; --cmd 'texts {&quot;limit&quot;:500}' &gt; &quot;notes/$name-texts.jsonl&quot;
+done
+</code></pre>
+<p>If your drawings are DXF, change <code>*.dwg</code> to <code>*.dxf</code>. For each drawing, look first at:</p>
+<ul>
+<li><code>entityCount</code> and <code>counts</code>: the number of entities and the mix of types;</li>
+<li><code>layers</code>: the list of layers and the entities on each one;</li>
+<li><code>readNotes</code> / <code>skipped</code>: whether anything couldn't be read in full;</li>
+<li><code>texts</code>: the drawing title, drawing number, equipment and instrument tag numbers, and notes on the drawing.</li>
+</ul>
+<h2 id="step-3">3. Ask it only to list queries</h2>
+<div class="prompt"><div class="prompt-head"><span class="prompt-label">Prompt</span><button class="prompt-copy" type="button" aria-label="Copy prompt">Copy</button></div><pre><code class="language-text">Read notes/ledger.md, notes/*-info.json and notes/*-texts.jsonl without changing them. Don't change any drawings.
+Check across the drawings, but don't draw conclusions. Only list the items I need to check myself:
+1. the same tag number with a different name or different parameters on different drawings;
+2. equipment or instrument tag numbers that are duplicated, skip a number, or appear on only one drawing;
+3. inconsistent layer names, title block revisions or drawing number formats;
+4. anything in readNotes/skipped that wasn't read in full and may be missing content.
+For each item, give the query, the evidence (file + handle + original text), why it's worth checking, and where I should look on the original drawing.
+If you're not sure, write &quot;to confirm&quot;. Don't make up tag numbers, and don't judge for me whether the process design is sound.
+</code></pre></div>
+<p>Go through the items one by one in <code>notes/cross-check-&lt;date&gt;.md</code>, and mark each as "confirmed", "not an issue" or "check against the original". If you haven't checked an item, write "to check". Don't write "passed".</p>
+<h2 id="step-4">4. Pick one low-risk drawing to edit</h2>
+<p>Choose one from the register: a simple drawing that you know well, with a clear-cut change (for example, one tag number's name or one piece of text).</p>
+<p>Then use the <strong>three plain-language messages</strong> from the last lesson:</p>
+<ol>
+<li>Ask it for a plan only (handles, current values, target values, fidelity check), without executing anything.</li>
+<li>Say "execute the plan". Harness changes only the copy in <code>work/</code>. It must pass the roundtrip fidelity check first, and then uses <code>saveas</code> to save the result as version 2018.</li>
+<li>Ask it to re-read the new file, check the entity count, the new values, the entities that shouldn't have changed and the original's hash, and export before and after PNGs.</li>
+</ol>
+<h2 id="step-5">5. Ask it to assemble the delivery folder</h2>
+<div class="prompt"><div class="prompt-head"><span class="prompt-label">Prompt</span><button class="prompt-copy" type="button" aria-label="Copy prompt">Copy</button></div><pre><code class="language-text">Gather the files from this edit into work/&lt;drawing number&gt;-&lt;date&gt;/:
+- the edited DXF;
+- a DWG made with saveas, if needed;
+- before.png and after.png;
+- the roundtrip report;
+- plan-notes.md, covering the input file and its sha256, the fidelity check result, the handle/old value/new value for every edit, the results of re-reading and checking, and anything left unresolved.
+Only gather the files. Don't change originals/.
+</code></pre></div>
+<p>Harness drafts <code>plan-notes.md</code>. Go through it item by item against the app and the reports. Don't treat the AI's conclusions as already checked.</p>
+<h2 id="step-6">6. One last look</h2>
+<ul>
+<li>Open the edited DXF in the CADCraft app. Compare it with <code>before.png</code> and <code>after.png</code>: layers, tag numbers, text and positions.</li>
+<li>If needed, open it once more in AutoCAD (CADCraft writes standard DWG/DXF).</li>
+<li>Real drawings, edit records and previews stay on your Mac in <code>~/CAD-Work/</code>. Don't commit them to the course repository.</li>
+</ul>
+<h2 id="step-7">7. About MCP</h2>
+<p>CADCraft also offers an official MCP server, which lets an agent call its tools directly. This course doesn't rely on it. Get comfortable with the CLI first, so that you can rerun every command and reproduce every report, and only then think about more automated ways of calling it. See the official <a href="https://github.com/storytold/cadcraft/blob/main/docs/mcp.md" target="_blank" rel="noopener">MCP documentation</a>.</p>
+<h2 id="step-8">Checklist</h2>
+<ul>
+<li class="task"><span class="task-box" aria-hidden="true"></span><span class="task-text">A read-only register has been built for a set of 3–5 drawings.</span></li>
+<li class="task"><span class="task-box" aria-hidden="true"></span><span class="task-text">Harness reported the commands it actually ran and anything it couldn't read in full.</span></li>
+<li class="task"><span class="task-box" aria-hidden="true"></span><span class="task-text">The cross-drawing results contain only queries, evidence and suggested places to check.</span></li>
+<li class="task"><span class="task-box" aria-hidden="true"></span><span class="task-text">Every query is marked confirmed, not an issue, or check against the original.</span></li>
+<li class="task"><span class="task-box" aria-hidden="true"></span><span class="task-text">The chosen drawing was edited with "plan, execute, check".</span></li>
+<li class="task"><span class="task-box" aria-hidden="true"></span><span class="task-text">The fidelity check passed, edits were written only to <code>work/</code>, and the original's hash hasn't changed.</span></li>
+<li class="task"><span class="task-box" aria-hidden="true"></span><span class="task-text">The delivery folder contains the edited file, before and after previews, the roundtrip report and <code>plan-notes.md</code>.</span></li>
+<li class="task"><span class="task-box" aria-hidden="true"></span><span class="task-text">I've checked it by eye in CADCraft or AutoCAD.</span></li>
+</ul>
+<p>Previous lesson: <a href="../../topics/cad/03-edit-and-verify.html">Edit by handle and check the result</a> · Back to the topic: <a href="index.html">Talking to your drawings</a>.</p>
+<p>For reference: <a href="https://github.com/storytold/cadcraft/blob/main/docs/cli.md" target="_blank" rel="noopener">CLI documentation</a> · <a href="https://getartcraft.com/apps/cadcraft" target="_blank" rel="noopener">CADCraft website</a></p></div>
+</div>
+<nav class="lesson-pager" aria-label="Lesson navigation">
+<a class="pager-link" href="03-edit-and-verify.html"><span class="pager-label">Previous lesson</span><span class="pager-title">Lesson 3 · Edit by handle, save a copy and check it</span></a>
+<a class="pager-link pager-home" href="index.html"><span class="pager-label">Topic</span><span class="pager-title">Back to Talking to your drawings</span></a>
+<span class="pager-link is-empty" aria-hidden="true"></span>
+</nav>
+</div></article></main>
+<footer class="site-footer"><div class="wrap footer-inner">
+<div class="footer-brand"><span class="brand-mark" aria-hidden="true">AI</span><span><strong>Mac & AI Lessons for Mum and Dad</strong><small>A family course · Updated as we go</small></span></div>
+<nav class="footer-nav" aria-label="Footer navigation"><a href="../../index.html">Home</a><a href="../../topics/index.html">Topics</a><a href="../../dad/index.html">Dad</a><a href="../../mom/index.html">Mum</a><a href="../../gallery/index.html">Odds & Ends</a><a href="../../search.html">Search</a><a href="https://haoli-ku.github.io/Hao-Parents-AI-Lecture/en/topics/cad/04-batch-and-deliver.html" target="_blank" rel="noopener">Open in browser</a></nav>
+<p class="footer-copy" lang="en-GB">© 2026 Hao Li · <a href="mailto:hli@sdu.dk">hli@sdu.dk</a> · Content <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a> · Code <a href="https://github.com/HaoLI-KU/Hao-Parents-AI-Lecture/blob/main/LICENSE" target="_blank" rel="noopener">MIT</a></p>
+</div></footer>
+<script defer src="../../../assets/ui.js?v=25ded2cd75"></script>
+</body>
+</html>

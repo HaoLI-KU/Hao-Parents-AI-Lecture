@@ -11,12 +11,13 @@ summary: 分清界面与模型，注册 DeepSeek 开放平台、创建密钥、�
 3. **界面把结果显示给你。** 先试一句简单的问题，看看能否收到回复。
 4. **最后自己核对。** 如果问的是事实，就对照原文。如果问的是操作，就亲手试一步。
 
-```mermaid
-flowchart LR
-    A[你输入任务] --> B[Codex 界面]
-    B --> C[DeepSeek 模型]
-    C --> D[界面显示回答]
-```
+<figure>
+  <img src="../../../assets/topics/ai/illustrations/ai-two-layers.svg"
+       alt="上层是用来交代任务的电脑界面，下层是处理输入并生成回答的模型。"
+       width="840" height="330">
+  <figcaption>示意图：上层负责交互，下层生成回答。这台 Mac 的连接方式如下。</figcaption>
+  <div class="model-line"><span>上层 · Codex 界面</span><b aria-hidden="true">→</b><span>下层 · DeepSeek 模型</span></div>
+</figure>
 
 备查：在中国大陆，普通对话用当地可用的 DeepSeek 入口。本地 Codex 接入是否正常，用测试请求和 DeepSeek 账户用量核对。 [OpenAI 服务支持地区](https://help.openai.com/en/articles/7947663-chatgpt-supported-countries)
 

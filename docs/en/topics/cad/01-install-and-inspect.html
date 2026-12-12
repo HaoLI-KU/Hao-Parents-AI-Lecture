@@ -1,0 +1,256 @@
+<!doctype html>
+<html lang="en-GB" data-page-dir="en/topics/cad/" data-page-path="en/topics/cad/01-install-and-inspect.html">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Install CADCraft and its command-line tool, then look at your first drawing · Mac &amp; AI Lessons for Mum and Dad</title>
+<meta name="description" content="Install the CADCraft app and cadcraft-cli once, hand the workspace rules to Harness, then read and preview your first fictional drawing with a single plain-language request.">
+<meta name="theme-color" content="#f7f6f2">
+<link rel="alternate" hreflang="zh-CN" href="https://haoli-ku.github.io/Hao-Parents-AI-Lecture/topics/cad/01-install-and-inspect.html">
+<link rel="alternate" hreflang="en-GB" href="https://haoli-ku.github.io/Hao-Parents-AI-Lecture/en/topics/cad/01-install-and-inspect.html">
+<link rel="alternate" hreflang="x-default" href="https://haoli-ku.github.io/Hao-Parents-AI-Lecture/topics/cad/01-install-and-inspect.html">
+<script data-embed-nav>
+(function () {
+  var site = "https://haoli-ku.github.io/Hao-Parents-AI-Lecture/";
+  var dir = "en/topics/cad/";
+  var embedded = false;
+  try { embedded = window.top !== window.self; } catch (error) { embedded = true; }
+  if (!embedded) return;
+  var base = document.createElement("base");
+  base.href = site + dir;
+  document.head.appendChild(base);
+  document.addEventListener("click", function (event) {
+    if (event.button !== 0 || event.defaultPrevented || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+    var link = event.target && event.target.closest ? event.target.closest("a[href]") : null;
+    if (!link || link.hasAttribute("download")) return;
+    if (link.target && link.target !== "_self") return;
+    var href = link.getAttribute("href");
+    if (!href || href.charAt(0) === "#" || /^(?:[a-z][a-z0-9+.-]*:|\/\/)/i.test(href)) return;
+    event.preventDefault();
+    window.location.assign(new URL(href, site + dir).href);
+  }, true);
+})();
+</script>
+<script>window.courseStrings = {"menu_open": "Open navigation menu", "menu_close": "Close navigation menu", "copy": "Copy", "copied": "Copied", "copy_failed": "Please select it manually", "status_draft": "Draft", "status_followup": "Follow-up", "topic": "Topic", "lesson_n": "Lesson {n}", "sections_found": "Found {n} section|Found {n} sections", "search_index_missing": "The search index didn't load. Please refresh the page.", "search_type": "Type a keyword to start searching.", "search_none": "Nothing found."};</script>
+<link rel="icon" href="../../../assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../../assets/style.css?v=25ded2cd75">
+</head>
+<body class="page-session route-dad">
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header" data-site-header>
+<div class="wrap header-inner">
+<a class="brand" href="../../index.html"><span class="brand-mark" aria-hidden="true">AI</span><span class="brand-text"><span class="brand-name">AI Lessons for Mum & Dad</span><span class="brand-role">Family course</span></span></a>
+<nav class="site-nav" id="siteNav" aria-label="Main navigation"><a href="../../index.html">Home</a><a href="../../topics/index.html" class="is-active" aria-current="true">Topics</a><a href="../../dad/index.html">Dad</a><a href="../../mom/index.html">Mum</a><a href="../../gallery/index.html">Odds & Ends</a></nav>
+<form class="header-search" action="../../search.html" method="get" role="search">
+<label class="sr-only" for="header-q">Search the course</label>
+<input id="header-q" name="q" type="search" placeholder="Search the course" autocomplete="off">
+<button type="submit">Search</button>
+</form>
+<nav class="lang-switch" aria-label="Language"><a href="../../../topics/cad/01-install-and-inspect.html" hreflang="zh-CN" lang="zh-CN" title="中文">中文</a><a href="../../../en/topics/cad/01-install-and-inspect.html" hreflang="en-GB" lang="en-GB" title="English" aria-current="true">EN</a></nav>
+<button class="menu-toggle" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="siteNav"><span class="menu-icon" aria-hidden="true"></span></button>
+</div>
+</header>
+<main id="main"><article class="lesson-page route-dad"><div class="wrap">
+<nav class="breadcrumb" aria-label="Breadcrumb"><a href="../../index.html">Home</a><span aria-hidden="true">/</span><a href="../index.html">Topics</a><span aria-hidden="true">/</span><a href="index.html">Talking to your drawings</a><span aria-hidden="true">/</span><span>Lesson 1</span></nav>
+<header class="lesson-hero">
+<p class="eyebrow">Topic · Talking to your drawings · Lesson 1 · Dad</p>
+<h1>Install CADCraft and its command-line tool, then look at your first drawing</h1>
+<p class="lesson-summary">Install the CADCraft app and cadcraft-cli once, hand the workspace rules to Harness, then read and preview your first fictional drawing with a single plain-language request.</p>
+</header>
+<div class="lesson-layout">
+<aside class="toc" aria-label="Steps in this lesson"><p class="toc-title">Steps in this lesson</p><nav class="toc-nav"><a href="#step-1"><span class="toc-num">01</span><span>Create the workspace folders</span></a><a href="#step-2"><span class="toc-num">02</span><span>Install the CADCraft app</span></a><a href="#step-3"><span class="toc-num">03</span><span>Install cadcraft-cli</span></a><a href="#step-4"><span class="toc-num">04</span><span>Give Harness the workspace rules</span></a><a href="#step-5"><span class="toc-num">05</span><span>Read your first drawing in plain language</span></a><a href="#step-6"><span class="toc-num">06</span><span>If the install fails, check these first</span></a><a href="#step-7"><span class="toc-num">07</span><span>Checklist</span></a></nav></aside>
+<div class="lesson-body" id="session"><p>This lesson starts from scratch. You don't need CADCraft on your Mac already, and you don't need to know how to use Terminal. Once everything is installed, <strong>you just describe the task in plain language and Harness runs the commands underneath</strong> (Harness is the DeepSeek Harness AI agent you set up in <a href="../../topics/ai/02-harness-setup.html">Lesson 2 of Getting started with AI</a>). Your part is to confirm the scope and check the results.</p>
+<p>You'll install two things:</p>
+<ul>
+<li><strong>CADCraft app</strong>: for opening drawings and checking them by eye.</li>
+<li><strong>cadcraft-cli</strong>: the command-line tool Harness uses to read and edit drawings. It's the same version as the app and doesn't open a window.</li>
+</ul>
+<p>This is the only lesson where you install anything by hand. From now on, reading and editing drawings happens in conversation. The command blocks in these lessons are a record of what Harness actually runs, for reference. You don't need to type them one by one.</p>
+<p>Always work on copies of drawings. Real drawings stay on your Mac in <code>~/CAD-Work/</code> and never go into the course repository.</p>
+<h2 id="step-1">1. Create the workspace folders</h2>
+<p>Run this in Terminal, or give Harness this instruction: "Please create six folders inside <code>~/CAD-Work/</code>: <code>tools</code>, <code>config</code>, <code>originals</code>, <code>work</code>, <code>preview</code> and <code>notes</code>."</p>
+<pre><code class="language-sh">mkdir -p ~/CAD-Work/{tools,config,originals,work,preview,notes}
+</code></pre>
+<p>What each folder is for:</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Folder</th>
+<th>What goes in it</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>originals/</code></td>
+<td>Copies of the original drawings; read-only, never overwritten</td>
+</tr>
+<tr>
+<td><code>work/</code></td>
+<td>Edited files and intermediate copies</td>
+</tr>
+<tr>
+<td><code>preview/</code></td>
+<td>PNG/PDF previews</td>
+</tr>
+<tr>
+<td><code>notes/</code></td>
+<td>Reading notes, registers and check results</td>
+</tr>
+<tr>
+<td><code>tools/</code></td>
+<td>The command-line tool</td>
+</tr>
+<tr>
+<td><code>config/</code></td>
+<td>CADCraft's settings and logs, kept separate from your Mac's own settings</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="step-2">2. Install the CADCraft app</h2>
+<ol>
+<li>Open the <a href="https://getartcraft.com/apps/cadcraft" target="_blank" rel="noopener">CADCraft website</a>, or go straight to the <a href="https://github.com/storytold/cadcraft/releases/latest" target="_blank" rel="noopener">latest release on GitHub</a>.</li>
+<li>In the macOS downloads, find <strong><code>cadcraft-0.20.1-macos-universal.dmg</code></strong>. <em>Universal</em> means it runs on both Apple silicon and Intel Macs. If a newer version is out, the version number in the file name will be different.</li>
+<li>Download <code>SHA256SUMS.txt</code> to your Downloads folder as well. You can ask Harness to check the download against it, or run this yourself:</li>
+</ol>
+<pre><code class="language-sh">cd ~/Downloads
+shasum -a 256 cadcraft-0.20.1-macos-universal.dmg
+grep cadcraft-0.20.1-macos-universal.dmg SHA256SUMS.txt
+</code></pre>
+<p>The two hashes must match exactly. If they don't, download the file again and don't install it.</p>
+<ol start="4">
+<li>Do this step by hand: double-click the DMG and drag <strong>CADCraft</strong> into Applications. Then eject the disk image from the Finder sidebar.</li>
+<li>The first time you open it, macOS may say it can't verify the developer. If so, open Applications in Finder, Control-click CADCraft and choose <strong>Open</strong>. Or go to <strong>System Settings → Privacy &amp; Security</strong> and click <strong>Open Anyway</strong>.</li>
+<li>Once it's open, choose <strong>CADCraft → About CADCraft</strong> from the menu bar and check that the version is <strong>0.20.1</strong>. CADCraft needs macOS 11 or later; if your Mac is older, update macOS first.</li>
+</ol>
+<p>You only use the app to view and check drawings. The command-line tool below is what Harness uses to read and edit them.</p>
+<h2 id="step-3">3. Install cadcraft-cli</h2>
+<ol>
+<li>On the same release page, download <strong><code>cadcraft-cli-0.20.1-macos-universal.zip</code></strong> and <code>SHA256SUMS.txt</code>.</li>
+<li>Check the file (you can hand this to Harness):</li>
+</ol>
+<pre><code class="language-sh">cd ~/Downloads
+shasum -a 256 cadcraft-cli-0.20.1-macos-universal.zip
+grep cadcraft-cli-0.20.1-macos-universal.zip SHA256SUMS.txt
+</code></pre>
+<ol start="3">
+<li>Unzip it into the workspace. Keep the LICENSE, README and font licence files that come with it:</li>
+</ol>
+<pre><code class="language-sh">unzip -q ~/Downloads/cadcraft-cli-0.20.1-macos-universal.zip -d ~/CAD-Work/tools
+chmod +x ~/CAD-Work/tools/cadcraft-cli-0.20.1-macos-universal/cadcraft-cli
+</code></pre>
+<ol start="4">
+<li>If macOS says the tool can't be opened or is damaged, remove the download quarantine flag (for this one tool only):</li>
+</ol>
+<pre><code class="language-sh">xattr -d com.apple.quarantine ~/CAD-Work/tools/cadcraft-cli-0.20.1-macos-universal/cadcraft-cli
+</code></pre>
+<ol start="5">
+<li>Create a small wrapper script that always uses the workspace's config folder:</li>
+</ol>
+<pre><code class="language-sh">cat &gt; ~/CAD-Work/tools/cad &lt;&lt;'SH'
+#!/bin/sh
+export CADCRAFT_CONFIG_DIR=&quot;$HOME/CAD-Work/config&quot;
+exec &quot;$HOME/CAD-Work/tools/cadcraft-cli-0.20.1-macos-universal/cadcraft-cli&quot; &quot;$@&quot;
+SH
+chmod +x ~/CAD-Work/tools/cad
+~/CAD-Work/tools/cad --version
+</code></pre>
+<p>The last line should print <code>cadcraft-cli 0.20.1</code>. The app and the CLI must be the same version. If they aren't, download them again from the release page.</p>
+<h2 id="step-4">4. Give Harness the workspace rules</h2>
+<p>Download the course template <a href="../../../assets/topics/cad/examples/CAD-Work-AGENTS.md" download>CAD-Work-AGENTS.md</a>, put it at the top level of the workspace and rename it:</p>
+<pre><code class="language-sh">cp ~/Downloads/CAD-Work-AGENTS.md ~/CAD-Work/AGENTS.md
+</code></pre>
+<p>The template is written in Chinese; Harness reads it without any trouble. It sets these rules: <code>originals/</code> is read-only; edits go only into <code>work/</code>; Harness gives you a plan first and waits until you say "execute" (the template uses the Chinese word 执行, but "execute" in English works too); it runs a fidelity check before any edit; afterwards it reports the commands, handles and hashes; and real drawings never leave your Mac. Whenever you open a Harness conversation in <code>~/CAD-Work</code>, it reads these rules first.</p>
+<p>Next, <strong>start a new Harness conversation with <code>~/CAD-Work</code> as the workspace</strong> and send this first test prompt:</p>
+<div class="prompt"><div class="prompt-head"><span class="prompt-label">Prompt</span><button class="prompt-copy" type="button" aria-label="Copy prompt">Copy</button></div><pre><code class="language-text">First read AGENTS.md in this workspace. In your own words, tell me which folders are read-only, where edits go, what you must do before changing a drawing, and what you must report when you've finished.
+Then run tools/cad --version and tell me the path of the current workspace.
+Don't change any files.
+</code></pre></div>
+<p>The rules it repeats back should match the template. If it didn't find AGENTS.md, check that the conversation's workspace really is <code>~/CAD-Work</code>, then try again.</p>
+<h2 id="step-5">5. Read your first drawing in plain language</h2>
+<p>Download the fictional course example into <code>originals/</code>: <a href="../../../assets/topics/cad/examples/sample-pfd.dxf" download>sample-pfd.dxf</a>. You can also ask Harness to copy it there.</p>
+<p>Once it's in <code>originals/</code>, tell Harness:</p>
+<div class="prompt"><div class="prompt-head"><span class="prompt-label">Prompt</span><button class="prompt-copy" type="button" aria-label="Copy prompt">Copy</button></div><pre><code class="language-text">The workspace is ~/CAD-Work/. Read originals/sample-pfd.dxf without changing it:
+1. Run tools/cad info and texts (limit 5), and tell me the exact commands you ran.
+2. Report the number of entities, layers and blocks, plus the readNotes and skipped fields.
+3. Run convert to write a preview to preview/sample-pfd.png.
+4. Don't change the original.
+</code></pre></div>
+<p>Harness will run these commands (for reference):</p>
+<pre><code class="language-sh">~/CAD-Work/tools/cad info ~/CAD-Work/originals/sample-pfd.dxf
+~/CAD-Work/tools/cad run ~/CAD-Work/originals/sample-pfd.dxf --cmd 'texts {&quot;limit&quot;:5}'
+~/CAD-Work/tools/cad convert ~/CAD-Work/originals/sample-pfd.dxf ~/CAD-Work/preview/sample-pfd.png
+</code></pre>
+<p>What to expect from the example: <strong>62 entities, 9 layers and 9 blocks</strong>. The <code>texts</code> output should include 「糖浆配制工艺流程图」 (Syrup Preparation Process Flow Diagram), the drawing's title. Open <code>preview/sample-pfd.png</code> and check that the Chinese text, the title block and the pipe lines all show up.</p>
+<p>Next, record the original's hash. You'll need it later to prove the original hasn't been touched:</p>
+<pre><code class="language-sh">shasum -a 256 ~/CAD-Work/originals/sample-pfd.dxf
+</code></pre>
+<p>Write the output at the top of <code>~/CAD-Work/notes/sample-pfd-阅读.md</code> (阅读 means "reading"; this is your reading notes file).</p>
+<figure>
+  <img src="../../../assets/topics/cad/examples/sample-pfd.png"
+       alt="A fictional syrup-preparation process flow diagram rendered by CADCraft, in black lines on white, with Chinese labels and tag numbers including V-101, P-101, E-101, R-101 and T-101"
+       width="2000" height="1000" loading="lazy">
+  <figcaption>The fictional sample drawing, rendered with CADCraft. Its labels are in Chinese. It's for practice only and doesn't represent a real plant.</figcaption>
+</figure>
+
+<h2 id="step-6">6. If the install fails, check these first</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>What you see</th>
+<th>Check first</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>The hashes don't match</td>
+<td>The download was cut off or it's the wrong file; download it again and don't skip the check</td>
+</tr>
+<tr>
+<td>The app won't open</td>
+<td>Control-click and choose <strong>Open</strong>; allow it in System Settings; check you're on macOS 11 or later</td>
+</tr>
+<tr>
+<td>The CLI says it can't run</td>
+<td>Run <code>chmod +x</code>; remove the quarantine flag; check the path is <code>~/CAD-Work/tools/...</code> and not a file inside the app</td>
+</tr>
+<tr>
+<td><code>cad: command not found</code></td>
+<td>Use the full path <code>~/CAD-Work/tools/cad</code>, not just <code>cad</code></td>
+</tr>
+<tr>
+<td>Harness says it can't find the tool</td>
+<td>Check that the conversation's workspace is <code>~/CAD-Work</code>, then ask it to report the path to <code>tools/cad</code></td>
+</tr>
+<tr>
+<td>Chinese text shows as boxes</td>
+<td>Zoom in on the preview; if needed, set a fallback font in the app, or add <code>CADCRAFT_FONTFALLBACK</code> to the <code>cad</code> script</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="step-7">Checklist</h2>
+<ul>
+<li class="task"><span class="task-box" aria-hidden="true"></span><span class="task-text">The six folders in <code>~/CAD-Work/</code> are set up.</span></li>
+<li class="task"><span class="task-box" aria-hidden="true"></span><span class="task-text">The CADCraft app opens, and <strong>About</strong> shows 0.20.1.</span></li>
+<li class="task"><span class="task-box" aria-hidden="true"></span><span class="task-text">The CLI and the app are the same version.</span></li>
+<li class="task"><span class="task-box" aria-hidden="true"></span><span class="task-text"><code>~/CAD-Work/AGENTS.md</code> is in place, and a new conversation can repeat the rules back.</span></li>
+<li class="task"><span class="task-box" aria-hidden="true"></span><span class="task-text">The sample DXF is in <code>originals/</code>, and I've recorded the original's hash.</span></li>
+<li class="task"><span class="task-box" aria-hidden="true"></span><span class="task-text">With one plain-language request, I got Harness to report 62 entities and 9 layers and export a preview.</span></li>
+<li class="task"><span class="task-box" aria-hidden="true"></span><span class="task-text">I can point to the commands Harness actually ran.</span></li>
+</ul>
+<p>Next lesson: <a href="../../topics/cad/02-read-a-drawing.html">Let Harness read the layers, blocks and text</a>.</p>
+<p>For reference: <a href="https://getartcraft.com/apps/cadcraft" target="_blank" rel="noopener">CADCraft website</a> · <a href="https://github.com/storytold/cadcraft/releases/latest" target="_blank" rel="noopener">Latest release</a> · <a href="https://github.com/storytold/cadcraft/blob/main/docs/cli.md" target="_blank" rel="noopener">CLI documentation</a></p></div>
+</div>
+<nav class="lesson-pager" aria-label="Lesson navigation">
+<span class="pager-link is-empty" aria-hidden="true"></span>
+<a class="pager-link pager-home" href="index.html"><span class="pager-label">Topic</span><span class="pager-title">Back to Talking to your drawings</span></a>
+<a class="pager-link" href="02-read-a-drawing.html"><span class="pager-label">Next lesson</span><span class="pager-title">Lesson 2 · Let Harness read the layers, blocks and text</span></a>
+</nav>
+</div></article></main>
+<footer class="site-footer"><div class="wrap footer-inner">
+<div class="footer-brand"><span class="brand-mark" aria-hidden="true">AI</span><span><strong>Mac & AI Lessons for Mum and Dad</strong><small>A family course · Updated as we go</small></span></div>
+<nav class="footer-nav" aria-label="Footer navigation"><a href="../../index.html">Home</a><a href="../../topics/index.html">Topics</a><a href="../../dad/index.html">Dad</a><a href="../../mom/index.html">Mum</a><a href="../../gallery/index.html">Odds & Ends</a><a href="../../search.html">Search</a><a href="https://haoli-ku.github.io/Hao-Parents-AI-Lecture/en/topics/cad/01-install-and-inspect.html" target="_blank" rel="noopener">Open in browser</a></nav>
+<p class="footer-copy" lang="en-GB">© 2026 Hao Li · <a href="mailto:hli@sdu.dk">hli@sdu.dk</a> · Content <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a> · Code <a href="https://github.com/HaoLI-KU/Hao-Parents-AI-Lecture/blob/main/LICENSE" target="_blank" rel="noopener">MIT</a></p>
+</div></footer>
+<script defer src="../../../assets/ui.js?v=25ded2cd75"></script>
+</body>
+</html>

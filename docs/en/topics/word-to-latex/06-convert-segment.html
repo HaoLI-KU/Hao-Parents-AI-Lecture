@@ -1,0 +1,168 @@
+<!doctype html>
+<html lang="en-GB" data-page-dir="en/topics/word-to-latex/" data-page-path="en/topics/word-to-latex/06-convert-segment.html">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Converting a short section of Word and keeping the method · Mac &amp; AI Lessons for Mum and Dad</title>
+<meta name="description" content="Convert a short section of Word faithfully into LaTeX, compile it, check it item by item, and write the steps that worked into a Skill.">
+<meta name="theme-color" content="#f7f6f2">
+<link rel="alternate" hreflang="zh-CN" href="https://haoli-ku.github.io/Hao-Parents-AI-Lecture/topics/word-to-latex/06-convert-segment.html">
+<link rel="alternate" hreflang="en-GB" href="https://haoli-ku.github.io/Hao-Parents-AI-Lecture/en/topics/word-to-latex/06-convert-segment.html">
+<link rel="alternate" hreflang="x-default" href="https://haoli-ku.github.io/Hao-Parents-AI-Lecture/topics/word-to-latex/06-convert-segment.html">
+<script data-embed-nav>
+(function () {
+  var site = "https://haoli-ku.github.io/Hao-Parents-AI-Lecture/";
+  var dir = "en/topics/word-to-latex/";
+  var embedded = false;
+  try { embedded = window.top !== window.self; } catch (error) { embedded = true; }
+  if (!embedded) return;
+  var base = document.createElement("base");
+  base.href = site + dir;
+  document.head.appendChild(base);
+  document.addEventListener("click", function (event) {
+    if (event.button !== 0 || event.defaultPrevented || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+    var link = event.target && event.target.closest ? event.target.closest("a[href]") : null;
+    if (!link || link.hasAttribute("download")) return;
+    if (link.target && link.target !== "_self") return;
+    var href = link.getAttribute("href");
+    if (!href || href.charAt(0) === "#" || /^(?:[a-z][a-z0-9+.-]*:|\/\/)/i.test(href)) return;
+    event.preventDefault();
+    window.location.assign(new URL(href, site + dir).href);
+  }, true);
+})();
+</script>
+<script>window.courseStrings = {"menu_open": "Open navigation menu", "menu_close": "Close navigation menu", "copy": "Copy", "copied": "Copied", "copy_failed": "Please select it manually", "status_draft": "Draft", "status_followup": "Follow-up", "topic": "Topic", "lesson_n": "Lesson {n}", "sections_found": "Found {n} section|Found {n} sections", "search_index_missing": "The search index didn't load. Please refresh the page.", "search_type": "Type a keyword to start searching.", "search_none": "Nothing found."};</script>
+<link rel="icon" href="../../../assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../../assets/style.css?v=25ded2cd75">
+</head>
+<body class="page-session route-dad">
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header" data-site-header>
+<div class="wrap header-inner">
+<a class="brand" href="../../index.html"><span class="brand-mark" aria-hidden="true">AI</span><span class="brand-text"><span class="brand-name">AI Lessons for Mum & Dad</span><span class="brand-role">Family course</span></span></a>
+<nav class="site-nav" id="siteNav" aria-label="Main navigation"><a href="../../index.html">Home</a><a href="../../topics/index.html" class="is-active" aria-current="true">Topics</a><a href="../../dad/index.html">Dad</a><a href="../../mom/index.html">Mum</a><a href="../../gallery/index.html">Odds & Ends</a></nav>
+<form class="header-search" action="../../search.html" method="get" role="search">
+<label class="sr-only" for="header-q">Search the course</label>
+<input id="header-q" name="q" type="search" placeholder="Search the course" autocomplete="off">
+<button type="submit">Search</button>
+</form>
+<nav class="lang-switch" aria-label="Language"><a href="../../../topics/word-to-latex/06-convert-segment.html" hreflang="zh-CN" lang="zh-CN" title="中文">中文</a><a href="../../../en/topics/word-to-latex/06-convert-segment.html" hreflang="en-GB" lang="en-GB" title="English" aria-current="true">EN</a></nav>
+<button class="menu-toggle" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="siteNav"><span class="menu-icon" aria-hidden="true"></span></button>
+</div>
+</header>
+<main id="main"><article class="lesson-page route-dad"><div class="wrap">
+<nav class="breadcrumb" aria-label="Breadcrumb"><a href="../../index.html">Home</a><span aria-hidden="true">/</span><a href="../index.html">Topics</a><span aria-hidden="true">/</span><a href="index.html">Turning a technical document into a book</a><span aria-hidden="true">/</span><span>Lesson 6</span></nav>
+<header class="lesson-hero">
+<p class="eyebrow">Topic · Turning a technical document into a book · Lesson 6 · Dad<span class="chip chip-status">Follow-up</span></p>
+<h1>Converting a short section of Word and keeping the method</h1>
+<p class="lesson-summary">Convert a short section of Word faithfully into LaTeX, compile it, check it item by item, and write the steps that worked into a Skill.</p>
+</header>
+<div class="lesson-layout">
+<aside class="toc" aria-label="Steps in this lesson"><p class="toc-title">Steps in this lesson</p><nav class="toc-nav"><a href="#step-1"><span class="toc-num">01</span><span>Find the input and plan first</span></a><a href="#step-2"><span class="toc-num">02</span><span>Convert and compile within the agreed scope</span></a><a href="#step-3"><span class="toc-num">03</span><span>Check by hand, with evidence</span></a><a href="#step-4"><span class="toc-num">04</span><span>Keep the method that worked</span></a></nav></aside>
+<div class="lesson-body" id="session"><p>In Lesson 3 you chose and checked the Overleaf Chinese template. In Lesson 4 you set up the project folders, and in Lesson 5 you wrote the entry point, the roadmap and the content rules. Today you pick one subsection of the Word document on your Mac and go through the first full round: plan → do → compile and check → keep the method. The template already handles Chinese, so this lesson is all about converting this one passage faithfully. You'll widen the scope later.</p>
+<h2 id="step-1">1. Find the input and plan first</h2>
+<p>In the Word reference copy in <code>projects/book-001/original/</code>, choose a subsection that has a heading, body text and some numbers or units. On your Mac, note its heading and its page number or where the paragraph sits. Don't paste the original text into the public course repository. Create <code>projects/book-001/latex/</code>, <code>review/</code> and <code>output/</code>. If Harness can't read the text of the Word file, Dad gives it the text of this subsection, or a working copy on his Mac, in a private conversation. He then asks it to say exactly what it was able to read.</p>
+<div class="prompt"><div class="prompt-head"><span class="prompt-label">Prompt</span><button class="prompt-copy" type="button" aria-label="Copy prompt">Copy</button></div><pre><code class="language-text">The current workspace is Technical-Publishing/. First read AGENTS.md, ROADMAP.md and standards/word-conversion.md. Then, without changing anything, look at the Word subsection I point you to in projects/book-001/original/, and at template/technical-book/. If you can't read the Word file, stop and tell me which passage you need me to give you.
+This round covers only the one subsection I name. Start with a plan, and don't create or change any files. List the original heading and where it is; how you'll copy the general template checked in Lesson 3 into projects/book-001/latex/ as the project copy; the chapter files you plan to create; the compile entry point; and what needs checking in each of the three places: Word, LaTeX and PDF.
+Don't change the original or the reference copy, and don't polish the technical wording. The book stays in Chinese: keep the Chinese text exactly as it is and don't translate it. For tables, formulas, figures and the original numbering, explain how you'll keep them and how they'll be checked. Wait until I've approved the plan before you do anything.
+</code></pre></div>
+<p>Dad checks the plan against the Word original and Finder: where the subsection starts and ends, the target paths, how the originals are protected and how the results will be checked. If the plan grows to a whole chapter, changes wording without being asked, or guesses at material Harness hasn't actually read, have Harness correct the plan before going on.</p>
+<h2 id="step-2">2. Convert and compile within the agreed scope</h2>
+<p>Send the prompt to start work only after the plan is approved. <code>template/original-overleaf/</code> and <code>projects/book-001/original/</code> always stay read-only. <code>template/technical-book/</code> stays as the general version that passed its checks in Lesson 3. Copy the whole template into <code>projects/book-001/latex/</code> as this book's project copy, and add the real chapters only to that copy, so the general template never refers to the private content of <code>book-001</code>.</p>
+<div class="prompt"><div class="prompt-head"><span class="prompt-label">Prompt</span><button class="prompt-copy" type="button" aria-label="Copy prompt">Copy</button></div><pre><code class="language-text">Following the plan I've just approved, convert only the Word subsection I named. First copy the checked template in template/technical-book/ in full to projects/book-001/latex/ as the project copy. In that copy, write this passage as a .tex chapter and include it from the main file. The book is in Chinese: keep the original Chinese text exactly as it is, without translating it. Keep the body text, numbers, units, formulas, table data and technical conclusions as they are. Don't polish or add to anything on your own, and don't redraw any technical relationships.
+Change only projects/book-001/latex/. Don't change template/original-overleaf/, template/technical-book/ or the Word reference copy. If the real material has a structure the Lesson 3 template was never tested on, report the gap and what you suggest first. Don't extend the template on your own.
+Actually compile the project copy. Report the files you changed, how you compiled, the path of the newest PDF, the first important error and any open problems. Once it compiles, put this PDF in projects/book-001/output/. I'll open the Word file, the .tex and the PDF to check them before deciding whether to record the method.
+</code></pre></div>
+<p>Dad opens the new PDF and checks its modified time and what it shows, so he isn't looking at an old version by mistake. If this passage needs something new from the template, note it down. Test the change on its own in the template working copy, then copy the template into the project again. Until it has compiled and the content has been checked, this lesson is still in progress.</p>
+<h2 id="step-3">3. Check by hand, with evidence</h2>
+<p>On your Mac, create <code>projects/book-001/review/segment-001.md</code>. For each item, note where it is in Word, which <code>.tex</code> file it's in, the PDF page number, the result of the check and anything still to deal with. Dad compares all three places himself. Don't let the AI pass its own conversion just by rereading its own work.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>What to check</th>
+<th>How to compare</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Headings, paragraphs and their order</td>
+<td>Go through the Word original paragraph by paragraph and find each one in the <code>.tex</code> and the PDF</td>
+</tr>
+<tr>
+<td>Numbers, units, formulas, technical conclusions</td>
+<td>Check each one against the original. Better formatting is fine; rewritten content is not</td>
+</tr>
+<tr>
+<td>Tables</td>
+<td>Check the data in every row and column. The layout may change, but nothing may be left out</td>
+</tr>
+<tr>
+<td>Figures and technical connections</td>
+<td>Keep the original figure to check against. If it's redrawn later, first confirm the connections and parameters haven't changed</td>
+</tr>
+<tr>
+<td>Numbering and cross-references</td>
+<td>Record how each Word number maps to a LaTeX label and to what the PDF shows</td>
+</tr>
+<tr>
+<td>Compiling the project</td>
+<td>Open the PDF from this run and check that the Chinese text, the table of contents or references, and the parts you didn't change still read properly</td>
+</tr>
+</tbody>
+</table></div>
+<p>Write "not applicable" for anything this subsection doesn't have, and "to check" for anything you haven't checked yet. Don't mark those as passed. If the wording needs polishing, list your suggestions separately for Dad to approve. Don't mix them into this format conversion.</p>
+<h2 id="step-4">4. Keep the method that worked</h2>
+<p>This round produces four kinds of record. Keep them apart:</p>
+<ul>
+<li><code>review/segment-001.md</code> holds the evidence from checking this document.</li>
+<li><code>tests/word-segment-check.md</code> describes conversion and compile checks you can repeat: the entry point, how it was actually run, what you expect to see and this round's result.</li>
+<li><code>development/decisions.md</code> is only for when you genuinely solved a conversion or reference problem. Record the problem, its cause, the fix you chose and how you checked it.</li>
+<li>General content requirements that have been checked stay in <code>standards/word-conversion.md</code>.</li>
+</ul>
+<p>In future, Git will keep the history of changes to each <code>.tex</code> file; Development explains why important decisions were made.</p>
+<p>You can start the two check records from the placeholder layout below. When you fill them in, use only the real results from Dad's Mac:</p>
+<pre><code class="language-markdown"># projects/book-001/review/segment-001.md
+Word location: on this Mac, [page/section]; LaTeX file: [relative path]; PDF: [file and page]
+Headings and paragraphs: to check; numbers and units: to check
+Tables/figures/formulas/references: fill in passed, not applicable or to check, based on what this passage contains
+Open problems: [the actual problem, or &quot;none&quot;]
+</code></pre>
+<pre><code class="language-markdown"># tests/word-segment-check.md
+Compile entry point: [the book-001 project copy's main file used this time]
+How to repeat: [the compile command or steps Harness actually ran]
+Expected: a new PDF is produced, this passage's heading and content read properly, and the table of contents or references appear as this passage requires
+This run: [time of the run, PDF location, passed or the actual error]
+</code></pre>
+<p>Once this round has passed, ask Harness to draft the first reusable Skill:</p>
+<div class="prompt"><div class="prompt-head"><span class="prompt-label">Prompt</span><button class="prompt-copy" type="button" aria-label="Copy prompt">Copy</button></div><pre><code class="language-text">First read this round's Word subsection, the converted .tex, the newest PDF, projects/book-001/review/segment-001.md and tests/word-segment-check.md. Based only on the checks that actually passed, draft .agents/skills/word-to-latex/SKILL.md. Show me the draft in the conversation first, and wait for my approval before writing the file.
+The Skill should record only the steps you can repeat next time you convert another subsection: find the original text, plan the matching files, change only the working copy, compile, compare with the original and record anything still to confirm. Refer to standards/word-conversion.md for the rules rather than copying out long passages. Don't turn any fix that hasn't been tested into a fixed step.
+Also suggest the next small step for ROADMAP.md. If a stable new rule or a real technical decision came out of this round, tell me which file should be updated and why. Leave alone any file that doesn't need changing. I'll check all of this against this round's check records.
+</code></pre></div>
+<p>Below is just the bare shape of a Skill. Dad should write his own version from the steps this round actually proved. For reference: <a href="https://github.com/deepseek-ai/deepseek-harness/blob/master/docs/subsystems/skills.md" target="_blank" rel="noopener">Harness guide to project Skills</a></p>
+<pre><code class="language-markdown">---
+name: word-to-latex
+description: Faithfully convert a located Word subsection into the project's LaTeX working copy and check it
+---
+# Converting one subsection
+1. Read the project entry point, the current roadmap and the content rules, then find the original text in Word.
+2. List which source paragraphs go into which target .tex files first, and wait for a person to approve.
+3. Change only the working copy, compile the current template and report the new PDF.
+4. Compare Word, the .tex and the PDF, and record what passed, what's still to check, and any problems.
+</code></pre>
+<p>This lesson only creates the checked <code>word-to-latex</code> Skill. Later, template maintenance can grow into <code>latex-template-engineering</code>, and proofreading into <code>technical-writing-review</code>. Keep proofreading suggestions separate from format conversion, and Dad approves any change to the original wording. If Harness on your Mac doesn't pick up the new Skill, point it to the file directly and note what you found on your Mac. Don't count the Skill as finished just because Harness is supposed to detect it.</p>
+<p>You're done when Dad can show a new PDF compiled from the project copy of the checked <code>technical-book/</code> template, along with the matching <code>.tex</code>, a record of every check, and a compile check you can repeat. Only after that passes do you save the Skill and note the next passage, or the next piece of template work, in <code>ROADMAP.md</code>.</p></div>
+</div>
+<nav class="lesson-pager" aria-label="Lesson navigation">
+<a class="pager-link" href="05-project-rules.html"><span class="pager-label">Previous lesson</span><span class="pager-title">Lesson 5 · Writing the project&#x27;s entry point, roadmap and content rules</span></a>
+<a class="pager-link pager-home" href="index.html"><span class="pager-label">Topic</span><span class="pager-title">Back to Turning a technical document into a book</span></a>
+<span class="pager-link is-empty" aria-hidden="true"></span>
+</nav>
+</div></article></main>
+<footer class="site-footer"><div class="wrap footer-inner">
+<div class="footer-brand"><span class="brand-mark" aria-hidden="true">AI</span><span><strong>Mac & AI Lessons for Mum and Dad</strong><small>A family course · Updated as we go</small></span></div>
+<nav class="footer-nav" aria-label="Footer navigation"><a href="../../index.html">Home</a><a href="../../topics/index.html">Topics</a><a href="../../dad/index.html">Dad</a><a href="../../mom/index.html">Mum</a><a href="../../gallery/index.html">Odds & Ends</a><a href="../../search.html">Search</a><a href="https://haoli-ku.github.io/Hao-Parents-AI-Lecture/en/topics/word-to-latex/06-convert-segment.html" target="_blank" rel="noopener">Open in browser</a></nav>
+<p class="footer-copy" lang="en-GB">© 2026 Hao Li · <a href="mailto:hli@sdu.dk">hli@sdu.dk</a> · Content <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a> · Code <a href="https://github.com/HaoLI-KU/Hao-Parents-AI-Lecture/blob/main/LICENSE" target="_blank" rel="noopener">MIT</a></p>
+</div></footer>
+<script defer src="../../../assets/ui.js?v=25ded2cd75"></script>
+</body>
+</html>

@@ -1,0 +1,210 @@
+<!doctype html>
+<html lang="en-GB" data-page-dir="en/topics/ai/" data-page-path="en/topics/ai/02-harness-setup.html">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Set up Harness, an input method and plugins · Mac &amp; AI Lessons for Mum and Dad</title>
+<meta name="description" content="Install DeepSeek Harness, set up the model, check the plugins on your Mac, and use Config Sync to move to a new Mac.">
+<meta name="theme-color" content="#f7f6f2">
+<link rel="alternate" hreflang="zh-CN" href="https://haoli-ku.github.io/Hao-Parents-AI-Lecture/topics/ai/02-harness-setup.html">
+<link rel="alternate" hreflang="en-GB" href="https://haoli-ku.github.io/Hao-Parents-AI-Lecture/en/topics/ai/02-harness-setup.html">
+<link rel="alternate" hreflang="x-default" href="https://haoli-ku.github.io/Hao-Parents-AI-Lecture/topics/ai/02-harness-setup.html">
+<script data-embed-nav>
+(function () {
+  var site = "https://haoli-ku.github.io/Hao-Parents-AI-Lecture/";
+  var dir = "en/topics/ai/";
+  var embedded = false;
+  try { embedded = window.top !== window.self; } catch (error) { embedded = true; }
+  if (!embedded) return;
+  var base = document.createElement("base");
+  base.href = site + dir;
+  document.head.appendChild(base);
+  document.addEventListener("click", function (event) {
+    if (event.button !== 0 || event.defaultPrevented || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+    var link = event.target && event.target.closest ? event.target.closest("a[href]") : null;
+    if (!link || link.hasAttribute("download")) return;
+    if (link.target && link.target !== "_self") return;
+    var href = link.getAttribute("href");
+    if (!href || href.charAt(0) === "#" || /^(?:[a-z][a-z0-9+.-]*:|\/\/)/i.test(href)) return;
+    event.preventDefault();
+    window.location.assign(new URL(href, site + dir).href);
+  }, true);
+})();
+</script>
+<script>window.courseStrings = {"menu_open": "Open navigation menu", "menu_close": "Close navigation menu", "copy": "Copy", "copied": "Copied", "copy_failed": "Please select it manually", "status_draft": "Draft", "status_followup": "Follow-up", "topic": "Topic", "lesson_n": "Lesson {n}", "sections_found": "Found {n} section|Found {n} sections", "search_index_missing": "The search index didn't load. Please refresh the page.", "search_type": "Type a keyword to start searching.", "search_none": "Nothing found."};</script>
+<link rel="icon" href="../../../assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../../assets/style.css?v=25ded2cd75">
+</head>
+<body class="page-session route-both">
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header" data-site-header>
+<div class="wrap header-inner">
+<a class="brand" href="../../index.html"><span class="brand-mark" aria-hidden="true">AI</span><span class="brand-text"><span class="brand-name">AI Lessons for Mum & Dad</span><span class="brand-role">Family course</span></span></a>
+<nav class="site-nav" id="siteNav" aria-label="Main navigation"><a href="../../index.html">Home</a><a href="../../topics/index.html" class="is-active" aria-current="true">Topics</a><a href="../../dad/index.html">Dad</a><a href="../../mom/index.html">Mum</a><a href="../../gallery/index.html">Odds & Ends</a></nav>
+<form class="header-search" action="../../search.html" method="get" role="search">
+<label class="sr-only" for="header-q">Search the course</label>
+<input id="header-q" name="q" type="search" placeholder="Search the course" autocomplete="off">
+<button type="submit">Search</button>
+</form>
+<nav class="lang-switch" aria-label="Language"><a href="../../../topics/ai/02-harness-setup.html" hreflang="zh-CN" lang="zh-CN" title="中文">中文</a><a href="../../../en/topics/ai/02-harness-setup.html" hreflang="en-GB" lang="en-GB" title="English" aria-current="true">EN</a></nav>
+<button class="menu-toggle" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="siteNav"><span class="menu-icon" aria-hidden="true"></span></button>
+</div>
+</header>
+<main id="main"><article class="lesson-page route-both"><div class="wrap">
+<nav class="breadcrumb" aria-label="Breadcrumb"><a href="../../index.html">Home</a><span aria-hidden="true">/</span><a href="../index.html">Topics</a><span aria-hidden="true">/</span><a href="index.html">Getting started with AI</a><span aria-hidden="true">/</span><span>Lesson 2</span></nav>
+<header class="lesson-hero">
+<p class="eyebrow">Topic · Getting started with AI · Lesson 2 · Both</p>
+<h1>Set up Harness, an input method and plugins</h1>
+<p class="lesson-summary">Install DeepSeek Harness, set up the model, check the plugins on your Mac, and use Config Sync to move to a new Mac.</p>
+</header>
+<div class="lesson-layout">
+<aside class="toc" aria-label="Steps in this lesson"><p class="toc-title">Steps in this lesson</p><nav class="toc-nav"><a href="#step-1"><span class="toc-num">01</span><span>Install and set up DeepSeek Harness</span></a><a href="#step-2"><span class="toc-num">02</span><span>Install WeChat Input Method</span></a><a href="#step-3"><span class="toc-num">03</span><span>Install the plugin marketplace first</span></a><a href="#step-4"><span class="toc-num">04</span><span>Install and check the plugins on your Mac</span></a><a href="#step-5"><span class="toc-num">05</span><span>Finish with the checklist</span></a><a href="#step-6"><span class="toc-num">06</span><span>Moving to a new Mac</span></a><a href="#step-7"><span class="toc-num">07</span><span>Mum&#x27;s checklist</span></a></nav></aside>
+<div class="lesson-body" id="session"><p>This lesson doesn't build a website, compile LaTeX or test the annotation workflow. It has two goals: get DeepSeek Harness ready for the lessons ahead, and know how to move your settings across when you get a new Mac.</p>
+<h2 id="step-1">1. Install and set up DeepSeek Harness</h2>
+<ol>
+<li>Open the <a href="https://github.com/DeepSeek-ai/deepseek-harness/releases" target="_blank" rel="noopener">DeepSeek Harness releases page</a>. Under <strong>Assets</strong> for the version you choose, find the desktop installer for macOS on Apple silicon. Install it in your Applications folder and open it. If the page only shows source code, or you can't find the right installer, stop and check which desktop version is already installed at home and where it gets its updates. Then carry on.</li>
+<li>Use the same DeepSeek Platform account as in <a href="../../topics/ai/01-models-and-tools.html">Lesson 1</a>. Add your own API key in the Harness model settings (<strong>Settings → Models</strong>). If you're sharing your screen, stop sharing first. Paste the key in yourself. Keep the key out of chats, screenshots and the course repository.</li>
+<li>Open the model picker and check that you can see DeepSeek as a provider, along with the models you can choose. We'll practise with models, reasoning effort and usage in Lesson 3.</li>
+</ol>
+<p><a href="https://deepseek-harness.github.io/deepseek-harness/en/guide/providers.html" target="_blank" rel="noopener">DeepSeek Harness: configuring models</a> · <a href="https://platform.deepseek.com/" target="_blank" rel="noopener">DeepSeek Platform</a></p>
+<h2 id="step-2">2. Install WeChat Input Method</h2>
+<ol>
+<li>Open the <a href="https://wetype.weixin.qq.com/" target="_blank" rel="noopener">WeChat Input Method website</a> (in Chinese). WeChat Input Method is Tencent's Chinese typing app, and it includes voice typing. Download and install the macOS version.</li>
+<li>In <strong>System Settings → Keyboard → Text Input</strong>, check that WeChat Input Method appears in your list of input sources. Give it access to the microphone when macOS asks.</li>
+<li>Find the voice typing shortcut for WeChat Input Method and write it down. Today you're only checking that it's installed and that you know where to start voice typing. You won't dictate tasks into Harness yet, and you won't install Harness's own voice input plugin. For the exact shortcut, the two situations you'll use voice typing in, and what to do about shortcut clashes, see <a href="../../topics/mac/04-meetings-and-mactex.html">Lesson 4 of Getting comfortable with your Mac: Scheduling meetings, voice typing with WeChat Input Method, and MacTeX</a>.</li>
+</ol>
+<h2 id="step-3">3. Install the plugin marketplace first</h2>
+<p>In the Harness plugin settings, install <code>dshmarket</code> and turn it on. Restart Harness and check that you can open the visual plugin marketplace. Where the plugin settings are, and what the buttons are called, depends on the version on your Mac.</p>
+<h2 id="step-4">4. Install and check the plugins on your Mac</h2>
+<p>In the plugin marketplace, search for each plugin in the table below by the name shown in the interface, and install it. If it's already installed, find it in your <strong>Installed</strong> list instead. After each one, go back to the <strong>Installed</strong> list, check the name, and make sure the switch on the right is on. If a search finds nothing, write down your Harness version and what the search showed. We'll work out how to install it together in class.</p>
+<p>Once the marketplace opens, you can also type the task below into a Harness session. Read its first answer carefully: which plugin management tools it can actually use, and which plugins it lists as installed. Then let it carry on with the rest, one plugin at a time.</p>
+<div class="prompt"><div class="prompt-head"><span class="prompt-label">Prompt</span><button class="prompt-copy" type="button" aria-label="Copy prompt">Copy</button></div><pre><code class="language-text">Please check which plugins are installed in DeepSeek Harness right now, and list them by display name:
+dshmarket, HTML Annotations, Config Sync, dsh-image-gen,
+dsh-quote-annotate-pro, dsh-workspace-folders,
+macOS Notifications, 境内旅行规划 (Trip Planner CN / dsh-trip-planner-cn).
+For each one, report &quot;installed and on&quot;, &quot;installed but off&quot; or &quot;not found&quot;. Also tell me whether this session can use tools to install plugins or turn them on.
+Don't install dsh-ears. I use WeChat Input Method for all voice input.
+If you can manage plugins, install or turn on the missing ones one at a time. After each one, look at the Installed list again and report the display name and whether its switch is on. Stop whenever you need me to confirm something in the interface.
+If this session can't install plugins, just tell me the steps to search for and check each one on the plugins page. Don't claim you've installed anything.
+</code></pre></div>
+<p>Check these eight against your own <strong>Installed</strong> list. If Harness can't install plugins from a session, work through the list on the plugins page yourself. For each plugin's version and source, trust what the confirmation box on your Mac shows. <a href="https://deepseek-harness.github.io/deepseek-harness/en/guide/plugin-market" target="_blank" rel="noopener">DeepSeek Harness: plugin indexes</a></p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Name in the Installed list</th>
+<th>Package name</th>
+<th>What it will do for you</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Plugin marketplace</td>
+<td><code>dshmarket</code></td>
+<td>Browse, search for and install plugins</td>
+</tr>
+<tr>
+<td>HTML Annotations</td>
+<td><code>dsh-annotate-sync</code></td>
+<td>Pinpoint and send comments on HTML pages previewed in Harness</td>
+</tr>
+<tr>
+<td>Config Sync</td>
+<td><code>dsh-config-transfer</code></td>
+<td>Export or move your Harness settings and plugin settings</td>
+</tr>
+<tr>
+<td>dsh-image-gen</td>
+<td><code>dsh-image-gen</code></td>
+<td>Connect to an image generation service later, when you need one</td>
+</tr>
+<tr>
+<td>dsh-quote-annotate-pro</td>
+<td><code>dsh-quote-annotate-pro</code></td>
+<td>Comment precisely on selected text in PDF, Markdown and code previews</td>
+</tr>
+<tr>
+<td>dsh-workspace-folders</td>
+<td><code>dsh-workspace-folders</code></td>
+<td>Add extra working folders to a workspace</td>
+</tr>
+<tr>
+<td>macOS Notifications</td>
+<td><code>dsh-macos-notify</code></td>
+<td>Send a macOS notification when a task finishes, fails or is waiting for your approval</td>
+</tr>
+<tr>
+<td>境内旅行规划 · Trip Planner CN</td>
+<td><code>dsh-trip-planner-cn</code></td>
+<td>Plan trips within China and design itinerary pages (optional)</td>
+</tr>
+</tbody>
+</table></div>
+<p>Don't install <code>dsh-ears</code>. Use WeChat Input Method for all voice input.</p>
+<h2 id="step-5">5. Finish with the checklist</h2>
+<ul>
+<li class="task"><span class="task-box" aria-hidden="true"></span><span class="task-text">DeepSeek Harness opens, and your own DeepSeek settings are saved in the model settings.</span></li>
+<li class="task"><span class="task-box" aria-hidden="true"></span><span class="task-text">WeChat Input Method is installed, you can switch to it from the menu bar, and you've found how to start voice typing.</span></li>
+<li class="task"><span class="task-box" aria-hidden="true"></span><span class="task-text"><code>dshmarket</code> is installed and on.</span></li>
+<li class="task"><span class="task-box" aria-hidden="true"></span><span class="task-text">HTML Annotations is installed and on.</span></li>
+<li class="task"><span class="task-box" aria-hidden="true"></span><span class="task-text">Config Sync is installed and on.</span></li>
+<li class="task"><span class="task-box" aria-hidden="true"></span><span class="task-text">dsh-image-gen is installed and on.</span></li>
+<li class="task"><span class="task-box" aria-hidden="true"></span><span class="task-text">dsh-quote-annotate-pro is installed and on.</span></li>
+<li class="task"><span class="task-box" aria-hidden="true"></span><span class="task-text">dsh-workspace-folders is installed and on.</span></li>
+<li class="task"><span class="task-box" aria-hidden="true"></span><span class="task-text">macOS Notifications is installed and on (desktop app only).</span></li>
+<li class="task"><span class="task-box" aria-hidden="true"></span><span class="task-text">境内旅行规划 (Trip Planner CN) is installed and on (optional).</span></li>
+<li class="task"><span class="task-box" aria-hidden="true"></span><span class="task-text">You can export your settings once with Config Sync, and see a preview of the changes on the import page of a new Mac.</span></li>
+</ul>
+<p>These plugins don't have to do any real work today. If one won't turn on because its version isn't compatible, write down its display name, version and error message, and carry on with the others. Harness also has a built-in marketplace bundle and a built-in voice input bundle. Don't install those again as separate plugins.</p>
+<h2 id="step-6">Moving to a new Mac</h2>
+<p>Signing in to your DeepSeek account on a new Mac only brings your account across, not the settings on your old Mac. Use <strong>Config Sync</strong>, which you've already installed, to move them.</p>
+<p><strong>On the old Mac</strong></p>
+<ol>
+<li>Install Config Sync (<code>dsh-config-transfer</code>) and turn it on.</li>
+<li>Open <strong>Settings → Config Sync</strong>.</li>
+<li>Click <strong>Save to file</strong>. You'll get a file called <code>dsh-config-transfer-YYYYMMDD-HHmm.json</code>.</li>
+<li>This file may contain your plugin list and plugin settings. Treat it as a private file: don't commit it to the repository, send it in a chat or put it in a public folder.</li>
+</ol>
+<p><strong>On the new Mac</strong></p>
+<ol>
+<li>Install DeepSeek Desktop and sign in with your own account.</li>
+<li>Install Config Sync and turn it on before anything else.</li>
+<li>Open <strong>Settings → Config Sync → Choose file</strong>, and select the JSON file you exported from the old Mac.</li>
+<li>Look through the import plan: the plugins, the settings and any steps you'll need to do by hand. Then click <strong>Start import</strong>.</li>
+<li>If it asks you to restart, restart DeepSeek. Any settings still waiting in the queue will be applied after the restart.</li>
+<li>Add by hand the things Config Sync doesn't move:
+   - your DeepSeek API key and any other credentials
+   - your Apple Account, automation permissions and macOS notification permissions
+   - workspace paths on your Mac, your real files and local materials
+   - third-party services you need to sign in to again</li>
+</ol>
+<p><strong>Check it worked</strong></p>
+<ul>
+<li>The plugin list, and which plugins are on, match the old Mac.</li>
+<li>Models, providers and settings are back.</li>
+<li>Send a test task.</li>
+<li>Check that macOS notifications work. If a permission is missing, add it in System Settings.</li>
+<li>Don't put your API key in the export file or the course repository.</li>
+</ul>
+<h2 id="step-7">Mum's checklist</h2>
+<p>You both use the same checklist, each with your own account and key.</p>
+<ol>
+<li>Install Harness, set up the model and send a "Connected" test.</li>
+<li>Install WeChat Input Method and find the voice typing shortcut.</li>
+<li>Check each plugin in turn: the plugin marketplace, HTML Annotations, Config Sync, dsh-image-gen, dsh-quote-annotate-pro, dsh-workspace-folders, macOS Notifications and 境内旅行规划 (Trip Planner CN).</li>
+<li>Don't install <code>dsh-ears</code>. Use WeChat Input Method for voice input. If you get stuck, write down the display name, version and error message, and we'll carry on in the next lesson.</li>
+</ol></div>
+</div>
+<nav class="lesson-pager" aria-label="Lesson navigation">
+<a class="pager-link" href="01-models-and-tools.html"><span class="pager-label">Previous lesson</span><span class="pager-title">Lesson 1 · Two layers of AI, and Codex on your own account</span></a>
+<a class="pager-link pager-home" href="index.html"><span class="pager-label">Topic</span><span class="pager-title">Back to Getting started with AI</span></a>
+<a class="pager-link" href="03-effort-and-usage.html"><span class="pager-label">Next lesson</span><span class="pager-title">Lesson 3 · Compare reasoning effort, then read a web page and your calendar</span></a>
+</nav>
+</div></article></main>
+<footer class="site-footer"><div class="wrap footer-inner">
+<div class="footer-brand"><span class="brand-mark" aria-hidden="true">AI</span><span><strong>Mac & AI Lessons for Mum and Dad</strong><small>A family course · Updated as we go</small></span></div>
+<nav class="footer-nav" aria-label="Footer navigation"><a href="../../index.html">Home</a><a href="../../topics/index.html">Topics</a><a href="../../dad/index.html">Dad</a><a href="../../mom/index.html">Mum</a><a href="../../gallery/index.html">Odds & Ends</a><a href="../../search.html">Search</a><a href="https://haoli-ku.github.io/Hao-Parents-AI-Lecture/en/topics/ai/02-harness-setup.html" target="_blank" rel="noopener">Open in browser</a></nav>
+<p class="footer-copy" lang="en-GB">© 2026 Hao Li · <a href="mailto:hli@sdu.dk">hli@sdu.dk</a> · Content <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a> · Code <a href="https://github.com/HaoLI-KU/Hao-Parents-AI-Lecture/blob/main/LICENSE" target="_blank" rel="noopener">MIT</a></p>
+</div></footer>
+<script defer src="../../../assets/ui.js?v=25ded2cd75"></script>
+</body>
+</html>

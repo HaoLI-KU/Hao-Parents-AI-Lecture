@@ -2,7 +2,7 @@
 title: 办公室白板上的画
 date: 2026-09
 summary: 我的妻子赵诗雅博士来南丹麦大学看我时，在我办公室白板上留下的一幅画。
-image: assets/whiteboard-lineart.svg
+image: assets/site/whiteboard-lineart.svg
 alt: 白板画中的人物线稿和阴阳符号
 original_image: assets/gallery/whiteboard-original.jpeg
 original_alt: 赵诗雅博士在办公室白板上手绘的原图

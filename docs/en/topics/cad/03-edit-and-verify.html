@@ -1,0 +1,203 @@
+<!doctype html>
+<html lang="en-GB" data-page-dir="en/topics/cad/" data-page-path="en/topics/cad/03-edit-and-verify.html">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Edit by handle, save a copy and check it · Mac &amp; AI Lessons for Mum and Dad</title>
+<meta name="description" content="Use three plain-language messages to plan, execute and check. Harness runs attedit, properties.set, move, erase and saveas; Dad only confirms and checks.">
+<meta name="theme-color" content="#f7f6f2">
+<link rel="alternate" hreflang="zh-CN" href="https://haoli-ku.github.io/Hao-Parents-AI-Lecture/topics/cad/03-edit-and-verify.html">
+<link rel="alternate" hreflang="en-GB" href="https://haoli-ku.github.io/Hao-Parents-AI-Lecture/en/topics/cad/03-edit-and-verify.html">
+<link rel="alternate" hreflang="x-default" href="https://haoli-ku.github.io/Hao-Parents-AI-Lecture/topics/cad/03-edit-and-verify.html">
+<script data-embed-nav>
+(function () {
+  var site = "https://haoli-ku.github.io/Hao-Parents-AI-Lecture/";
+  var dir = "en/topics/cad/";
+  var embedded = false;
+  try { embedded = window.top !== window.self; } catch (error) { embedded = true; }
+  if (!embedded) return;
+  var base = document.createElement("base");
+  base.href = site + dir;
+  document.head.appendChild(base);
+  document.addEventListener("click", function (event) {
+    if (event.button !== 0 || event.defaultPrevented || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+    var link = event.target && event.target.closest ? event.target.closest("a[href]") : null;
+    if (!link || link.hasAttribute("download")) return;
+    if (link.target && link.target !== "_self") return;
+    var href = link.getAttribute("href");
+    if (!href || href.charAt(0) === "#" || /^(?:[a-z][a-z0-9+.-]*:|\/\/)/i.test(href)) return;
+    event.preventDefault();
+    window.location.assign(new URL(href, site + dir).href);
+  }, true);
+})();
+</script>
+<script>window.courseStrings = {"menu_open": "Open navigation menu", "menu_close": "Close navigation menu", "copy": "Copy", "copied": "Copied", "copy_failed": "Please select it manually", "status_draft": "Draft", "status_followup": "Follow-up", "topic": "Topic", "lesson_n": "Lesson {n}", "sections_found": "Found {n} section|Found {n} sections", "search_index_missing": "The search index didn't load. Please refresh the page.", "search_type": "Type a keyword to start searching.", "search_none": "Nothing found."};</script>
+<link rel="icon" href="../../../assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../../assets/style.css?v=25ded2cd75">
+</head>
+<body class="page-session route-dad">
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header" data-site-header>
+<div class="wrap header-inner">
+<a class="brand" href="../../index.html"><span class="brand-mark" aria-hidden="true">AI</span><span class="brand-text"><span class="brand-name">AI Lessons for Mum & Dad</span><span class="brand-role">Family course</span></span></a>
+<nav class="site-nav" id="siteNav" aria-label="Main navigation"><a href="../../index.html">Home</a><a href="../../topics/index.html" class="is-active" aria-current="true">Topics</a><a href="../../dad/index.html">Dad</a><a href="../../mom/index.html">Mum</a><a href="../../gallery/index.html">Odds & Ends</a></nav>
+<form class="header-search" action="../../search.html" method="get" role="search">
+<label class="sr-only" for="header-q">Search the course</label>
+<input id="header-q" name="q" type="search" placeholder="Search the course" autocomplete="off">
+<button type="submit">Search</button>
+</form>
+<nav class="lang-switch" aria-label="Language"><a href="../../../topics/cad/03-edit-and-verify.html" hreflang="zh-CN" lang="zh-CN" title="中文">中文</a><a href="../../../en/topics/cad/03-edit-and-verify.html" hreflang="en-GB" lang="en-GB" title="English" aria-current="true">EN</a></nav>
+<button class="menu-toggle" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="siteNav"><span class="menu-icon" aria-hidden="true"></span></button>
+</div>
+</header>
+<main id="main"><article class="lesson-page route-dad"><div class="wrap">
+<nav class="breadcrumb" aria-label="Breadcrumb"><a href="../../index.html">Home</a><span aria-hidden="true">/</span><a href="../index.html">Topics</a><span aria-hidden="true">/</span><a href="index.html">Talking to your drawings</a><span aria-hidden="true">/</span><span>Lesson 3</span></nav>
+<header class="lesson-hero">
+<p class="eyebrow">Topic · Talking to your drawings · Lesson 3 · Dad</p>
+<h1>Edit by handle, save a copy and check it</h1>
+<p class="lesson-summary">Use three plain-language messages to plan, execute and check. Harness runs attedit, properties.set, move, erase and saveas; Dad only confirms and checks.</p>
+</header>
+<div class="lesson-layout">
+<aside class="toc" aria-label="Steps in this lesson"><p class="toc-title">Steps in this lesson</p><nav class="toc-nav"><a href="#step-1"><span class="toc-num">01</span><span>First message: just a plan</span></a><a href="#step-2"><span class="toc-num">02</span><span>Second message: execute once you&#x27;ve approved</span></a><a href="#step-3"><span class="toc-num">03</span><span>Third message: re-read and check</span></a><a href="#step-4"><span class="toc-num">04</span><span>Reference commands: editing and checking</span></a><a href="#step-5"><span class="toc-num">05</span><span>How to back out when something goes wrong</span></a><a href="#step-6"><span class="toc-num">06</span><span>Checklist</span></a></nav></aside>
+<div class="lesson-body" id="session"><p>In this lesson you start changing the drawing. You only need to send three messages: <strong>ask for a plan, approve it, then check the result</strong>. Harness runs the commands. Before it touches anything, it must give you the handles, the current values, the target values and the fidelity check, and then wait until you say "execute".</p>
+<h2 id="step-1">1. First message: just a plan</h2>
+<p>In the <code>~/CAD-Work</code> workspace, send:</p>
+<div class="prompt"><div class="prompt-head"><span class="prompt-label">Prompt</span><button class="prompt-copy" type="button" aria-label="Copy prompt">Copy</button></div><pre><code class="language-text">The workspace is ~/CAD-Work/. Read originals/sample-pfd.dxf without changing it, and don't change any files.
+First copy the original to work/sample-pfd.dxf (copy only, no changes).
+Then give me an edit plan with these goals (keep the new values in Chinese, exactly as written):
+- change the NAME of V-101 from 「原料储罐」 to 「原料罐」;
+- change the drawing title from 「糖浆配制工艺流程图」 to 「糖浆配制流程（审核版）」;
+- move V-101 to the EQ-REVIEW layer;
+- move TI-101 down by 10 units;
+- delete TI-102.
+For each item, give the handle, the current value, the target value, the command you'll run and how you'll check it.
+Also explain how you'll run the fidelity check before any edit. Don't make any changes yet. Wait for me to approve.
+</code></pre></div>
+<p>(In English, the name change is from "raw material storage tank" to "raw material tank", and the title changes from "Syrup Preparation Process Flow Diagram" to "Syrup Preparation Process (Review Version)".)</p>
+<p>It should first run <code>info</code>, <code>texts</code> and <code>drawing.inspect</code> to find the handles, then give you the plan. Go through it item by item:</p>
+<ul>
+<li>Are the handles right? (You can ask it where each one is, so you can find it in the app.)</li>
+<li>Are the new values what you want?</li>
+<li>Is it changing anything else along the way?</li>
+<li>Are you sure about the object it will delete?</li>
+</ul>
+<p>If it starts editing straight away, tell it at once: "Stop. Just give me the plan first."</p>
+<h2 id="step-2">2. Second message: execute once you've approved</h2>
+<p>When you're happy with the plan, send:</p>
+<div class="prompt"><div class="prompt-head"><span class="prompt-label">Prompt</span><button class="prompt-copy" type="button" aria-label="Copy prompt">Copy</button></div><pre><code class="language-text">Execute the plan you just gave. Only change the copy in work/; don't touch originals/.
+First run roundtrip --same-format on work/sample-pfd.dxf and put the report folder in work/roundtrip-sample.
+If anything is lost from geometry, objects, table records or layouts, stop and report. Don't go on.
+Once the fidelity check passes, make the edits in order, then use saveas to save the result as work/sample-pfd-edit-&lt;today's date&gt;.dxf in version 2018 format.
+Report the exact command and the JSON result for every step. Don't use --in-place.
+</code></pre></div>
+<p>It will run <code>attedit</code>, <code>properties.set</code>, <code>move</code>, <code>erase</code> and <code>saveas</code>. If you see <code>error</code>, tell it to stop. If you see <code>nonPortableFonts</code>, that's a font warning, not a failed save.</p>
+<h2 id="step-3">3. Third message: re-read and check</h2>
+<div class="prompt"><div class="prompt-head"><span class="prompt-label">Prompt</span><button class="prompt-copy" type="button" aria-label="Copy prompt">Copy</button></div><pre><code class="language-text">Re-read work/sample-pfd-edit-&lt;date&gt;.dxf without changing it. Please check:
+1. The number of entities should be 61 (it was 62, and 1 was deleted).
+2. The NAME of V-101 is 「原料罐」 and its layer is EQ-REVIEW.
+3. The drawing title is 「糖浆配制流程（审核版）」.
+4. The y coordinate of TI-101 has changed from 440 to 430.
+5. TI-102 no longer exists.
+6. Export two PNGs, before and after the edits, to preview/.
+7. Report the sha256 of originals/sample-pfd.dxf to confirm the original hasn't changed.
+Write the exact command and result for each check in notes/sample-pfd-修改.md.
+</code></pre></div>
+<p>(修改 in the file name means "edits".)</p>
+<p>Open the two PNGs and compare them in the CADCraft app: layers, tag numbers, text and positions. The original's hash should match the one you recorded in Lesson 1.</p>
+<h2 id="step-4">4. Reference commands: editing and checking</h2>
+<p>Planning:</p>
+<pre><code class="language-sh">cp ~/CAD-Work/originals/sample-pfd.dxf ~/CAD-Work/work/sample-pfd.dxf
+~/CAD-Work/tools/cad info ~/CAD-Work/work/sample-pfd.dxf
+~/CAD-Work/tools/cad run ~/CAD-Work/work/sample-pfd.dxf --cmd 'texts {&quot;contains&quot;:&quot;V-101&quot;}'
+~/CAD-Work/tools/cad run ~/CAD-Work/work/sample-pfd.dxf --cmd 'drawing.inspect {&quot;entities&quot;:true,&quot;limit&quot;:80}'
+</code></pre>
+<p>Executing:</p>
+<pre><code class="language-sh">~/CAD-Work/tools/cad roundtrip ~/CAD-Work/work/sample-pfd.dxf --same-format --out ~/CAD-Work/work/roundtrip-sample
+~/CAD-Work/tools/cad run ~/CAD-Work/work/sample-pfd.dxf \
+  --cmd 'attedit {&quot;handle&quot;:&quot;E4&quot;,&quot;values&quot;:{&quot;NAME&quot;:&quot;原料罐&quot;}}'
+~/CAD-Work/tools/cad run ~/CAD-Work/work/sample-pfd.dxf \
+  --cmd 'properties.set {&quot;handles&quot;:[&quot;D5&quot;],&quot;text&quot;:&quot;糖浆配制流程（审核版）&quot;}'
+~/CAD-Work/tools/cad run ~/CAD-Work/work/sample-pfd.dxf \
+  --cmd 'properties.set {&quot;handles&quot;:[&quot;E4&quot;],&quot;layer&quot;:&quot;EQ-REVIEW&quot;}'
+~/CAD-Work/tools/cad run ~/CAD-Work/work/sample-pfd.dxf \
+  --cmd 'move {&quot;handles&quot;:[&quot;114&quot;],&quot;delta&quot;:[0,-10]}'
+~/CAD-Work/tools/cad run ~/CAD-Work/work/sample-pfd.dxf \
+  --cmd 'erase {&quot;handles&quot;:[&quot;123&quot;]}'
+~/CAD-Work/tools/cad run ~/CAD-Work/work/sample-pfd.dxf \
+  --cmd 'saveas {&quot;path&quot;:&quot;work/sample-pfd-edit-20261123.dxf&quot;,&quot;version&quot;:2018}'
+</code></pre>
+<p>Checking:</p>
+<pre><code class="language-sh">~/CAD-Work/tools/cad info ~/CAD-Work/work/sample-pfd-edit-20261123.dxf
+~/CAD-Work/tools/cad run ~/CAD-Work/work/sample-pfd-edit-20261123.dxf --cmd 'texts {&quot;contains&quot;:&quot;原料罐&quot;}'
+~/CAD-Work/tools/cad run ~/CAD-Work/work/sample-pfd-edit-20261123.dxf --cmd 'texts {&quot;contains&quot;:&quot;审核版&quot;}'
+~/CAD-Work/tools/cad run ~/CAD-Work/work/sample-pfd-edit-20261123.dxf --cmd 'drawing.inspect {&quot;entities&quot;:true,&quot;limit&quot;:80}'
+~/CAD-Work/tools/cad convert ~/CAD-Work/work/sample-pfd-edit-20261123.dxf ~/CAD-Work/preview/sample-pfd-edit.png
+shasum -a 256 ~/CAD-Work/originals/sample-pfd.dxf
+</code></pre>
+<h2 id="step-5">5. How to back out when something goes wrong</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>What you see</th>
+<th>What to do</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Harness edits the drawing straight away</td>
+<td>Say "Stop. Just give me the plan first." Ask it to restore the file or start again, editing only the copy</td>
+</tr>
+<tr>
+<td><code>attedit</code> reports an unknown tag</td>
+<td>Ask it to check the spelling of the attribute tag with <code>texts</code> instead of guessing</td>
+</tr>
+<tr>
+<td><code>properties.set</code> reports <code>changed</code>, but the text is the same</td>
+<td>It has probably changed the block reference rather than the attribute; ask it to use <code>attedit</code> instead</td>
+</tr>
+<tr>
+<td>The entity count is wrong</td>
+<td>A command may have run twice; start again from the copy you made before editing</td>
+</tr>
+<tr>
+<td>The fidelity check reports lost geometry/objects</td>
+<td>Treat this drawing as read-only: analyse it, but don't deliver any edits to it</td>
+</tr>
+<tr>
+<td>Chinese characters are missing in the preview</td>
+<td>Zoom in to make sure; if they really are missing, set <code>CADCRAFT_FONTALT</code>/<code>CADCRAFT_FONTFALLBACK</code></td>
+</tr>
+<tr>
+<td>The original's hash has changed</td>
+<td>Stop at once and check whether anything was written to <code>originals/</code>; restore from your backup</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="step-6">Checklist</h2>
+<ul>
+<li class="task"><span class="task-box" aria-hidden="true"></span><span class="task-text">I asked for a plan first and didn't let it edit straight away.</span></li>
+<li class="task"><span class="task-box" aria-hidden="true"></span><span class="task-text">Every item in the plan has a handle, a current value and a target value.</span></li>
+<li class="task"><span class="task-box" aria-hidden="true"></span><span class="task-text">The fidelity check was run and its result recorded.</span></li>
+<li class="task"><span class="task-box" aria-hidden="true"></span><span class="task-text">I only edited the copy in <code>work/</code>.</span></li>
+<li class="task"><span class="task-box" aria-hidden="true"></span><span class="task-text">The edits used <code>attedit</code>/<code>properties.set</code>/<code>move</code>/<code>erase</code>, and the result was saved as version 2018.</span></li>
+<li class="task"><span class="task-box" aria-hidden="true"></span><span class="task-text">Re-reading confirmed the entity count, new values, layer and position.</span></li>
+<li class="task"><span class="task-box" aria-hidden="true"></span><span class="task-text">The original's sha256 hasn't changed.</span></li>
+<li class="task"><span class="task-box" aria-hidden="true"></span><span class="task-text">There's one preview from before the edits and one from after.</span></li>
+</ul>
+<p>Previous lesson: <a href="../../topics/cad/02-read-a-drawing.html">Let Harness read the layers, blocks and text</a> · Next lesson: <a href="../../topics/cad/04-batch-and-deliver.html">Batch registers, cross-drawing checks and delivery</a>.</p>
+<p>For reference: <a href="https://github.com/storytold/cadcraft/blob/main/docs/cli.md" target="_blank" rel="noopener">CLI documentation</a></p></div>
+</div>
+<nav class="lesson-pager" aria-label="Lesson navigation">
+<a class="pager-link" href="02-read-a-drawing.html"><span class="pager-label">Previous lesson</span><span class="pager-title">Lesson 2 · Let Harness read the layers, blocks and text</span></a>
+<a class="pager-link pager-home" href="index.html"><span class="pager-label">Topic</span><span class="pager-title">Back to Talking to your drawings</span></a>
+<a class="pager-link" href="04-batch-and-deliver.html"><span class="pager-label">Next lesson</span><span class="pager-title">Lesson 4 · Batch registers, cross-drawing checks and delivery</span></a>
+</nav>
+</div></article></main>
+<footer class="site-footer"><div class="wrap footer-inner">
+<div class="footer-brand"><span class="brand-mark" aria-hidden="true">AI</span><span><strong>Mac & AI Lessons for Mum and Dad</strong><small>A family course · Updated as we go</small></span></div>
+<nav class="footer-nav" aria-label="Footer navigation"><a href="../../index.html">Home</a><a href="../../topics/index.html">Topics</a><a href="../../dad/index.html">Dad</a><a href="../../mom/index.html">Mum</a><a href="../../gallery/index.html">Odds & Ends</a><a href="../../search.html">Search</a><a href="https://haoli-ku.github.io/Hao-Parents-AI-Lecture/en/topics/cad/03-edit-and-verify.html" target="_blank" rel="noopener">Open in browser</a></nav>
+<p class="footer-copy" lang="en-GB">© 2026 Hao Li · <a href="mailto:hli@sdu.dk">hli@sdu.dk</a> · Content <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a> · Code <a href="https://github.com/HaoLI-KU/Hao-Parents-AI-Lecture/blob/main/LICENSE" target="_blank" rel="noopener">MIT</a></p>
+</div></footer>
+<script defer src="../../../assets/ui.js?v=25ded2cd75"></script>
+</body>
+</html>

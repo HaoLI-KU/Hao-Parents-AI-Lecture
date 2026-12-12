@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="en-GB" data-page-dir="en/topics/ai/" data-page-path="en/topics/ai/01-models-and-tools.html">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Two layers of AI, and Codex on your own account · Mac &amp; AI Lessons for Mum and Dad</title>
+<meta name="description" content="Tell the interface from the model, sign up for the DeepSeek Platform, create an API key, send a test and check the usage.">
+<meta name="theme-color" content="#f7f6f2">
+<link rel="alternate" hreflang="zh-CN" href="https://haoli-ku.github.io/Hao-Parents-AI-Lecture/topics/ai/01-models-and-tools.html">
+<link rel="alternate" hreflang="en-GB" href="https://haoli-ku.github.io/Hao-Parents-AI-Lecture/en/topics/ai/01-models-and-tools.html">
+<link rel="alternate" hreflang="x-default" href="https://haoli-ku.github.io/Hao-Parents-AI-Lecture/topics/ai/01-models-and-tools.html">
+<script data-embed-nav>
+(function () {
+  var site = "https://haoli-ku.github.io/Hao-Parents-AI-Lecture/";
+  var dir = "en/topics/ai/";
+  var embedded = false;
+  try { embedded = window.top !== window.self; } catch (error) { embedded = true; }
+  if (!embedded) return;
+  var base = document.createElement("base");
+  base.href = site + dir;
+  document.head.appendChild(base);
+  document.addEventListener("click", function (event) {
+    if (event.button !== 0 || event.defaultPrevented || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+    var link = event.target && event.target.closest ? event.target.closest("a[href]") : null;
+    if (!link || link.hasAttribute("download")) return;
+    if (link.target && link.target !== "_self") return;
+    var href = link.getAttribute("href");
+    if (!href || href.charAt(0) === "#" || /^(?:[a-z][a-z0-9+.-]*:|\/\/)/i.test(href)) return;
+    event.preventDefault();
+    window.location.assign(new URL(href, site + dir).href);
+  }, true);
+})();
+</script>
+<script>window.courseStrings = {"menu_open": "Open navigation menu", "menu_close": "Close navigation menu", "copy": "Copy", "copied": "Copied", "copy_failed": "Please select it manually", "status_draft": "Draft", "status_followup": "Follow-up", "topic": "Topic", "lesson_n": "Lesson {n}", "sections_found": "Found {n} section|Found {n} sections", "search_index_missing": "The search index didn't load. Please refresh the page.", "search_type": "Type a keyword to start searching.", "search_none": "Nothing found."};</script>
+<link rel="icon" href="../../../assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../../assets/style.css?v=25ded2cd75">
+</head>
+<body class="page-session route-both">
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header" data-site-header>
+<div class="wrap header-inner">
+<a class="brand" href="../../index.html"><span class="brand-mark" aria-hidden="true">AI</span><span class="brand-text"><span class="brand-name">AI Lessons for Mum & Dad</span><span class="brand-role">Family course</span></span></a>
+<nav class="site-nav" id="siteNav" aria-label="Main navigation"><a href="../../index.html">Home</a><a href="../../topics/index.html" class="is-active" aria-current="true">Topics</a><a href="../../dad/index.html">Dad</a><a href="../../mom/index.html">Mum</a><a href="../../gallery/index.html">Odds & Ends</a></nav>
+<form class="header-search" action="../../search.html" method="get" role="search">
+<label class="sr-only" for="header-q">Search the course</label>
+<input id="header-q" name="q" type="search" placeholder="Search the course" autocomplete="off">
+<button type="submit">Search</button>
+</form>
+<nav class="lang-switch" aria-label="Language"><a href="../../../topics/ai/01-models-and-tools.html" hreflang="zh-CN" lang="zh-CN" title="中文">中文</a><a href="../../../en/topics/ai/01-models-and-tools.html" hreflang="en-GB" lang="en-GB" title="English" aria-current="true">EN</a></nav>
+<button class="menu-toggle" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="siteNav"><span class="menu-icon" aria-hidden="true"></span></button>
+</div>
+</header>
+<main id="main"><article class="lesson-page route-both"><div class="wrap">
+<nav class="breadcrumb" aria-label="Breadcrumb"><a href="../../index.html">Home</a><span aria-hidden="true">/</span><a href="../index.html">Topics</a><span aria-hidden="true">/</span><a href="index.html">Getting started with AI</a><span aria-hidden="true">/</span><span>Lesson 1</span></nav>
+<header class="lesson-hero">
+<p class="eyebrow">Topic · Getting started with AI · Lesson 1 · Both</p>
+<h1>Two layers of AI, and Codex on your own account</h1>
+<p class="lesson-summary">Tell the interface from the model, sign up for the DeepSeek Platform, create an API key, send a test and check the usage.</p>
+</header>
+<div class="lesson-layout">
+<aside class="toc" aria-label="Steps in this lesson"><p class="toc-title">Steps in this lesson</p><nav class="toc-nav"><a href="#step-1"><span class="toc-num">01</span><span>Think of AI in two layers</span></a><a href="#step-2"><span class="toc-num">02</span><span>Get Codex working with your own DeepSeek account</span></a><a href="#step-3"><span class="toc-num">03</span><span>Pick a tool for the job in hand</span></a><a href="#step-4"><span class="toc-num">04</span><span>Wrapping up</span></a><a href="#step-5"><span class="toc-num">05</span><span>Mum&#x27;s checklist</span></a></nav></aside>
+<div class="lesson-body" id="session"><h2 id="step-1">1. Think of AI in two layers</h2>
+<ol>
+<li><strong>The interface is where you work.</strong> You open Codex and type your task there.</li>
+<li><strong>The model writes the answer.</strong> On this Mac, Codex is connected to DeepSeek.</li>
+<li><strong>The interface shows you the result.</strong> Start with a simple question and see whether a reply comes back.</li>
+<li><strong>Then check it yourself.</strong> If you asked about a fact, compare the answer with the original source. If you asked how to do something, try one step yourself.</li>
+</ol>
+<figure>
+  <img src="../../../assets/topics/ai/illustrations/ai-two-layers.svg"
+       alt="Two stacked boxes. The top one is the computer interface, where you give the task. The bottom one is the model, which works on what you typed and writes the answer."
+       width="840" height="330">
+  <figcaption>Concept diagram, labelled in Chinese. The top box, "Codex · 界面" (interface), is where you type the task and read the answer. The bottom box, "DeepSeek · 模型" (model), works on the task and writes the answer. Below is how this Mac is connected.</figcaption>
+  <div class="model-line"><span>Top layer · Codex interface</span><b aria-hidden="true">→</b><span>Bottom layer · DeepSeek model</span></div>
+</figure>
+
+<p>For reference: in mainland China, use a DeepSeek chat service that's available there for everyday conversations. To check that Codex on your Mac is connected properly, send it a test request and then look at the usage in your DeepSeek account. <a href="https://help.openai.com/en/articles/7947663-chatgpt-supported-countries" target="_blank" rel="noopener">Countries where OpenAI services are available</a></p>
+<h2 id="step-2">2. Get Codex working with your own DeepSeek account</h2>
+<p>Today you'll do the whole journey yourself. You start with your own account, get a reply in Codex, and then find the usage for that request on the platform.</p>
+<ol>
+<li><strong>Sign in to the platform.</strong> In your browser, open the <a href="https://platform.deepseek.com/" target="_blank" rel="noopener">DeepSeek Platform</a>. Sign up or sign in with your own account, and complete any checks the page asks for. Open the balance and usage pages. Before you test, write down your balance and the time.</li>
+<li><strong>Add a little credit.</strong> Open the <strong>Top up</strong> page and check the amount and the account. If the page allows it, add about 10 yuan as a practice budget. After paying, go back to your account page and check the balance. Choose from the amounts the page actually offers. If none of them suits you, leave this step until you've talked it over with the family.</li>
+<li><strong>Create an API key.</strong> Under <strong>API keys</strong>, create a key just for this Mac. You could call it <code>my-codex</code>. Think of it as a key that lets this tool use your account. Pause any screen sharing before you create it. Save the key somewhere safe on your Mac as soon as it appears. Only put it into the connection settings on your Mac, never into a chat box, a screenshot or the course repository.</li>
+<li><strong>Connect the new key to Codex.</strong> Codex already works on this Mac. With a family member, look at how it currently connects to DeepSeek and where the key is stored. Keep a copy of the original settings so you can put them back if needed. Then swap in the new key you just created. For now, keep the model and connection address that already work. DeepSeek's official setup uses the Responses API, and its example keeps the key in a configuration file on your Mac, but this Mac may be set up differently, so check before you swap the key. Don't share the configuration file, and don't save a backup in the course folder. When you've finished, quit the desktop app completely, reopen Codex and check that it's using the DeepSeek settings. If the setup on your Mac isn't what you expected, compare it with <a href="https://api-docs.deepseek.com/quick_start/agent_integrations/codex/" target="_blank" rel="noopener">DeepSeek's official guide to Codex</a> before you decide whether to change anything.</li>
+<li><strong>Send a short test.</strong> Start a new conversation in Codex and type "Reply with just: Connected." When the reply arrives, write down the time you sent the message. If you see an authentication error, check the key and the current settings. If it says your balance is too low, check your balance on the platform. Fix the cause before you send another test.</li>
+<li><strong>Check the usage on the platform.</strong> Open the usage details and choose the day of your test. If the page lets you filter by API key, choose your new key and the test date. Work with whatever the page shows: the time, the model and however much detail it gives. If it only shows totals, compare the totals from before and after the test. Read the input tokens, output tokens and cost on the page. A token is a small unit of text that the model works with, so the number of tokens can differ from the number of words you see on screen. If the balance only shows a few decimal places, rely on the usage details instead. If no record has appeared yet, write down the test time and the key name, and check again later.</li>
+</ol>
+<p>In this first lesson, the main aim is to get a test reply. If you haven't checked the usage yet, or you got stuck partway through signing up, paying or connecting, finish those steps before you set up Harness in Lesson 2.</p>
+<h2 id="step-3">3. Pick a tool for the job in hand</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>What you want to do</th>
+<th>Try this first</th>
+<th>An everyday example</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Ask how to do something while it watches your Mac screen</td>
+<td>Voice call and screen sharing in the Mac app of Doubao (ByteDance's AI assistant)</td>
+<td>"How do I take a quick look at a photo in Finder?"</td>
+</tr>
+<tr>
+<td>Ask a question, get ideas or get a first draft of some text</td>
+<td>In mainland China, start with whichever DeepSeek or Kimi chat service is available to you (Kimi is Moonshot AI's chat assistant)</td>
+<td>"Turn these three things into a weekend reminder for the family."</td>
+</tr>
+<tr>
+<td>Create or change actual files for a practice project</td>
+<td>Codex</td>
+<td>"Create a family menu web page in the practice folder that opens in a browser."</td>
+</tr>
+<tr>
+<td>Hand several documents to a work assistant and get one finished piece back</td>
+<td>Find out about ChatGPT Work and Kimi Work</td>
+<td>"Sort a few made-up recipes into a table by category." In this first lesson, just learn what it's for.</td>
+</tr>
+</tbody>
+</table></div>
+<p>The table is organised by what you want to do. Some of these tools can do similar things, so in class we start with whichever is easiest to get going. Codex can also run tasks in the cloud. That's about where the work runs, which is a separate idea from a work assistant such as ChatGPT Work.</p>
+<h2 id="step-4">Wrapping up</h2>
+<p>In one sentence, say which tool you opened and which model it uses behind the scenes. Then pick a situation from the table that you often come across, and say why you'd open that tool first. In Lesson 2 we'll set up DeepSeek Harness, and in Lesson 3 we'll practise prompts for everyday life.</p>
+<p>For reference: <a href="https://learn.chatgpt.com/docs/prompting" target="_blank" rel="noopener">OpenAI's prompting guide</a> · <a href="https://www.kimi.com/en/help/kimi-work/overview" target="_blank" rel="noopener">Kimi Work official overview</a> · <a href="https://api-docs.deepseek.com/" target="_blank" rel="noopener">DeepSeek API docs</a></p>
+<h2 id="step-5">Mum's checklist</h2>
+<p>You both follow the same lesson, but each of you uses your own account, key and sign-in.</p>
+<ol>
+<li>Explain in your own words what the interface does and what the model does.</li>
+<li>Sign up for or sign in to your own DeepSeek Platform account, and add a little credit, following the steps on the page.</li>
+<li>Create your own API key and connect it to Codex on this Mac. Send a test, then check the usage on the platform. If this Mac doesn't have Codex yet, install it with a family member using the links in this lesson.</li>
+<li>Write down any step where you got stuck. We'll carry on with Harness in the next lesson.</li>
+</ol></div>
+</div>
+<nav class="lesson-pager" aria-label="Lesson navigation">
+<span class="pager-link is-empty" aria-hidden="true"></span>
+<a class="pager-link pager-home" href="index.html"><span class="pager-label">Topic</span><span class="pager-title">Back to Getting started with AI</span></a>
+<a class="pager-link" href="02-harness-setup.html"><span class="pager-label">Next lesson</span><span class="pager-title">Lesson 2 · Set up Harness, an input method and plugins</span></a>
+</nav>
+</div></article></main>
+<footer class="site-footer"><div class="wrap footer-inner">
+<div class="footer-brand"><span class="brand-mark" aria-hidden="true">AI</span><span><strong>Mac & AI Lessons for Mum and Dad</strong><small>A family course · Updated as we go</small></span></div>
+<nav class="footer-nav" aria-label="Footer navigation"><a href="../../index.html">Home</a><a href="../../topics/index.html">Topics</a><a href="../../dad/index.html">Dad</a><a href="../../mom/index.html">Mum</a><a href="../../gallery/index.html">Odds & Ends</a><a href="../../search.html">Search</a><a href="https://haoli-ku.github.io/Hao-Parents-AI-Lecture/en/topics/ai/01-models-and-tools.html" target="_blank" rel="noopener">Open in browser</a></nav>
+<p class="footer-copy" lang="en-GB">© 2026 Hao Li · <a href="mailto:hli@sdu.dk">hli@sdu.dk</a> · Content <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a> · Code <a href="https://github.com/HaoLI-KU/Hao-Parents-AI-Lecture/blob/main/LICENSE" target="_blank" rel="noopener">MIT</a></p>
+</div></footer>
+<script defer src="../../../assets/ui.js?v=25ded2cd75"></script>
+</body>
+</html>

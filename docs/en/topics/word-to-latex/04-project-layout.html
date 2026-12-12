@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="en-GB" data-page-dir="en/topics/word-to-latex/" data-page-path="en/topics/word-to-latex/04-project-layout.html">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Keeping the template source, the general template and the project apart · Mac &amp; AI Lessons for Mum and Dad</title>
+<meta name="description" content="Set up the Technical-Publishing folder, keeping the original template, the working copy and the first Word document apart.">
+<meta name="theme-color" content="#f7f6f2">
+<link rel="alternate" hreflang="zh-CN" href="https://haoli-ku.github.io/Hao-Parents-AI-Lecture/topics/word-to-latex/04-project-layout.html">
+<link rel="alternate" hreflang="en-GB" href="https://haoli-ku.github.io/Hao-Parents-AI-Lecture/en/topics/word-to-latex/04-project-layout.html">
+<link rel="alternate" hreflang="x-default" href="https://haoli-ku.github.io/Hao-Parents-AI-Lecture/topics/word-to-latex/04-project-layout.html">
+<script data-embed-nav>
+(function () {
+  var site = "https://haoli-ku.github.io/Hao-Parents-AI-Lecture/";
+  var dir = "en/topics/word-to-latex/";
+  var embedded = false;
+  try { embedded = window.top !== window.self; } catch (error) { embedded = true; }
+  if (!embedded) return;
+  var base = document.createElement("base");
+  base.href = site + dir;
+  document.head.appendChild(base);
+  document.addEventListener("click", function (event) {
+    if (event.button !== 0 || event.defaultPrevented || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+    var link = event.target && event.target.closest ? event.target.closest("a[href]") : null;
+    if (!link || link.hasAttribute("download")) return;
+    if (link.target && link.target !== "_self") return;
+    var href = link.getAttribute("href");
+    if (!href || href.charAt(0) === "#" || /^(?:[a-z][a-z0-9+.-]*:|\/\/)/i.test(href)) return;
+    event.preventDefault();
+    window.location.assign(new URL(href, site + dir).href);
+  }, true);
+})();
+</script>
+<script>window.courseStrings = {"menu_open": "Open navigation menu", "menu_close": "Close navigation menu", "copy": "Copy", "copied": "Copied", "copy_failed": "Please select it manually", "status_draft": "Draft", "status_followup": "Follow-up", "topic": "Topic", "lesson_n": "Lesson {n}", "sections_found": "Found {n} section|Found {n} sections", "search_index_missing": "The search index didn't load. Please refresh the page.", "search_type": "Type a keyword to start searching.", "search_none": "Nothing found."};</script>
+<link rel="icon" href="../../../assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../../assets/style.css?v=25ded2cd75">
+</head>
+<body class="page-session route-dad">
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header" data-site-header>
+<div class="wrap header-inner">
+<a class="brand" href="../../index.html"><span class="brand-mark" aria-hidden="true">AI</span><span class="brand-text"><span class="brand-name">AI Lessons for Mum & Dad</span><span class="brand-role">Family course</span></span></a>
+<nav class="site-nav" id="siteNav" aria-label="Main navigation"><a href="../../index.html">Home</a><a href="../../topics/index.html" class="is-active" aria-current="true">Topics</a><a href="../../dad/index.html">Dad</a><a href="../../mom/index.html">Mum</a><a href="../../gallery/index.html">Odds & Ends</a></nav>
+<form class="header-search" action="../../search.html" method="get" role="search">
+<label class="sr-only" for="header-q">Search the course</label>
+<input id="header-q" name="q" type="search" placeholder="Search the course" autocomplete="off">
+<button type="submit">Search</button>
+</form>
+<nav class="lang-switch" aria-label="Language"><a href="../../../topics/word-to-latex/04-project-layout.html" hreflang="zh-CN" lang="zh-CN" title="中文">中文</a><a href="../../../en/topics/word-to-latex/04-project-layout.html" hreflang="en-GB" lang="en-GB" title="English" aria-current="true">EN</a></nav>
+<button class="menu-toggle" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="siteNav"><span class="menu-icon" aria-hidden="true"></span></button>
+</div>
+</header>
+<main id="main"><article class="lesson-page route-dad"><div class="wrap">
+<nav class="breadcrumb" aria-label="Breadcrumb"><a href="../../index.html">Home</a><span aria-hidden="true">/</span><a href="../index.html">Topics</a><span aria-hidden="true">/</span><a href="index.html">Turning a technical document into a book</a><span aria-hidden="true">/</span><span>Lesson 4</span></nav>
+<header class="lesson-hero">
+<p class="eyebrow">Topic · Turning a technical document into a book · Lesson 4 · Dad</p>
+<h1>Keeping the template source, the general template and the project apart</h1>
+<p class="lesson-summary">Set up the Technical-Publishing folder, keeping the original template, the working copy and the first Word document apart.</p>
+</header>
+<div class="lesson-layout">
+<aside class="toc" aria-label="Steps in this lesson"><p class="toc-title">Steps in this lesson</p><nav class="toc-nav"><a href="#step-1"><span class="toc-num">01</span><span>See the whole plan first, then build what you need today</span></a><a href="#step-2"><span class="toc-num">02</span><span>Find the source, the template and the Word document in Finder</span></a><a href="#step-3"><span class="toc-num">03</span><span>Check the folders with a read-only prompt</span></a></nav></aside>
+<div class="lesson-body" id="session"><p>In Lesson 3 you saved two things on your Mac: a copy of the Overleaf template you chose, and a Chinese technical book template that passed its checks. Today you put them into a long-term project structure and give the first Word document a workspace of its own. The real files, paths and Lesson 3 check records stay on Dad's Mac.</p>
+<h2 id="step-1">1. See the whole plan first, then build what you need today</h2>
+<p><code>template/technical-book/</code> is the general template that you can copy again for a second document later. <code>projects/book-001/latex/</code> will hold the first document's project copy of the template, plus its chapters. Today you only add the folder for the Word reference copy, marked "Lesson 4" below. Everything else is created in the lesson where it's needed.</p>
+<div class="prompt"><div class="prompt-head"><span class="prompt-label">Prompt</span><button class="prompt-copy" type="button" aria-label="Copy prompt">Copy</button></div><pre><code class="language-text">Technical-Publishing/
+  AGENTS.md                         Lesson 5: project entry point
+  ROADMAP.md                        Lesson 5: roadmap of stages
+  .agents/skills/
+    word-to-latex/SKILL.md          created after it's tested in Lesson 6
+    latex-template-engineering/     created later, when maintaining the template
+    technical-writing-review/       created later, for separate proofreading
+  standards/
+    word-conversion.md              Lesson 5: content-preservation rules
+    latex-writing.md                created once the template's layout rules settle
+  template/
+    original-overleaf/              Lesson 3: where the chosen template came from, plus a read-only copy
+    technical-book/                 Lesson 3: the general Chinese template that passed its checks
+  projects/
+    book-001/
+      original/                     Lesson 4: reference copy of the Word document
+      latex/                        Lesson 6: this book's project copy and its converted chapters
+      review/                       Lesson 6: records of content checks
+      output/                       Lesson 6: compiled PDFs
+    book-002/                       created only when a second document comes along
+  development/                      created when there's an important technical decision
+  tests/                            Lesson 6: conversion checks you can repeat
+</code></pre></div>
+<p><code>original-overleaf/</code> keeps the original downloaded ZIP and notes on where it came from and its licence. Later changes never overwrite it. <code>technical-book/</code> is the Chinese template you built, and it holds none of the first Word document's private content. Even though the chosen template can be edited on Overleaf, the real Word document is only ever handled in the project on your Mac.</p>
+<h2 id="step-2">2. Find the source, the template and the Word document in Finder</h2>
+<ol>
+<li>Close the window and reopen <code>Technical-Publishing/</code> yourself. In <code>template/original-overleaf/</code>, find the chosen template's original ZIP and the note of where it came from. In <code>template/technical-book/</code>, find the main <code>.tex</code> file, the two chapters and the test sample that passed in Lesson 3. If your Lesson 3 working copy is somewhere else at the moment, first copy the whole folder into these two agreed places, and keep the original files so you can go back to them.</li>
+<li>Go back to the Word original you confirmed in Lesson 1 and try opening it. Create <code>projects/book-001/original/</code> and put a copy of the whole Word file there to compare against. The example name is <code>source-document.docx</code>; the real file keeps the name Dad gave it. Don't upload it to this repository, and don't overwrite the file in its original place on your Mac.</li>
+<li>On your Mac, write a short table of paths. Note the actual location of the original Word file, the Word reference copy inside the project, the copy of the Overleaf source, the Chinese template's main file and the latest PDF from Lesson 3. Close Finder and find each one again on your own.</li>
+</ol>
+<h2 id="step-3">3. Check the folders with a read-only prompt</h2>
+<p>Open <code>Technical-Publishing/</code> as the workspace in Harness and send the prompt below. You're not starting the conversion today, and you're not rewriting the template.</p>
+<div class="prompt"><div class="prompt-head"><span class="prompt-label">Prompt</span><button class="prompt-copy" type="button" aria-label="Copy prompt">Copy</button></div><pre><code class="language-text">Look through template/original-overleaf/, template/technical-book/ and projects/book-001/original/ in the current project, read-only. Don't modify, move, upload or delete any file.
+Tell me whether the Overleaf source note and the original ZIP are in place, give the relative paths of the Chinese template's main file and its two separate chapters, and give the file name of the Word reference copy. Then point out which supporting files must come along when the template is later copied into projects/book-001/latex/. Report relative paths inside the project only. Don't copy out any of the Word document's text or any private full paths.
+I'll find and check each item myself in Finder. If the real folders differ from the example in the lesson, list the differences as &quot;to confirm&quot;. Don't guess.
+</code></pre></div>
+<p>Dad compares the Harness report with what he sees in Finder, then opens the Chinese template's main file and checks that it doesn't refer to <code>book-001</code>. You're done when you can explain why the general template, the template's source and the first document are each kept in their own place, and you have a table of the real paths. In Lesson 5 we'll write the project's entry point, its roadmap and the content-preservation rules.</p></div>
+</div>
+<nav class="lesson-pager" aria-label="Lesson navigation">
+<a class="pager-link" href="03-template.html"><span class="pager-label">Previous lesson</span><span class="pager-title">Lesson 3 · Building a Chinese technical book template that compiles</span></a>
+<a class="pager-link pager-home" href="index.html"><span class="pager-label">Topic</span><span class="pager-title">Back to Turning a technical document into a book</span></a>
+<a class="pager-link" href="05-project-rules.html"><span class="pager-label">Next lesson</span><span class="pager-title">Lesson 5 · Writing the project&#x27;s entry point, roadmap and content rules</span></a>
+</nav>
+</div></article></main>
+<footer class="site-footer"><div class="wrap footer-inner">
+<div class="footer-brand"><span class="brand-mark" aria-hidden="true">AI</span><span><strong>Mac & AI Lessons for Mum and Dad</strong><small>A family course · Updated as we go</small></span></div>
+<nav class="footer-nav" aria-label="Footer navigation"><a href="../../index.html">Home</a><a href="../../topics/index.html">Topics</a><a href="../../dad/index.html">Dad</a><a href="../../mom/index.html">Mum</a><a href="../../gallery/index.html">Odds & Ends</a><a href="../../search.html">Search</a><a href="https://haoli-ku.github.io/Hao-Parents-AI-Lecture/en/topics/word-to-latex/04-project-layout.html" target="_blank" rel="noopener">Open in browser</a></nav>
+<p class="footer-copy" lang="en-GB">© 2026 Hao Li · <a href="mailto:hli@sdu.dk">hli@sdu.dk</a> · Content <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a> · Code <a href="https://github.com/HaoLI-KU/Hao-Parents-AI-Lecture/blob/main/LICENSE" target="_blank" rel="noopener">MIT</a></p>
+</div></footer>
+<script defer src="../../../assets/ui.js?v=25ded2cd75"></script>
+</body>
+</html>

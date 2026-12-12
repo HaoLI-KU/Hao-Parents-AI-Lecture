@@ -1,0 +1,182 @@
+<!doctype html>
+<html lang="en-GB" data-page-dir="en/topics/trip-planning/" data-page-path="en/topics/trip-planning/03-make-it-a-page.html">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The AI makes the page, you check and save it · Mac &amp; AI Lessons for Mum and Dad</title>
+<meta name="description" content="Ask the AI to build a web page with the zine template and hand it back with a KML and an ICS file. You open it, check the cover, the day and the note card, then save all three.">
+<meta name="theme-color" content="#f7f6f2">
+<link rel="alternate" hreflang="zh-CN" href="https://haoli-ku.github.io/Hao-Parents-AI-Lecture/topics/trip-planning/03-make-it-a-page.html">
+<link rel="alternate" hreflang="en-GB" href="https://haoli-ku.github.io/Hao-Parents-AI-Lecture/en/topics/trip-planning/03-make-it-a-page.html">
+<link rel="alternate" hreflang="x-default" href="https://haoli-ku.github.io/Hao-Parents-AI-Lecture/topics/trip-planning/03-make-it-a-page.html">
+<script data-embed-nav>
+(function () {
+  var site = "https://haoli-ku.github.io/Hao-Parents-AI-Lecture/";
+  var dir = "en/topics/trip-planning/";
+  var embedded = false;
+  try { embedded = window.top !== window.self; } catch (error) { embedded = true; }
+  if (!embedded) return;
+  var base = document.createElement("base");
+  base.href = site + dir;
+  document.head.appendChild(base);
+  document.addEventListener("click", function (event) {
+    if (event.button !== 0 || event.defaultPrevented || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+    var link = event.target && event.target.closest ? event.target.closest("a[href]") : null;
+    if (!link || link.hasAttribute("download")) return;
+    if (link.target && link.target !== "_self") return;
+    var href = link.getAttribute("href");
+    if (!href || href.charAt(0) === "#" || /^(?:[a-z][a-z0-9+.-]*:|\/\/)/i.test(href)) return;
+    event.preventDefault();
+    window.location.assign(new URL(href, site + dir).href);
+  }, true);
+})();
+</script>
+<script>window.courseStrings = {"menu_open": "Open navigation menu", "menu_close": "Close navigation menu", "copy": "Copy", "copied": "Copied", "copy_failed": "Please select it manually", "status_draft": "Draft", "status_followup": "Follow-up", "topic": "Topic", "lesson_n": "Lesson {n}", "sections_found": "Found {n} section|Found {n} sections", "search_index_missing": "The search index didn't load. Please refresh the page.", "search_type": "Type a keyword to start searching.", "search_none": "Nothing found."};</script>
+<link rel="icon" href="../../../assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../../assets/style.css?v=25ded2cd75">
+</head>
+<body class="page-session route-both">
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header" data-site-header>
+<div class="wrap header-inner">
+<a class="brand" href="../../index.html"><span class="brand-mark" aria-hidden="true">AI</span><span class="brand-text"><span class="brand-name">AI Lessons for Mum & Dad</span><span class="brand-role">Family course</span></span></a>
+<nav class="site-nav" id="siteNav" aria-label="Main navigation"><a href="../../index.html">Home</a><a href="../../topics/index.html" class="is-active" aria-current="true">Topics</a><a href="../../dad/index.html">Dad</a><a href="../../mom/index.html">Mum</a><a href="../../gallery/index.html">Odds & Ends</a></nav>
+<form class="header-search" action="../../search.html" method="get" role="search">
+<label class="sr-only" for="header-q">Search the course</label>
+<input id="header-q" name="q" type="search" placeholder="Search the course" autocomplete="off">
+<button type="submit">Search</button>
+</form>
+<nav class="lang-switch" aria-label="Language"><a href="../../../topics/trip-planning/03-make-it-a-page.html" hreflang="zh-CN" lang="zh-CN" title="中文">中文</a><a href="../../../en/topics/trip-planning/03-make-it-a-page.html" hreflang="en-GB" lang="en-GB" title="English" aria-current="true">EN</a></nav>
+<button class="menu-toggle" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="siteNav"><span class="menu-icon" aria-hidden="true"></span></button>
+</div>
+</header>
+<main id="main"><article class="lesson-page route-both"><div class="wrap">
+<nav class="breadcrumb" aria-label="Breadcrumb"><a href="../../index.html">Home</a><span aria-hidden="true">/</span><a href="../index.html">Topics</a><span aria-hidden="true">/</span><a href="index.html">Planning a day out, properly</a><span aria-hidden="true">/</span><span>Lesson 3</span></nav>
+<header class="lesson-hero">
+<p class="eyebrow">Topic · Planning a day out, properly · Lesson 3 · Both</p>
+<h1>The AI makes the page, you check and save it</h1>
+<p class="lesson-summary">Ask the AI to build a web page with the zine template and hand it back with a KML and an ICS file. You open it, check the cover, the day and the note card, then save all three.</p>
+</header>
+<div class="lesson-layout">
+<aside class="toc" aria-label="Steps in this lesson"><p class="toc-title">Steps in this lesson</p><nav class="toc-nav"><a href="#step-1"><span class="toc-num">01</span><span>You send the third prompt</span></a><a href="#step-2"><span class="toc-num">02</span><span>The AI renders the zine and produces three files</span></a><a href="#step-3"><span class="toc-num">03</span><span>You open it and check three places</span></a><a href="#step-4"><span class="toc-num">04</span><span>You save three things</span></a><a href="#step-5"><span class="toc-num">05</span><span>Three things to look back on</span></a></nav></aside>
+<div class="lesson-body" id="session"><p>Round three: you ask for a web page, the AI renders it with the zine template (a small, magazine-style layout), and you check it, save it and share it. By now the plan itself is settled. The web page just puts it on a single page your family can open.</p>
+<p><strong>Who does what in this lesson</strong></p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Who</th>
+<th>What they do</th>
+<th>What they hand back</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>You</strong></td>
+<td>Ask for a web page; open it and check; save the three files; decide who to send it to</td>
+<td>A web page, a KML file and an ICS file</td>
+</tr>
+<tr>
+<td><strong>AI (DeepSeek)</strong></td>
+<td>Picks the zine template, renders the page, runs the checks, exports the KML and ICS files</td>
+<td>Three files</td>
+</tr>
+<tr>
+<td><strong>Plugin (scripts)</strong></td>
+<td>Renders and checks the page. It doesn't publish anything or send it to your family for you</td>
+<td>—</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="step-1">1. You send the third prompt</h2>
+<div class="prompt"><div class="prompt-head"><span class="prompt-label">Prompt</span><button class="prompt-copy" type="button" aria-label="Copy prompt">Copy</button></div><pre><code class="language-text">The plan is confirmed. Please turn it into a web page using the zine template, written in Simplified Chinese.
+The page should include: a cover, a timeline for the day, a map link for each part of the day, a checklist for before we leave, the plans for rain and for running late, and a 注 (note) card for the back-up afternoon.
+When it's done, tell me where the file is, and give me an offline map (KML) and calendar reminders (ICS) with it.
+Before you ask me to open it, check it yourself for blank sections, placeholder text and links that don't work.
+</code></pre></div>
+<p>The example page is in Chinese because it's for a Chinese-speaking family. If the people you'll send it to read English, change "Simplified Chinese" to "English".</p>
+<h2 id="step-2">2. The AI renders the zine and produces three files</h2>
+<blockquote>
+<p><strong>What the AI does</strong>: renders the page with the zine template, puts the back-up afternoon on the note card, runs the page checks, and exports the KML and ICS files.</p>
+<p><strong>What it doesn't do</strong>: it doesn't publish anything online, send it to your family or make bookings.</p>
+<p><strong>What it hands back</strong>: one web page, one KML file and one ICS file.</p>
+</blockquote>
+<h2 id="step-3">3. You open it and check three places</h2>
+<ol>
+<li><strong>Cover</strong>: can you take in the date, starting point and route at a glance?</li>
+<li><strong>The day</strong>: are the times and transport right for each part? Click two or three map links and check they land on the right place.</li>
+<li><strong>Note card</strong>: is the back-up afternoon (Twin Hills (双子山) + the riverside) there, and does it explain the booking and how much walking it involves?</li>
+</ol>
+<figure>
+<img src="../../../assets/topics/trip-planning/screenshots/03-trip-page-cover.jpg" alt="Cover of the zine-style example page: cobalt-blue paper, the two large characters 温室 (greenhouse) set vertically, and a city-skyline photo with a torn-paper edge on the left" width="1440" height="900" loading="lazy">
+<figcaption>The zine cover: cobalt-blue paper, a vertical title in Chinese and a photo with a torn-paper edge. Screenshot of a real result.</figcaption>
+</figure>
+
+<p>Then look at it again at phone width. Is any text cut off, and can you tap the buttons? The zine's vertical titles and stickers rearrange themselves on a narrow screen, so don't just check it on the computer.</p>
+<figure>
+<img src="../../../assets/topics/trip-planning/screenshots/02-day-timeline.jpg" alt="The day section of the zine-style example page: a black section header, the vertical title 温室申园 (Greenhouse, Shen Garden), a fine-line timeline and the 注 (note) card on the right" width="1440" height="2280" loading="lazy">
+<figcaption>The day in the zine: section header, vertical title and fine-line timeline, with the note card for the back-up afternoon at the bottom right. Screenshot of a real result.</figcaption>
+</figure>
+
+<h2 id="step-4">4. You save three things</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>File</th>
+<th>What it's for</th>
+<th>How to use it</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Web page (<code>.html</code>)</td>
+<td>Send it to your family to open in their phone's browser</td>
+<td>A single file that works without an internet connection; you can also turn it into one long image first</td>
+</tr>
+<tr>
+<td>Offline map (<code>.kml</code>)</td>
+<td>Load all the day's places into a map app</td>
+<td>Import them as saved places into Amap (高德地图) or Baidu Maps, the two main map apps in China, or into Organic Maps, as a back-up when the signal is poor</td>
+</tr>
+<tr>
+<td>Calendar reminders (<code>.ics</code>)</td>
+<td>Reminders for bookings, tickets and a final check before you set off</td>
+<td>Double-click to add them to Calendar; each reminder appears on its date</td>
+</tr>
+</tbody>
+</table></div>
+<p>All three files from the example are here:</p>
+<ul>
+<li><a href="../../../assets/topics/trip-planning/examples/shanghai-day/trip-zine.html">Open the zine example page</a></li>
+<li><a href="../../../assets/topics/trip-planning/examples/shanghai-day/plan.geo.json" download>Download the trip plan (JSON)</a></li>
+<li><a href="../../../assets/topics/trip-planning/examples/shanghai-day/trip.kml" download>Download the offline map (KML)</a></li>
+<li><a href="../../../assets/topics/trip-planning/examples/shanghai-day/gates.ics" download>Download the calendar reminders (ICS)</a></li>
+</ul>
+<p>Keep your own real trips in one fixed folder on your Mac, and don't push them to the public repository. Only the course example goes in <code>assets/topics/trip-planning/examples/</code>.</p>
+<h2 id="step-5">5. Three things to look back on</h2>
+<ol>
+<li><strong>What we got wrong</strong>: the first draft was planned around 5 km of walking. In fact it was 3.9 km outside the park (4.9 km by street), so the riverside was kept as a part you can drop.</li>
+<li><strong>What to check again before you go</strong>: whether the greenhouse has any temporary closures, whether the Weizang (味藏) booking is confirmed, and whether you can still get a Twin Hills slot.</li>
+<li><strong>How to ask fewer questions next time</strong>: put "3 people, 150 yuan per person, 15-minute wait, lunch inside the greenhouse" on the conditions card, and reuse it next time.</li>
+</ol>
+<ul>
+<li class="task"><span class="task-box" aria-hidden="true"></span><span class="task-text">You've made the web page with the zine template, opened it and checked all three places.</span></li>
+<li class="task"><span class="task-box" aria-hidden="true"></span><span class="task-text">You've checked it again on a phone, and the vertical titles and note card aren't cut off.</span></li>
+<li class="task"><span class="task-box" aria-hidden="true"></span><span class="task-text">The web page, KML and ICS files are all saved.</span></li>
+<li class="task"><span class="task-box" aria-hidden="true"></span><span class="task-text">Your real plans are in a folder on your Mac, not pushed to the public repository.</span></li>
+<li class="task"><span class="task-box" aria-hidden="true"></span><span class="task-text">You've written down the three things to look back on.</span></li>
+</ul></div>
+</div>
+<nav class="lesson-pager" aria-label="Lesson navigation">
+<a class="pager-link" href="02-verify-the-day.html"><span class="pager-label">Previous lesson</span><span class="pager-title">Lesson 2 · The AI plans the hours, you check and book</span></a>
+<a class="pager-link pager-home" href="index.html"><span class="pager-label">Topic</span><span class="pager-title">Back to Planning a day out, properly</span></a>
+<span class="pager-link is-empty" aria-hidden="true"></span>
+</nav>
+</div></article></main>
+<footer class="site-footer"><div class="wrap footer-inner">
+<div class="footer-brand"><span class="brand-mark" aria-hidden="true">AI</span><span><strong>Mac & AI Lessons for Mum and Dad</strong><small>A family course · Updated as we go</small></span></div>
+<nav class="footer-nav" aria-label="Footer navigation"><a href="../../index.html">Home</a><a href="../../topics/index.html">Topics</a><a href="../../dad/index.html">Dad</a><a href="../../mom/index.html">Mum</a><a href="../../gallery/index.html">Odds & Ends</a><a href="../../search.html">Search</a><a href="https://haoli-ku.github.io/Hao-Parents-AI-Lecture/en/topics/trip-planning/03-make-it-a-page.html" target="_blank" rel="noopener">Open in browser</a></nav>
+<p class="footer-copy" lang="en-GB">© 2026 Hao Li · <a href="mailto:hli@sdu.dk">hli@sdu.dk</a> · Content <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a> · Code <a href="https://github.com/HaoLI-KU/Hao-Parents-AI-Lecture/blob/main/LICENSE" target="_blank" rel="noopener">MIT</a></p>
+</div></footer>
+<script defer src="../../../assets/ui.js?v=25ded2cd75"></script>
+</body>
+</html>

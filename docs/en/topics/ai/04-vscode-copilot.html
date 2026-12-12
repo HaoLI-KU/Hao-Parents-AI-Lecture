@@ -1,0 +1,220 @@
+<!doctype html>
+<html lang="en-GB" data-page-dir="en/topics/ai/" data-page-path="en/topics/ai/04-vscode-copilot.html">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Use Copilot Chat in VS Code with DeepSeek · Mac &amp; AI Lessons for Mum and Dad</title>
+<meta name="description" content="Install VS Code and Copilot Chat, connect DeepSeek through a Custom Endpoint, send a test, and check the model, the effort level and where your key is kept.">
+<meta name="theme-color" content="#f7f6f2">
+<link rel="alternate" hreflang="zh-CN" href="https://haoli-ku.github.io/Hao-Parents-AI-Lecture/topics/ai/04-vscode-copilot.html">
+<link rel="alternate" hreflang="en-GB" href="https://haoli-ku.github.io/Hao-Parents-AI-Lecture/en/topics/ai/04-vscode-copilot.html">
+<link rel="alternate" hreflang="x-default" href="https://haoli-ku.github.io/Hao-Parents-AI-Lecture/topics/ai/04-vscode-copilot.html">
+<script data-embed-nav>
+(function () {
+  var site = "https://haoli-ku.github.io/Hao-Parents-AI-Lecture/";
+  var dir = "en/topics/ai/";
+  var embedded = false;
+  try { embedded = window.top !== window.self; } catch (error) { embedded = true; }
+  if (!embedded) return;
+  var base = document.createElement("base");
+  base.href = site + dir;
+  document.head.appendChild(base);
+  document.addEventListener("click", function (event) {
+    if (event.button !== 0 || event.defaultPrevented || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+    var link = event.target && event.target.closest ? event.target.closest("a[href]") : null;
+    if (!link || link.hasAttribute("download")) return;
+    if (link.target && link.target !== "_self") return;
+    var href = link.getAttribute("href");
+    if (!href || href.charAt(0) === "#" || /^(?:[a-z][a-z0-9+.-]*:|\/\/)/i.test(href)) return;
+    event.preventDefault();
+    window.location.assign(new URL(href, site + dir).href);
+  }, true);
+})();
+</script>
+<script>window.courseStrings = {"menu_open": "Open navigation menu", "menu_close": "Close navigation menu", "copy": "Copy", "copied": "Copied", "copy_failed": "Please select it manually", "status_draft": "Draft", "status_followup": "Follow-up", "topic": "Topic", "lesson_n": "Lesson {n}", "sections_found": "Found {n} section|Found {n} sections", "search_index_missing": "The search index didn't load. Please refresh the page.", "search_type": "Type a keyword to start searching.", "search_none": "Nothing found."};</script>
+<link rel="icon" href="../../../assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../../assets/style.css?v=25ded2cd75">
+</head>
+<body class="page-session route-both">
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header" data-site-header>
+<div class="wrap header-inner">
+<a class="brand" href="../../index.html"><span class="brand-mark" aria-hidden="true">AI</span><span class="brand-text"><span class="brand-name">AI Lessons for Mum & Dad</span><span class="brand-role">Family course</span></span></a>
+<nav class="site-nav" id="siteNav" aria-label="Main navigation"><a href="../../index.html">Home</a><a href="../../topics/index.html" class="is-active" aria-current="true">Topics</a><a href="../../dad/index.html">Dad</a><a href="../../mom/index.html">Mum</a><a href="../../gallery/index.html">Odds & Ends</a></nav>
+<form class="header-search" action="../../search.html" method="get" role="search">
+<label class="sr-only" for="header-q">Search the course</label>
+<input id="header-q" name="q" type="search" placeholder="Search the course" autocomplete="off">
+<button type="submit">Search</button>
+</form>
+<nav class="lang-switch" aria-label="Language"><a href="../../../topics/ai/04-vscode-copilot.html" hreflang="zh-CN" lang="zh-CN" title="中文">中文</a><a href="../../../en/topics/ai/04-vscode-copilot.html" hreflang="en-GB" lang="en-GB" title="English" aria-current="true">EN</a></nav>
+<button class="menu-toggle" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="siteNav"><span class="menu-icon" aria-hidden="true"></span></button>
+</div>
+</header>
+<main id="main"><article class="lesson-page route-both"><div class="wrap">
+<nav class="breadcrumb" aria-label="Breadcrumb"><a href="../../index.html">Home</a><span aria-hidden="true">/</span><a href="../index.html">Topics</a><span aria-hidden="true">/</span><a href="index.html">Getting started with AI</a><span aria-hidden="true">/</span><span>Lesson 4</span></nav>
+<header class="lesson-hero">
+<p class="eyebrow">Topic · Getting started with AI · Lesson 4 · Both</p>
+<h1>Use Copilot Chat in VS Code with DeepSeek</h1>
+<p class="lesson-summary">Install VS Code and Copilot Chat, connect DeepSeek through a Custom Endpoint, send a test, and check the model, the effort level and where your key is kept.</p>
+</header>
+<div class="lesson-layout">
+<aside class="toc" aria-label="Steps in this lesson"><p class="toc-title">Steps in this lesson</p><nav class="toc-nav"><a href="#step-1"><span class="toc-num">01</span><span>Install VS Code</span></a><a href="#step-2"><span class="toc-num">02</span><span>Open the Language Models editor</span></a><a href="#step-3"><span class="toc-num">03</span><span>Add a Custom Endpoint</span></a><a href="#step-4"><span class="toc-num">04</span><span>Edit the configuration</span></a><a href="#step-5"><span class="toc-num">05</span><span>Choose a model and test it</span></a><a href="#step-6"><span class="toc-num">06</span><span>Effort levels and usage</span></a><a href="#step-7"><span class="toc-num">07</span><span>Keep your key and settings private</span></a><a href="#step-8"><span class="toc-num">08</span><span>Troubleshooting</span></a></nav></aside>
+<div class="lesson-body" id="session"><p>In the earlier lessons, your AI app was DeepSeek Harness. This lesson gives you another way in: Chat in VS Code, using the same DeepSeek key. You don't have to pick one or the other. VS Code is handier when you're working on the course website, LaTeX or code. Harness is more direct for everyday questions and for running plugins.</p>
+<p>Before you start, finish <a href="../../topics/ai/01-models-and-tools.html">Lesson 1 of Getting started with AI</a>, so that you have your own DeepSeek API key. You don't need Harness for this lesson, and you don't need to buy a GitHub Copilot subscription.</p>
+<h2 id="step-1">1. Install VS Code</h2>
+<ol>
+<li>Open the <a href="https://code.visualstudio.com/download" target="_blank" rel="noopener">VS Code download page</a> and choose macOS: <strong>Apple silicon</strong> for an Apple silicon Mac, <strong>Intel</strong> for an Intel Mac (if you're not sure, choose <strong>Universal</strong>). When it has downloaded, drag the app into Applications.</li>
+<li>Open VS Code. If there's no Chat icon in the sidebar, open the Extensions view, search for GitHub Copilot Chat (publisher: GitHub) and install it. Restart VS Code once it's installed.</li>
+<li>Open Chat. If it asks you to sign in to GitHub, follow the steps and sign in with your own free account. This lesson only uses Chat and BYOK (bring your own key), so you don't need a paid Copilot plan. If you still can't see Chat after signing in, update VS Code and try again.</li>
+</ol>
+<h2 id="step-2">2. Open the Language Models editor</h2>
+<ol>
+<li>Press <code>⇧⌘P (Shift + Command + P)</code> to open the Command Palette. Type <code>Chat: Manage Language Models</code> and select it.</li>
+<li>Or, in the model picker in the Chat input box, click the gear icon. It opens the same editor.</li>
+<li>The editor lists the models you can use now. In the next step, you'll add DeepSeek here.</li>
+</ol>
+<h2 id="step-3">3. Add a Custom Endpoint</h2>
+<ol>
+<li>Click <strong>Add Models</strong>, then choose <strong>Custom Endpoint</strong>.</li>
+<li>For the group name, enter <code>DeepSeek</code>. This name will appear in the model picker and in the configuration below.</li>
+<li>For the display name, enter <code>DeepSeek</code>. For the API key, paste your own DeepSeek key (not an example from the lesson).</li>
+<li>For API type, choose <strong>Chat Completions</strong>.</li>
+<li>VS Code opens <code>chatLanguageModels.json</code>. Leave it open for now.</li>
+</ol>
+<h2 id="step-4">4. Edit the configuration</h2>
+<p>The wizard has already written the basic provider entry and the <code>apiKey</code> line. <strong>Keep the <code>apiKey</code> line</strong> and replace only the <code>models</code> array. If you need Copilot CLI, add the second section too.</p>
+<pre><code class="language-json">[
+  {
+    &quot;name&quot;: &quot;DeepSeek&quot;,
+    &quot;vendor&quot;: &quot;customendpoint&quot;,
+    &quot;apiKey&quot;: &quot;${input:deepseekApiKey}&quot;,
+    &quot;apiType&quot;: &quot;chat-completions&quot;,
+    &quot;models&quot;: [
+      {
+        &quot;id&quot;: &quot;deepseek-flash&quot;,
+        &quot;name&quot;: &quot;DeepSeek V4.1 Flash&quot;,
+        &quot;url&quot;: &quot;https://api.deepseek.com/chat/completions&quot;,
+        &quot;toolCalling&quot;: true,
+        &quot;vision&quot;: true,
+        &quot;maxInputTokens&quot;: 917504,
+        &quot;maxOutputTokens&quot;: 131072,
+        &quot;thinking&quot;: true,
+        &quot;supportsReasoningEffort&quot;: [&quot;none&quot;, &quot;low&quot;, &quot;high&quot;, &quot;max&quot;],
+        &quot;reasoningEffortFormat&quot;: &quot;chat-completions&quot;
+      },
+      {
+        &quot;id&quot;: &quot;deepseek-v4-pro&quot;,
+        &quot;name&quot;: &quot;DeepSeek V4 Pro&quot;,
+        &quot;url&quot;: &quot;https://api.deepseek.com/chat/completions&quot;,
+        &quot;toolCalling&quot;: true,
+        &quot;vision&quot;: false,
+        &quot;maxInputTokens&quot;: 917504,
+        &quot;maxOutputTokens&quot;: 131072,
+        &quot;thinking&quot;: true,
+        &quot;supportsReasoningEffort&quot;: [&quot;none&quot;, &quot;low&quot;, &quot;high&quot;, &quot;max&quot;],
+        &quot;reasoningEffortFormat&quot;: &quot;chat-completions&quot;
+      }
+    ]
+  },
+  {
+    &quot;name&quot;: &quot;Copilot&quot;,
+    &quot;vendor&quot;: &quot;agent-host-copilotcli&quot;,
+    &quot;settings&quot;: {
+      &quot;customendpoint/DeepSeek/deepseek-flash&quot;: {
+        &quot;thinkingLevel&quot;: &quot;low&quot;
+      }
+    }
+  }
+]
+</code></pre>
+<p>A few things that are easy to get wrong:</p>
+<ul>
+<li>The <code>apiKey</code> line here is only an example. The line in your file is a secret reference that VS Code created, and it may be a long string starting <code>chat.lm.secret...</code>. <strong>Don't replace it with the key itself, and don't share this line with anyone.</strong></li>
+<li><code>maxInputTokens + maxOutputTokens</code> must not be more than the model's context size. Here <code>917504 + 131072 = 1,048,576</code>, which is exactly 1M. If you want more room for output, make the input smaller.</li>
+<li><code>maxOutputTokens</code> is set to 128K here. It doesn't have to match the model's output limit; it just needs to be big enough. If you raise it, lower the input as well, so the total still fits.</li>
+<li><code>vision</code> says what the model can do: Flash can read images, V4 Pro can't. Don't change Pro's <code>vision</code> to <code>true</code>.</li>
+<li>The second section is for the Copilot CLI agent host. Chat doesn't need it to choose a model, so if you only use Chat you can delete the whole section. If you keep it, <code>customendpoint/DeepSeek/deepseek-flash</code> must match the group name and the model <code>id</code> in the first section.</li>
+<li>The <code>none/low/high/max</code> values in <code>supportsReasoningEffort</code> come from the configuration that works today. After VS Code or DeepSeek updates, go by the options actually shown in the drop-down menu.</li>
+</ul>
+<p>Save the file.</p>
+<h2 id="step-5">5. Choose a model and test it</h2>
+<ol>
+<li>Go back to Chat. If the model doesn't appear, press <code>⇧⌘P</code> and run <code>Developer: Reload Window</code>, then open the model picker again.</li>
+<li>Choose <strong>DeepSeek V4.1 Flash</strong>.</li>
+<li>Send a test, for example: "In three sentences, tell me which model you are and what you can do."</li>
+<li>Paste in a picture <strong>with no personal information in it</strong> and ask "What's in this picture?" Check that Flash can see the picture.</li>
+<li>Switch to <strong>DeepSeek V4 Pro</strong> and paste in the same picture. Pro can't read images, so check that it doesn't.</li>
+<li>Open the <a href="https://platform.deepseek.com/" target="_blank" rel="noopener">DeepSeek Platform</a> and, on the usage page, check the tokens and balance for this test.</li>
+</ol>
+<h2 id="step-6">6. Effort levels and usage</h2>
+<ol>
+<li>In the model picker, click the <code>&gt;</code> next to the model name to open <strong>Thinking Effort</strong>.</li>
+<li>Choose <code>low</code> and send a question. Then choose <code>high</code> and send the same question. Compare how long the replies are, how quickly they came and how much usage each one took.</li>
+<li>Go back to the platform and compare the tokens for the two requests. The higher the level, the more reasoning tokens it uses and the more it costs.</li>
+</ol>
+<p>For model capabilities, prices and context sizes, go by <a href="https://api-docs.deepseek.com/quick_start/pricing/" target="_blank" rel="noopener">DeepSeek's models and pricing page</a>. For what each VS Code field means, see <a href="https://code.visualstudio.com/docs/copilot/customization/language-models" target="_blank" rel="noopener">Language Models</a> and <a href="https://code.visualstudio.com/docs/agent-customization/model-providers" target="_blank" rel="noopener">Custom Endpoint</a>.</p>
+<h2 id="step-7">7. Keep your key and settings private</h2>
+<ul>
+<li>Keep <code>chatLanguageModels.json</code> on your Mac only. <strong>Don't commit it to a repository</strong>, and don't take a screenshot of it and send it to a group chat.</li>
+<li>The file holds a secret reference, not the key itself. Even so, keep the reference and your Mac's settings private.</li>
+<li>To share the configuration with someone, replace <code>apiKey</code> with an <code>${input:...}</code> placeholder, delete the second section (the Copilot CLI settings), and ask them to use their own key.</li>
+<li>Keep the real key out of chats, screenshots, the course repository and shared documents. If you reinstall, type it into VS Code again.</li>
+</ul>
+<h2 id="step-8">8. Troubleshooting</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>What you see</th>
+<th>Check this first</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>No DeepSeek in the model picker</td>
+<td>Save the JSON file and run <code>Developer: Reload Window</code>. Check that <code>toolCalling: true</code> is set. If you use the Copilot harness, check that <code>chat.agentHost.byokModels.enabled</code> is turned on</td>
+</tr>
+<tr>
+<td>401 or 403 error</td>
+<td>Whether the key is valid and you have enough balance. Don't paste the key into a chat to get help</td>
+</tr>
+<tr>
+<td>404 error</td>
+<td>Whether <code>url</code> goes all the way to <code>/chat/completions</code>, and whether <code>apiType</code> is <code>chat-completions</code></td>
+</tr>
+<tr>
+<td>Pictures won't send</td>
+<td>Whether the current model is Flash, and whether <code>vision</code> is <code>true</code></td>
+</tr>
+<tr>
+<td>No Thinking Effort option</td>
+<td>Whether <code>thinking</code>, <code>supportsReasoningEffort</code> and <code>reasoningEffortFormat</code> are all there</td>
+</tr>
+<tr>
+<td>Replies are slow or cost a lot</td>
+<td>Switch back to Flash, lower the effort to low and shorten the context. Check the usage on the platform</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li class="task"><span class="task-box" aria-hidden="true"></span><span class="task-text">VS Code is installed and Chat opens.</span></li>
+<li class="task"><span class="task-box" aria-hidden="true"></span><span class="task-text">The Language Models editor opens.</span></li>
+<li class="task"><span class="task-box" aria-hidden="true"></span><span class="task-text">You can see both DeepSeek models under the Custom Endpoint.</span></li>
+<li class="task"><span class="task-box" aria-hidden="true"></span><span class="task-text">Flash passes the text test and the picture test, and you've confirmed that V4 Pro can't read pictures.</span></li>
+<li class="task"><span class="task-box" aria-hidden="true"></span><span class="task-text">You can see the usage for this test on the platform.</span></li>
+<li class="task"><span class="task-box" aria-hidden="true"></span><span class="task-text"><code>chatLanguageModels.json</code> stays on your Mac only. You haven't committed it or taken a screenshot of it.</span></li>
+</ul></div>
+</div>
+<nav class="lesson-pager" aria-label="Lesson navigation">
+<a class="pager-link" href="03-effort-and-usage.html"><span class="pager-label">Previous lesson</span><span class="pager-title">Lesson 3 · Compare reasoning effort, then read a web page and your calendar</span></a>
+<a class="pager-link pager-home" href="index.html"><span class="pager-label">Topic</span><span class="pager-title">Back to Getting started with AI</span></a>
+<span class="pager-link is-empty" aria-hidden="true"></span>
+</nav>
+</div></article></main>
+<footer class="site-footer"><div class="wrap footer-inner">
+<div class="footer-brand"><span class="brand-mark" aria-hidden="true">AI</span><span><strong>Mac & AI Lessons for Mum and Dad</strong><small>A family course · Updated as we go</small></span></div>
+<nav class="footer-nav" aria-label="Footer navigation"><a href="../../index.html">Home</a><a href="../../topics/index.html">Topics</a><a href="../../dad/index.html">Dad</a><a href="../../mom/index.html">Mum</a><a href="../../gallery/index.html">Odds & Ends</a><a href="../../search.html">Search</a><a href="https://haoli-ku.github.io/Hao-Parents-AI-Lecture/en/topics/ai/04-vscode-copilot.html" target="_blank" rel="noopener">Open in browser</a></nav>
+<p class="footer-copy" lang="en-GB">© 2026 Hao Li · <a href="mailto:hli@sdu.dk">hli@sdu.dk</a> · Content <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a> · Code <a href="https://github.com/HaoLI-KU/Hao-Parents-AI-Lecture/blob/main/LICENSE" target="_blank" rel="noopener">MIT</a></p>
+</div></footer>
+<script defer src="../../../assets/ui.js?v=25ded2cd75"></script>
+</body>
+</html>
