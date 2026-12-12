@@ -1,9 +1,9 @@
 ---
 title: Use Copilot Chat in VS Code with DeepSeek
 summary: Install VS Code and Copilot Chat, connect DeepSeek through a Custom Endpoint, send a test, and check the model, the effort level and where your key is kept.
-zh_hash: 6430aa9356
+zh_hash: 68921a37a2
 ---
-In the earlier lessons, your AI app was DeepSeek Harness. This lesson gives you another way in: Chat in VS Code, using the same DeepSeek key. You don't have to pick one or the other. VS Code is handier when you're working on the course website, LaTeX or code. Harness is more direct for everyday questions and for running plugins.
+In the earlier lessons, you used DeepSeek through Codex and DeepSeek Harness. This lesson gives you another way in: Chat in VS Code, using the same DeepSeek key. You don't have to pick one or the other. VS Code is handier when you're working on the course website, LaTeX or code. Harness is more direct for everyday questions and for running plugins.
 
 Before you start, finish [Lesson 1 of Getting started with AI](01-models-and-tools.md), so that you have your own DeepSeek API key. You don't need Harness for this lesson, and you don't need to buy a GitHub Copilot subscription.
 

@@ -118,7 +118,7 @@ summary: 从 Overleaf 选模板，改造成覆盖章节、图表、公式、TikZ
 ```latex
 \qty{12.5}{\milli\metre}
 \qty{23}{\celsius}
-\begin{tabular}{S[table-format=2.1]S[table-format=1.1]}
+\begin{tabular}{S[table-format=2.1]S[table-format=2.1]}
 \toprule
 {长度 / \si{\milli\metre}} & {温度 / \si{\celsius}} \\
 \midrule

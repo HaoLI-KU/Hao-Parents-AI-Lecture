@@ -1,7 +1,7 @@
 ---
 title: Building a Chinese technical book template that compiles
 summary: Choose an Overleaf template and adapt it into a Chinese template that covers chapters, figures, tables, formulas, TikZ, code and an index.
-zh_hash: abd1228727
+zh_hash: 8b53612010
 ---
 In Lesson 2 you compiled a two-chapter Chinese practice project and had a first look at the Overleaf template gallery. Today isn't about adding a cover to those two chapters. It's about turning the template you choose into **a Chinese technical book template that you can copy for the next Word document too**.
 
@@ -121,7 +121,7 @@ A `siunitx` example:
 ```latex
 \qty{12.5}{\milli\metre}
 \qty{23}{\celsius}
-\begin{tabular}{S[table-format=2.1]S[table-format=1.1]}
+\begin{tabular}{S[table-format=2.1]S[table-format=2.1]}
 \toprule
 {长度 / \si{\milli\metre}} & {温度 / \si{\celsius}} \\
 \midrule

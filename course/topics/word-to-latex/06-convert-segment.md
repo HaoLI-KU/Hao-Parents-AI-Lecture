@@ -8,7 +8,7 @@ summary: 把一小段 Word 忠实转成 LaTeX，编译、逐项核对，并把�
 
 ### 1. 定位输入，先只做计划
 
-在 `projects/book-001/original/` 的 Word 留存副本里，选一个有标题、正文和数字或单位的小节。在本机记下标题与页码或段落位置，不把原文粘到公开课程仓库。建立 `projects/book-001/latex/`、`review/`、`output/`。若 Harness 无法读取 Word 正文，爸爸在私人会话里提供这一小节的文字或本机工作副本，要求它说明实际读到了什么。
+在 `projects/book-001/original/` 的 Word 留存副本里，选一个有标题、正文和数字或单位的小节。在本机记下标题与页码或段落位置，不把原文粘到公开课程仓库。若 Harness 无法读取 Word 正文，爸爸在私人会话里提供这一小节的文字或本机工作副本，要求它说明实际读到了什么。
 
 ```text
 当前工作区是 Technical-Publishing/。请先读 AGENTS.md、ROADMAP.md、standards/word-conversion.md，再只读查看 projects/book-001/original/ 中我指定的 Word 小节，以及 template/technical-book/。若不能读取 Word，请停下并告诉我需要我提供哪一段。
@@ -20,7 +20,7 @@ summary: 把一小段 Word 忠实转成 LaTeX，编译、逐项核对，并把�
 
 ### 2. 按确认的范围转换并编译
 
-计划确认后，才发送执行提示词。`template/original-overleaf/` 和 `projects/book-001/original/` 始终只读；`template/technical-book/` 保持第 3 讲通过检查的通用版本。把完整模板复制到 `projects/book-001/latex/` 作为本书实例，只在实例中加入真实章节，避免通用模板引用 `book-001` 的私人内容。
+计划确认后，先建立 `projects/book-001/latex/`、`review/`、`output/`，再发送执行提示词。`template/original-overleaf/` 和 `projects/book-001/original/` 始终只读；`template/technical-book/` 保持第 3 讲通过检查的通用版本。把完整模板复制到 `projects/book-001/latex/` 作为本书实例，只在实例中加入真实章节，避免通用模板引用 `book-001` 的私人内容。
 
 ```text
 按我刚确认的计划，只转换指定的 Word 小节。先把 template/technical-book/ 中已验证的模板完整复制为 projects/book-001/latex/ 的项目实例，在实例中写入本段 .tex 章节并接入主文件。保持原文正文、数字、单位、公式、表格数据和技术结论，不自行润色、补写或重绘技术关系。

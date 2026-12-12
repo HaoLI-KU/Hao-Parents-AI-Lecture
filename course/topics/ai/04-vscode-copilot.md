@@ -4,7 +4,7 @@ audience: both
 status: active
 summary: 安装 VS Code 和 Copilot Chat，用 Custom Endpoint 接入 DeepSeek，发测试并核对模型、推理档位和 Key 的存放。
 ---
-前几讲的 AI 客户端是 DeepSeek Harness。这一讲换一个入口：在 VS Code 的 Chat 里用同一个 DeepSeek Key。两者不必二选一：写课程网站、LaTeX 或代码时，VS Code 更顺手；平时问问题、跑插件，Harness 更直接。
+前几讲用 Codex 和 DeepSeek Harness 接 DeepSeek。这一讲换一个入口：在 VS Code 的 Chat 里用同一个 DeepSeek Key。两者不必二选一：写课程网站、LaTeX 或代码时，VS Code 更顺手；平时问问题、跑插件，Harness 更直接。
 
 先完成[AI 入门与基础第 1 讲](01-models-and-tools.md)，手里有自己的 DeepSeek API Key。这一讲不需要 Harness，也不需要买 GitHub Copilot 订阅。
 

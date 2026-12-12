@@ -1,7 +1,7 @@
 ---
 title: Edit by handle, save a copy and check it
 summary: Use three plain-language messages to plan, execute and check. Harness runs attedit, properties.set, move, erase and saveas; Dad only confirms and checks.
-zh_hash: af63fed15d
+zh_hash: f84a3cfdc7
 ---
 In this lesson you start changing the drawing. You only need to send three messages: **ask for a plan, approve it, then check the result**. Harness runs the commands. Before it touches anything, it must give you the handles, the current values, the target values and the fidelity check, and then wait until you say "execute".
 
@@ -41,7 +41,7 @@ When you're happy with the plan, send:
 Execute the plan you just gave. Only change the copy in work/; don't touch originals/.
 First run roundtrip --same-format on work/sample-pfd.dxf and put the report folder in work/roundtrip-sample.
 If anything is lost from geometry, objects, table records or layouts, stop and report. Don't go on.
-Once the fidelity check passes, make the edits in order, then use saveas to save the result as work/sample-pfd-edit-<today's date>.dxf in version 2018 format.
+Once the fidelity check passes, make all the edits in order within a single run, ending with saveas to save the result as work/sample-pfd-edit-<today's date>.dxf in version 2018 format.
 Report the exact command and the JSON result for every step. Don't use --in-place.
 ```
 
@@ -81,16 +81,11 @@ Executing:
 ```sh
 ~/CAD-Work/tools/cad roundtrip ~/CAD-Work/work/sample-pfd.dxf --same-format --out ~/CAD-Work/work/roundtrip-sample
 ~/CAD-Work/tools/cad run ~/CAD-Work/work/sample-pfd.dxf \
-  --cmd 'attedit {"handle":"E4","values":{"NAME":"原料罐"}}'
-~/CAD-Work/tools/cad run ~/CAD-Work/work/sample-pfd.dxf \
-  --cmd 'properties.set {"handles":["D5"],"text":"糖浆配制流程（审核版）"}'
-~/CAD-Work/tools/cad run ~/CAD-Work/work/sample-pfd.dxf \
-  --cmd 'properties.set {"handles":["E4"],"layer":"EQ-REVIEW"}'
-~/CAD-Work/tools/cad run ~/CAD-Work/work/sample-pfd.dxf \
-  --cmd 'move {"handles":["114"],"delta":[0,-10]}'
-~/CAD-Work/tools/cad run ~/CAD-Work/work/sample-pfd.dxf \
-  --cmd 'erase {"handles":["123"]}'
-~/CAD-Work/tools/cad run ~/CAD-Work/work/sample-pfd.dxf \
+  --cmd 'attedit {"handle":"E4","values":{"NAME":"原料罐"}}' \
+  --cmd 'properties.set {"handles":["D5"],"text":"糖浆配制流程（审核版）"}' \
+  --cmd 'properties.set {"handles":["E4"],"layer":"EQ-REVIEW"}' \
+  --cmd 'move {"handles":["114"],"delta":[0,-10]}' \
+  --cmd 'erase {"handles":["123"]}' \
   --cmd 'saveas {"path":"work/sample-pfd-edit-20261123.dxf","version":2018}'
 ```
 

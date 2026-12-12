@@ -16,7 +16,7 @@
 2. 每个结论都要能指回 handle、图层或原文。文件里没有的写「无法从文件确认」，不要补猜。
 3. 任何修改先给计划：要改的 handle、当前值、目标值、将运行的命令、保真门槛步骤。等我说「执行」再动手。
 4. 改图前先对 `work/` 副本跑一次 `roundtrip --same-format`；geometry、objects、table records 或 layouts 有丢失就停止，只做只读分析。
-5. 修改只写 `work/` 的新文件，用 `saveas` 指定 `version:2018`；不要用 `--in-place`，不要写 `originals/`。
+5. 修改只写 `work/` 的新文件：同一批修改和最后的 `saveas` 放在同一次 `run` 里，按顺序写多个 `--cmd`，`saveas` 指定 `version:2018`；不要用 `--in-place`，不要写 `originals/`。
 6. 改完重读输出：`info` 对实体数，`texts` 对新值，`drawing.inspect` 对 handle/图层/位置；导出修改前后 PNG；核对原件 sha256。
 7. 删除、移动、整层改名等破坏性操作，先确认对象和范围。
 8. 报告实际运行的命令、关键 JSON 结果和 handle；不要粘贴整份大 JSON。

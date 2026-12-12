@@ -40,7 +40,7 @@ summary: 用三段自然语言完成「先计划、再执行、最后核对」�
 按刚才的计划执行。只改 work/ 的副本，不碰 originals/。
 先对 work/sample-pfd.dxf 跑 roundtrip --same-format，把报告目录放在 work/roundtrip-sample；
 如果 geometry、objects、table records 或 layouts 有丢失，就停下报告，不要继续。
-保真通过后按顺序执行修改，saveas 到 work/sample-pfd-edit-<今天日期>.dxf，version 2018。
+保真通过后在同一次 run 里按顺序执行全部修改，最后 saveas 到 work/sample-pfd-edit-<今天日期>.dxf，version 2018。
 每一步报告实际运行的命令和 JSON 结果；不要用 --in-place。
 ```
 
@@ -78,16 +78,11 @@ cp ~/CAD-Work/originals/sample-pfd.dxf ~/CAD-Work/work/sample-pfd.dxf
 ```sh
 ~/CAD-Work/tools/cad roundtrip ~/CAD-Work/work/sample-pfd.dxf --same-format --out ~/CAD-Work/work/roundtrip-sample
 ~/CAD-Work/tools/cad run ~/CAD-Work/work/sample-pfd.dxf \
-  --cmd 'attedit {"handle":"E4","values":{"NAME":"原料罐"}}'
-~/CAD-Work/tools/cad run ~/CAD-Work/work/sample-pfd.dxf \
-  --cmd 'properties.set {"handles":["D5"],"text":"糖浆配制流程（审核版）"}'
-~/CAD-Work/tools/cad run ~/CAD-Work/work/sample-pfd.dxf \
-  --cmd 'properties.set {"handles":["E4"],"layer":"EQ-REVIEW"}'
-~/CAD-Work/tools/cad run ~/CAD-Work/work/sample-pfd.dxf \
-  --cmd 'move {"handles":["114"],"delta":[0,-10]}'
-~/CAD-Work/tools/cad run ~/CAD-Work/work/sample-pfd.dxf \
-  --cmd 'erase {"handles":["123"]}'
-~/CAD-Work/tools/cad run ~/CAD-Work/work/sample-pfd.dxf \
+  --cmd 'attedit {"handle":"E4","values":{"NAME":"原料罐"}}' \
+  --cmd 'properties.set {"handles":["D5"],"text":"糖浆配制流程（审核版）"}' \
+  --cmd 'properties.set {"handles":["E4"],"layer":"EQ-REVIEW"}' \
+  --cmd 'move {"handles":["114"],"delta":[0,-10]}' \
+  --cmd 'erase {"handles":["123"]}' \
   --cmd 'saveas {"path":"work/sample-pfd-edit-20261123.dxf","version":2018}'
 ```
 

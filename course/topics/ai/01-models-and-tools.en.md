@@ -1,7 +1,7 @@
 ---
 title: Two layers of AI, and Codex on your own account
 summary: Tell the interface from the model, sign up for the DeepSeek Platform, create an API key, send a test and check the usage.
-zh_hash: c24ffd0662
+zh_hash: a6ce6601e2
 ---
 ### 1. Think of AI in two layers
 
@@ -46,9 +46,9 @@ The table is organised by what you want to do. Some of these tools can do simila
 
 ### Wrapping up
 
-In one sentence, say which tool you opened and which model it uses behind the scenes. Then pick a situation from the table that you often come across, and say why you'd open that tool first. In Lesson 2 we'll set up DeepSeek Harness, and in Lesson 3 we'll practise prompts for everyday life.
+In one sentence, say which tool you opened and which model it uses behind the scenes. Then pick a situation from the table that you often come across, and say why you'd open that tool first. In Lesson 2 we'll set up DeepSeek Harness, and in Lesson 3 we'll compare reasoning effort levels, check usage, then practise reading a web page and your Mac's calendar.
 
-For reference: [OpenAI's prompting guide](https://learn.chatgpt.com/docs/prompting) · [Kimi Work official overview](https://www.kimi.com/en/help/kimi-work/overview) · [DeepSeek API docs](https://api-docs.deepseek.com/)
+For reference: [Codex official page](https://openai.com/codex/) · [OpenAI's prompting guide](https://learn.chatgpt.com/docs/prompting) · [Kimi Work official overview](https://www.kimi.com/en/help/kimi-work/overview) · [DeepSeek API docs](https://api-docs.deepseek.com/)
 
 ### Mum's checklist
 
@@ -56,5 +56,5 @@ You both follow the same lesson, but each of you uses your own account, key and 
 
 1. Explain in your own words what the interface does and what the model does.
 2. Sign up for or sign in to your own DeepSeek Platform account, and add a little credit, following the steps on the page.
-3. Create your own API key and connect it to Codex on this Mac. Send a test, then check the usage on the platform. If this Mac doesn't have Codex yet, install it with a family member using the links in this lesson.
+3. Create your own API key and connect it to Codex on this Mac. Send a test, then check the usage on the platform. If this Mac doesn't have Codex yet, download and install it with a family member from the [Codex official page](https://openai.com/codex/).
 4. Write down any step where you got stuck. We'll carry on with Harness in the next lesson.

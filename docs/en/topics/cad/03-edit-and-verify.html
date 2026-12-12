@@ -33,7 +33,7 @@
 </script>
 <script>window.courseStrings = {"menu_open": "Open navigation menu", "menu_close": "Close navigation menu", "copy": "Copy", "copied": "Copied", "copy_failed": "Please select it manually", "status_draft": "Draft", "status_followup": "Follow-up", "topic": "Topic", "lesson_n": "Lesson {n}", "sections_found": "Found {n} section|Found {n} sections", "search_index_missing": "The search index didn't load. Please refresh the page.", "search_type": "Type a keyword to start searching.", "search_none": "Nothing found."};</script>
 <link rel="icon" href="../../../assets/favicon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="../../../assets/style.css?v=25ded2cd75">
+<link rel="stylesheet" href="../../../assets/style.css?v=d03be32339">
 </head>
 <body class="page-session route-dad">
 <a class="skip-link" href="#main">Skip to content</a>
@@ -87,7 +87,7 @@ Also explain how you'll run the fidelity check before any edit. Don't make any c
 <div class="prompt"><div class="prompt-head"><span class="prompt-label">Prompt</span><button class="prompt-copy" type="button" aria-label="Copy prompt">Copy</button></div><pre><code class="language-text">Execute the plan you just gave. Only change the copy in work/; don't touch originals/.
 First run roundtrip --same-format on work/sample-pfd.dxf and put the report folder in work/roundtrip-sample.
 If anything is lost from geometry, objects, table records or layouts, stop and report. Don't go on.
-Once the fidelity check passes, make the edits in order, then use saveas to save the result as work/sample-pfd-edit-&lt;today's date&gt;.dxf in version 2018 format.
+Once the fidelity check passes, make all the edits in order within a single run, ending with saveas to save the result as work/sample-pfd-edit-&lt;today's date&gt;.dxf in version 2018 format.
 Report the exact command and the JSON result for every step. Don't use --in-place.
 </code></pre></div>
 <p>It will run <code>attedit</code>, <code>properties.set</code>, <code>move</code>, <code>erase</code> and <code>saveas</code>. If you see <code>error</code>, tell it to stop. If you see <code>nonPortableFonts</code>, that's a font warning, not a failed save.</p>
@@ -114,16 +114,11 @@ Write the exact command and result for each check in notes/sample-pfd-修改.md.
 <p>Executing:</p>
 <pre><code class="language-sh">~/CAD-Work/tools/cad roundtrip ~/CAD-Work/work/sample-pfd.dxf --same-format --out ~/CAD-Work/work/roundtrip-sample
 ~/CAD-Work/tools/cad run ~/CAD-Work/work/sample-pfd.dxf \
-  --cmd 'attedit {&quot;handle&quot;:&quot;E4&quot;,&quot;values&quot;:{&quot;NAME&quot;:&quot;原料罐&quot;}}'
-~/CAD-Work/tools/cad run ~/CAD-Work/work/sample-pfd.dxf \
-  --cmd 'properties.set {&quot;handles&quot;:[&quot;D5&quot;],&quot;text&quot;:&quot;糖浆配制流程（审核版）&quot;}'
-~/CAD-Work/tools/cad run ~/CAD-Work/work/sample-pfd.dxf \
-  --cmd 'properties.set {&quot;handles&quot;:[&quot;E4&quot;],&quot;layer&quot;:&quot;EQ-REVIEW&quot;}'
-~/CAD-Work/tools/cad run ~/CAD-Work/work/sample-pfd.dxf \
-  --cmd 'move {&quot;handles&quot;:[&quot;114&quot;],&quot;delta&quot;:[0,-10]}'
-~/CAD-Work/tools/cad run ~/CAD-Work/work/sample-pfd.dxf \
-  --cmd 'erase {&quot;handles&quot;:[&quot;123&quot;]}'
-~/CAD-Work/tools/cad run ~/CAD-Work/work/sample-pfd.dxf \
+  --cmd 'attedit {&quot;handle&quot;:&quot;E4&quot;,&quot;values&quot;:{&quot;NAME&quot;:&quot;原料罐&quot;}}' \
+  --cmd 'properties.set {&quot;handles&quot;:[&quot;D5&quot;],&quot;text&quot;:&quot;糖浆配制流程（审核版）&quot;}' \
+  --cmd 'properties.set {&quot;handles&quot;:[&quot;E4&quot;],&quot;layer&quot;:&quot;EQ-REVIEW&quot;}' \
+  --cmd 'move {&quot;handles&quot;:[&quot;114&quot;],&quot;delta&quot;:[0,-10]}' \
+  --cmd 'erase {&quot;handles&quot;:[&quot;123&quot;]}' \
   --cmd 'saveas {&quot;path&quot;:&quot;work/sample-pfd-edit-20261123.dxf&quot;,&quot;version&quot;:2018}'
 </code></pre>
 <p>Checking:</p>
@@ -198,6 +193,6 @@ shasum -a 256 ~/CAD-Work/originals/sample-pfd.dxf
 <nav class="footer-nav" aria-label="Footer navigation"><a href="../../index.html">Home</a><a href="../../topics/index.html">Topics</a><a href="../../dad/index.html">Dad</a><a href="../../mom/index.html">Mum</a><a href="../../gallery/index.html">Odds & Ends</a><a href="../../search.html">Search</a><a href="https://haoli-ku.github.io/Hao-Parents-AI-Lecture/en/topics/cad/03-edit-and-verify.html" target="_blank" rel="noopener">Open in browser</a></nav>
 <p class="footer-copy" lang="en-GB">© 2026 Hao Li · <a href="mailto:hli@sdu.dk">hli@sdu.dk</a> · Content <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a> · Code <a href="https://github.com/HaoLI-KU/Hao-Parents-AI-Lecture/blob/main/LICENSE" target="_blank" rel="noopener">MIT</a></p>
 </div></footer>
-<script defer src="../../../assets/ui.js?v=25ded2cd75"></script>
+<script defer src="../../../assets/ui.js?v=d03be32339"></script>
 </body>
 </html>

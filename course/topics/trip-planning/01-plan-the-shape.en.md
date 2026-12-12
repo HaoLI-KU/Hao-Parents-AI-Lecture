@@ -1,7 +1,7 @@
 ---
 title: You ask, the AI brings options
 summary: Write down what 3 people need and send one prompt. The AI checks the greenhouse, narrows down Japanese restaurants and suggests afternoon plans. All you do is choose, and you know what it handed back.
-zh_hash: 14847e9aaf
+zh_hash: 40731612c3
 ---
 This lesson covers round one only. You write down your conditions and send one message. The AI looks things up, narrows down the options and reports back. Then you choose lunch, dinner and the afternoon. The example is a day out in Shanghai for 3 people on 26 December, starting from Zhongshan Park station (中山公园站).
 
@@ -36,10 +36,11 @@ The more specific your conditions, the less the AI has to guess. Price per perso
 On Saturday 26 December, three of us are leaving from Zhongshan Park metro station (中山公园站) at 9:00. We need to be back at Zhongshan Park station before 20:00.
 We've decided to visit the Shanghai Greenhouse Garden (上海温室花园), and we'll have lunch near the greenhouse. For dinner we'd like Japanese food in Changning District (长宁区): three people, under 150 yuan per person, consistently good reviews, not too hyped on social media, ideally no more than a 15-minute wait, and bookable if possible.
 We're not sure about greenhouse tickets, booking, how best to see the three halls, or what else we could do near the greenhouse in the afternoon.
-Please use the Trip Planner CN plugin (境内旅行规划) to do three things first. Don't plan the day hour by hour yet, and don't make a web page:
+Please use the Trip Planner CN plugin (境内旅行规划) to do four things first. Don't plan the day hour by hour yet, and don't make a web page:
 1) Check the greenhouse's opening hours, ticket prices and how to book for that day, and suggest a 2–2.5 hour route through the halls.
 2) Suggest 3 Japanese restaurants in Changning. For each one, give the price per person, signature dishes, the pros and cons that come up again and again in reviews, and how hard it is to get a table. Say which one suits three people who want to take their time.
 3) Suggest 2–3 afternoon plans near the greenhouse or on the way back to Changning. Say how long each takes, whether it needs booking and roughly what it costs.
+4) Suggest 2–3 lunch options in or near the greenhouse. Say whether each is inside the park, the price per person and whether there's usually a queue.
 If you can't find something, write "to check". Don't make it up. Don't book a table or buy tickets for me yet.
 ```
 
@@ -49,7 +50,7 @@ If you can't find something, write "to check". Don't make it up. Don't book a ta
 >
 > **What it doesn't do**: it doesn't book tables or buy tickets. Anything it can't find is marked "to check", not made up.
 >
-> **What it hands back**: a greenhouse fact sheet, 3 Japanese restaurants, 3 lunch options and 3 afternoon options.
+> **What it hands back**: a greenhouse fact sheet, 3 Japanese restaurants, 2–3 lunch options and 2–3 afternoon options.
 
 To see how much it managed, look at what it hands back:
 

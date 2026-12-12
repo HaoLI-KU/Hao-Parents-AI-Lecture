@@ -1,7 +1,7 @@
 ---
 title: The AI makes the page, you check and save it
 summary: Ask the AI to build a web page with the zine template and hand it back with a KML and an ICS file. You open it, check the cover, the day and the note card, then save all three.
-zh_hash: bc9d00aac0
+zh_hash: 81b60616bb
 ---
 Round three: you ask for a web page, the AI renders it with the zine template (a small, magazine-style layout), and you check it, save it and share it. By now the plan itself is settled. The web page just puts it on a single page your family can open.
 
@@ -69,7 +69,7 @@ Keep your own real trips in one fixed folder on your Mac, and don't push them to
 
 ### 5. Three things to look back on
 
-1. **What we got wrong**: the first draft was planned around 5 km of walking. In fact it was 3.9 km outside the park (4.9 km by street), so the riverside was kept as a part you can drop.
+1. **What we got wrong**: the first draft was planned around 5 km of walking. In fact the walking outside the park was about 3.9 km in a straight line, or about 4.9 km by street, so the riverside was kept as a part you can drop.
 2. **What to check again before you go**: whether the greenhouse has any temporary closures, whether the Weizang (味藏) booking is confirmed, and whether you can still get a Twin Hills slot.
 3. **How to ask fewer questions next time**: put "3 people, 150 yuan per person, 15-minute wait, lunch inside the greenhouse" on the conditions card, and reuse it next time.
 

@@ -1,13 +1,13 @@
 ---
 title: Converting a short section of Word and keeping the method
 summary: Convert a short section of Word faithfully into LaTeX, compile it, check it item by item, and write the steps that worked into a Skill.
-zh_hash: 43618f838a
+zh_hash: 26a25f73cc
 ---
 In Lesson 3 you chose and checked the Overleaf Chinese template. In Lesson 4 you set up the project folders, and in Lesson 5 you wrote the entry point, the roadmap and the content rules. Today you pick one subsection of the Word document on your Mac and go through the first full round: plan → do → compile and check → keep the method. The template already handles Chinese, so this lesson is all about converting this one passage faithfully. You'll widen the scope later.
 
 ### 1. Find the input and plan first
 
-In the Word reference copy in `projects/book-001/original/`, choose a subsection that has a heading, body text and some numbers or units. On your Mac, note its heading and its page number or where the paragraph sits. Don't paste the original text into the public course repository. Create `projects/book-001/latex/`, `review/` and `output/`. If Harness can't read the text of the Word file, Dad gives it the text of this subsection, or a working copy on his Mac, in a private conversation. He then asks it to say exactly what it was able to read.
+In the Word reference copy in `projects/book-001/original/`, choose a subsection that has a heading, body text and some numbers or units. On your Mac, note its heading and its page number or where the paragraph sits. Don't paste the original text into the public course repository. If Harness can't read the text of the Word file, Dad gives it the text of this subsection, or a working copy on his Mac, in a private conversation. He then asks it to say exactly what it was able to read.
 
 ```text
 The current workspace is Technical-Publishing/. First read AGENTS.md, ROADMAP.md and standards/word-conversion.md. Then, without changing anything, look at the Word subsection I point you to in projects/book-001/original/, and at template/technical-book/. If you can't read the Word file, stop and tell me which passage you need me to give you.
@@ -19,7 +19,7 @@ Dad checks the plan against the Word original and Finder: where the subsection s
 
 ### 2. Convert and compile within the agreed scope
 
-Send the prompt to start work only after the plan is approved. `template/original-overleaf/` and `projects/book-001/original/` always stay read-only. `template/technical-book/` stays as the general version that passed its checks in Lesson 3. Copy the whole template into `projects/book-001/latex/` as this book's project copy, and add the real chapters only to that copy, so the general template never refers to the private content of `book-001`.
+Only after the plan is approved, create `projects/book-001/latex/`, `review/` and `output/`, then send the prompt to start work. `template/original-overleaf/` and `projects/book-001/original/` always stay read-only. `template/technical-book/` stays as the general version that passed its checks in Lesson 3. Copy the whole template into `projects/book-001/latex/` as this book's project copy, and add the real chapters only to that copy, so the general template never refers to the private content of `book-001`.
 
 ```text
 Following the plan I've just approved, convert only the Word subsection I named. First copy the checked template in template/technical-book/ in full to projects/book-001/latex/ as the project copy. In that copy, write this passage as a .tex chapter and include it from the main file. The book is in Chinese: keep the original Chinese text exactly as it is, without translating it. Keep the body text, numbers, units, formulas, table data and technical conclusions as they are. Don't polish or add to anything on your own, and don't redraw any technical relationships.

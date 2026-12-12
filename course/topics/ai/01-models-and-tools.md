@@ -47,9 +47,9 @@ summary: 分清界面与模型，注册 DeepSeek 开放平台、创建密钥、�
 
 ### 收尾
 
-用一句话说出「我打开的是哪个工具，背后用的是哪个模型」。再从上表选一个自己平时会遇到的场景，说说为什么会先打开那个工具。第 2 讲配置 DeepSeek Harness，第 3 讲再做生活提示词实操。
+用一句话说出「我打开的是哪个工具，背后用的是哪个模型」。再从上表选一个自己平时会遇到的场景，说说为什么会先打开那个工具。第 2 讲配置 DeepSeek Harness，第 3 讲比较推理强度、核对用量，再练习读网页和本机日历。
 
-备查：[OpenAI Docs 提示词指南](https://learn.chatgpt.com/docs/prompting) · [Kimi Work 官方介绍](https://www.kimi.com/en/help/kimi-work/overview) · [DeepSeek 官方文档](https://api-docs.deepseek.com/)
+备查：[Codex 官方页面](https://openai.com/codex/) · [OpenAI Docs 提示词指南](https://learn.chatgpt.com/docs/prompting) · [Kimi Work 官方介绍](https://www.kimi.com/en/help/kimi-work/overview) · [DeepSeek 官方文档](https://api-docs.deepseek.com/)
 
 ### 妈妈清单
 
@@ -57,5 +57,5 @@ summary: 分清界面与模型，注册 DeepSeek 开放平台、创建密钥、�
 
 1. 用自己的话说出「界面」和「模型」的分工。
 2. 注册或登录自己的 DeepSeek 开放平台账户，按页面提示小额充值。
-3. 创建自己的 API Key，接到这台 Mac 的 Codex 上，发一条测试，再回开放平台核对用量。这台 Mac 还没有 Codex 时，和家人一起按这一讲的入口装好。
+3. 创建自己的 API Key，接到这台 Mac 的 Codex 上，发一条测试，再回开放平台核对用量。这台 Mac 还没有 Codex 时，和家人一起从 [Codex 官方页面](https://openai.com/codex/) 下载装好。
 4. 记下卡住的一步，下一讲用 Harness 继续。

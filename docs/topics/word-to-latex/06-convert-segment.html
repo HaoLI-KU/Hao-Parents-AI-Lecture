@@ -33,7 +33,7 @@
 </script>
 <script>window.courseStrings = {"menu_open": "打开导航菜单", "menu_close": "关闭导航菜单", "copy": "复制", "copied": "已复制", "copy_failed": "请手动选择", "status_draft": "草稿", "status_followup": "后续课", "topic": "专题", "lesson_n": "第 {n} 讲", "sections_found": "找到 {n} 个段落", "search_index_missing": "搜索索引没有加载，请刷新页面。", "search_type": "输入关键词开始搜索。", "search_none": "没有找到相关内容。"};</script>
 <link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="../../assets/style.css?v=25ded2cd75">
+<link rel="stylesheet" href="../../assets/style.css?v=d03be32339">
 </head>
 <body class="page-session route-dad">
 <a class="skip-link" href="#main">跳到正文</a>
@@ -61,14 +61,14 @@
 <aside class="toc" aria-label="本节步骤"><p class="toc-title">本节步骤</p><nav class="toc-nav"><a href="#step-1"><span class="toc-num">01</span><span>定位输入，先只做计划</span></a><a href="#step-2"><span class="toc-num">02</span><span>按确认的范围转换并编译</span></a><a href="#step-3"><span class="toc-num">03</span><span>做有证据的人工核对</span></a><a href="#step-4"><span class="toc-num">04</span><span>把验证过的做法留下来</span></a></nav></aside>
 <div class="lesson-body" id="session"><p>第 3 讲已选好并验证 Overleaf 中文模板，第 4 讲建了项目目录，第 5 讲写了入口、路线和内容规则。今天从本机 Word 选一个小节，按「计划 → 执行 → 编译与核对 → 沉淀」走完第一轮。模板已能编译中文；这一节专注于忠实转换这段内容，后续再扩大范围。</p>
 <h2 id="step-1">1. 定位输入，先只做计划</h2>
-<p>在 <code>projects/book-001/original/</code> 的 Word 留存副本里，选一个有标题、正文和数字或单位的小节。在本机记下标题与页码或段落位置，不把原文粘到公开课程仓库。建立 <code>projects/book-001/latex/</code>、<code>review/</code>、<code>output/</code>。若 Harness 无法读取 Word 正文，爸爸在私人会话里提供这一小节的文字或本机工作副本，要求它说明实际读到了什么。</p>
+<p>在 <code>projects/book-001/original/</code> 的 Word 留存副本里，选一个有标题、正文和数字或单位的小节。在本机记下标题与页码或段落位置，不把原文粘到公开课程仓库。若 Harness 无法读取 Word 正文，爸爸在私人会话里提供这一小节的文字或本机工作副本，要求它说明实际读到了什么。</p>
 <div class="prompt"><div class="prompt-head"><span class="prompt-label">提示词</span><button class="prompt-copy" type="button" aria-label="复制提示词">复制</button></div><pre><code class="language-text">当前工作区是 Technical-Publishing/。请先读 AGENTS.md、ROADMAP.md、standards/word-conversion.md，再只读查看 projects/book-001/original/ 中我指定的 Word 小节，以及 template/technical-book/。若不能读取 Word，请停下并告诉我需要我提供哪一段。
 这一轮只处理我指定的一个小节。请先给计划，不创建或修改文件：列出原文标题和位置、怎样把第 3 讲验证的通用模板复制成 projects/book-001/latex/ 中的项目实例、拟生成的章节文件、编译入口，以及 Word、LaTeX、PDF 三处要核对的项目。
 不要改原件或留存副本，不要润色技术文字；遇到表格、公式、图和原稿编号，说明会怎样保留与核对。等我确认计划后再执行。
 </code></pre></div>
 <p>爸爸对照 Word 原文和 Finder 核对计划中的小节边界、目标路径、原件保护和检查办法。计划扩大到整章、擅自改字句或凭猜测描述未读到的材料时，先让 Harness 改正计划。</p>
 <h2 id="step-2">2. 按确认的范围转换并编译</h2>
-<p>计划确认后，才发送执行提示词。<code>template/original-overleaf/</code> 和 <code>projects/book-001/original/</code> 始终只读；<code>template/technical-book/</code> 保持第 3 讲通过检查的通用版本。把完整模板复制到 <code>projects/book-001/latex/</code> 作为本书实例，只在实例中加入真实章节，避免通用模板引用 <code>book-001</code> 的私人内容。</p>
+<p>计划确认后，先建立 <code>projects/book-001/latex/</code>、<code>review/</code>、<code>output/</code>，再发送执行提示词。<code>template/original-overleaf/</code> 和 <code>projects/book-001/original/</code> 始终只读；<code>template/technical-book/</code> 保持第 3 讲通过检查的通用版本。把完整模板复制到 <code>projects/book-001/latex/</code> 作为本书实例，只在实例中加入真实章节，避免通用模板引用 <code>book-001</code> 的私人内容。</p>
 <div class="prompt"><div class="prompt-head"><span class="prompt-label">提示词</span><button class="prompt-copy" type="button" aria-label="复制提示词">复制</button></div><pre><code class="language-text">按我刚确认的计划，只转换指定的 Word 小节。先把 template/technical-book/ 中已验证的模板完整复制为 projects/book-001/latex/ 的项目实例，在实例中写入本段 .tex 章节并接入主文件。保持原文正文、数字、单位、公式、表格数据和技术结论，不自行润色、补写或重绘技术关系。
 只改 projects/book-001/latex/。不要改 template/original-overleaf/、template/technical-book/ 或 Word 留存副本。若实际材料出现第 3 讲模板未测试过的结构，先报告缺口和建议，不要擅自扩张模板。
 请实际编译项目实例，报告改动文件、编译方式、最新 PDF 路径、第一条关键错误和未解决问题。编译成功后把本次 PDF 放入 projects/book-001/output/。我会打开 Word、.tex 和 PDF 核对，再决定是否沉淀流程。
@@ -156,6 +156,6 @@ description: 把已定位的 Word 小节忠实转换到项目的 LaTeX 工作副
 <nav class="footer-nav" aria-label="页脚导航"><a href="../../index.html">首页</a><a href="../../topics/index.html">专题</a><a href="../../dad/index.html">爸爸</a><a href="../../mom/index.html">妈妈</a><a href="../../gallery/index.html">拾趣</a><a href="../../search.html">搜索</a><a href="https://haoli-ku.github.io/Hao-Parents-AI-Lecture/topics/word-to-latex/06-convert-segment.html" target="_blank" rel="noopener">在浏览器打开</a></nav>
 <p class="footer-copy" lang="zh-CN">© 2026 Hao Li · <a href="mailto:hli@sdu.dk">hli@sdu.dk</a> · 内容 <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a> · 代码 <a href="https://github.com/HaoLI-KU/Hao-Parents-AI-Lecture/blob/main/LICENSE" target="_blank" rel="noopener">MIT</a></p>
 </div></footer>
-<script defer src="../../assets/ui.js?v=25ded2cd75"></script>
+<script defer src="../../assets/ui.js?v=d03be32339"></script>
 </body>
 </html>
