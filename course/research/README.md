@@ -7,4 +7,4 @@
 | 记录 | 目标 | 决定 | 日期 | 状态 |
 |---|---|---|---|---|
 | [cad](cad.md) | 爸爸用 AI 读懂、修改和核对工艺流程图 | CADCraft App + CLI | 2026-11-23 | 已定 |
-| [artcraft](artcraft.md) | 新专题：ArtCraft 工具，先让妈妈用 PhotoCraft 让 AI 改图 | 路线已定：PhotoCraft 命令行（`photocraft-cli`）+「预览」，MCP 以后再加；课程计划待确认 | 2026-12-12 | 待确认 |
+| [artcraft](artcraft.md) | 新专题：ArtCraft 工具，先让妈妈用 PhotoCraft 让 AI 改图 | PhotoCraft 命令行（`photocraft-cli`）+「预览」，MCP 以后再加；专题 `artcraft` 3 讲 | 2026-12-12 | 已定 |
