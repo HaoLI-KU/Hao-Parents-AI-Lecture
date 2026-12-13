@@ -41,7 +41,8 @@ MIT（代码）和 CC BY 4.0（课程内容）只覆盖作者自己的部分。�
 
 - `assets/site/whiteboard-lineart.svg`：白板画的整理版线稿，由 ChatGPT 生成。
 - `assets/topics/image-generation/screenshots/*.jpg`：课程练习中由图像生成服务生成的虚构房间图。
-- `assets/topics/artcraft/examples/practice-living-room.jpg` 和 `assets/topics/artcraft/screenshots/*.jpg`：用上面的虚构房间图经 PhotoCraft 命令行调暗或调亮制作的练习照片和实际结果。
+- `assets/topics/artcraft/examples/practice-living-room.jpg` 和 `assets/topics/artcraft/screenshots/01-before-after.jpg`、`02-wechat-square.jpg`：用上面的虚构房间图经 PhotoCraft 命令行调暗或调亮制作的练习照片和实际结果。
+- `assets/topics/artcraft/screenshots/03-wordcraft-letter.png`、`04-deckcraft-slides.png`、`05-gridcraft-budget.png`、`06-filmcraft-first-cut.png`、`07-filmcraft-finish.png`：WordCraft、DeckCraft、GridCraft、FilmCraft 的实际输出或抽帧，内容为虚构示例；FilmCraft 两张用的是它自带的合成演示素材。
 
 这些图按生成工具的服务条款使用；图注写明生成工具，不冒充真实照片或真实界面。
 

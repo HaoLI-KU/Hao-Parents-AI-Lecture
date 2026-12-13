@@ -1,7 +1,7 @@
 ---
 title: Polish the film and export it
 summary: Add transitions, a Chinese title card and end card, captions and music to the first version, with the music ducking under speech; drag one thing yourself in the window and ask for one more change; then export an MP4 you can send to family and watch it once on the Mac and once on the phone.
-zh_hash: 5bae91380d
+zh_hash: 6e315cedbf
 ---
 The first version has its order. This lesson turns it into a short film you can send out: transitions, a title card and an end card, captions and music, then an exported MP4. The caption text has to be spoken to the AI or typed for it — this version of FilmCraft can't transcribe audio by itself.
 
@@ -83,6 +83,15 @@ Check it yourself:
 - the original footage hasn't been changed.
 
 ### 7. Watch it once more before sending it to family
+
+
+
+<figure>
+  <img src="../../../assets/topics/artcraft/screenshots/07-filmcraft-finish.png"
+       alt="A frame from the finished film: the sun over the sea, a Chinese title card '海边的一天' above, and a Chinese caption '去年冬天，我们在上海散步。' on a dark bar below"
+       width="1600" height="900" loading="lazy">
+  <figcaption>A frame from the finished film: the Chinese title and caption are burned into the picture. This example uses FilmCraft's demo footage; your own film uses your family video.</figcaption>
+</figure>
 
 Send `output/spring-walk.mp4` to your phone with AirDrop, or to your family over WeChat (if the file is large, send it as a File rather than a Video, so it isn't compressed). Watch it once on the phone: are the captions clear, is the sound loud enough?
 

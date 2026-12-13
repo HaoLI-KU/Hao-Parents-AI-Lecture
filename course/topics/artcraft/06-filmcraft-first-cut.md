@@ -82,6 +82,13 @@ summary: 把几段手机视频复制进工作区，让 AI 抽帧看画面、按�
 
 它应该报出每段素材的实际情况，并给出三条不同的故事线。你看完选一条，或者改两句，例如「第二条，但开头用窗外的镜头」。
 
+<figure>
+  <img src="../../../assets/topics/artcraft/screenshots/06-filmcraft-first-cut.png"
+       alt="FilmCraft 演示素材里的一帧：夕阳落在海面上，海面有一条亮光"
+       width="1600" height="900" loading="lazy">
+  <figcaption>抽帧看到的画面示例（FilmCraft 自带演示素材，合成画面）。实际课上换成你自己的手机视频，不放进仓库。</figcaption>
+</figure>
+
 ### 5. 剪出初版
 
 告诉它你选的故事线，然后发：

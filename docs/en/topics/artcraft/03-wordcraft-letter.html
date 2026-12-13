@@ -33,7 +33,7 @@
 </script>
 <script>window.courseStrings = {"menu_open": "Open navigation menu", "menu_close": "Close navigation menu", "copy": "Copy", "copied": "Copied", "copy_failed": "Please select it manually", "status_draft": "Draft", "status_followup": "Follow-up", "topic": "Topic", "lesson_n": "Lesson {n}", "sections_found": "Found {n} section|Found {n} sections", "search_index_missing": "The search index didn't load. Please refresh the page.", "search_type": "Type a keyword to start searching.", "search_none": "Nothing found."};</script>
 <link rel="icon" href="../../../assets/favicon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="../../../assets/style.css?v=39902df865">
+<link rel="stylesheet" href="../../../assets/style.css?v=ef100d2d28">
 </head>
 <body class="page-session route-both">
 <a class="skip-link" href="#main">Skip to content</a>
@@ -109,7 +109,14 @@ tools/wordcraft run --file output/letter.docx --cmd 'select.text={&quot;text&quo
 When it's done, open the PDF in Preview and tell me the command you ran and the result.
 </code></pre></div>
 <p>In Preview, check the PDF: it fits on one page, the Chinese is complete, and the bold sentence is there. If the conversion mentions a substituted heading font (for example Cambria replaced by Times New Roman), that's a normal font substitution, not a missing character.</p>
-<p>Now open <code>output/letter-bold.docx</code> in Word, Pages or Word for the web and check the Chinese, the paragraphs and the bold. <strong>Don't skip this step</strong>: WordCraft's own documentation puts DOCX fidelity at about 60%, and it hasn't been tested against a large set of real-world files. If something looks different, write it down before changing anything. If you're sending the letter to someone, send the PDF: its layout won't shift. If there's no Word or Pages on this Mac, use Word for the web (you'll need a Microsoft account), or ask a family member to open it in their Word and read it back to you.</p>
+<p>Now open <code>output/letter-bold.docx</code> in Word, Pages or Word for the web and check the Chinese, the paragraphs and the bold.</p>
+<figure>
+  <img src="../../../assets/topics/artcraft/screenshots/03-wordcraft-letter.png"
+       alt="The PDF page exported from WordCraft: a Chinese letter title, greeting, two paragraphs and a separate closing line in bold"
+       width="1400" height="538" loading="lazy">
+  <figcaption>The PDF WordCraft actually exported: complete Chinese, with the last sentence 「等你们回来吃饭。」 (\&quot;Come back for dinner.\&quot;) in bold. The letter is a made-up example.</figcaption>
+</figure>
+<p><strong>Don't skip this step</strong>: WordCraft's own documentation puts DOCX fidelity at about 60%, and it hasn't been tested against a large set of real-world files. If something looks different, write it down before changing anything. If you're sending the letter to someone, send the PDF: its layout won't shift. If there's no Word or Pages on this Mac, use Word for the web (you'll need a Microsoft account), or ask a family member to open it in their Word and read it back to you.</p>
 <h2 id="step-5">5. If WordCraft goes wrong, check these first</h2>
 <div class="table-wrap"><table>
 <thead>
@@ -158,6 +165,6 @@ When it's done, open the PDF in Preview and tell me the command you ran and the 
 <nav class="footer-nav" aria-label="Footer navigation"><a href="../../index.html">Home</a><a href="../../topics/index.html">Topics</a><a href="../../dad/index.html">Dad</a><a href="../../mom/index.html">Mum</a><a href="../../gallery/index.html">Odds & Ends</a><a href="../../search.html">Search</a><a href="https://haoli-ku.github.io/Hao-Parents-AI-Lecture/en/topics/artcraft/03-wordcraft-letter.html" target="_blank" rel="noopener">Open in browser</a></nav>
 <p class="footer-copy" lang="en-GB">© 2026 Hao Li · <a href="mailto:hli@sdu.dk">hli@sdu.dk</a> · Content <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a> · Code <a href="https://github.com/HaoLI-KU/Hao-Parents-AI-Lecture/blob/main/LICENSE" target="_blank" rel="noopener">MIT</a></p>
 </div></footer>
-<script defer src="../../../assets/ui.js?v=39902df865"></script>
+<script defer src="../../../assets/ui.js?v=ef100d2d28"></script>
 </body>
 </html>

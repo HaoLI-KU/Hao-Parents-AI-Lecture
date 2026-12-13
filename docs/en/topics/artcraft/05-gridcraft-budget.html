@@ -33,7 +33,7 @@
 </script>
 <script>window.courseStrings = {"menu_open": "Open navigation menu", "menu_close": "Close navigation menu", "copy": "Copy", "copied": "Copied", "copy_failed": "Please select it manually", "status_draft": "Draft", "status_followup": "Follow-up", "topic": "Topic", "lesson_n": "Lesson {n}", "sections_found": "Found {n} section|Found {n} sections", "search_index_missing": "The search index didn't load. Please refresh the page.", "search_type": "Type a keyword to start searching.", "search_none": "Nothing found."};</script>
 <link rel="icon" href="../../../assets/favicon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="../../../assets/style.css?v=39902df865">
+<link rel="stylesheet" href="../../../assets/style.css?v=ef100d2d28">
 </head>
 <body class="page-session route-both">
 <a class="skip-link" href="#main">Skip to content</a>
@@ -104,6 +104,13 @@ Then run check on the new file and read A1:D7 back to me with cat.
 <li>Open the CSV in Numbers: the four rows and the totals are all there.</li>
 <li>Open <code>budget-2026-12-revised.xlsx</code> in Excel, Excel for the web or Numbers: the Chinese is fine, clicking D3 shows <code>=B3-C3</code> in the formula bar, and the totals read 2100 budget, 2130 actual and −30 difference.</li>
 </ul>
+<figure>
+  <img src="../../../assets/topics/artcraft/screenshots/05-gridcraft-budget.png"
+       alt="The Chinese budget PDF exported from GridCraft: four columns for item, budget, actual and difference, four rows plus a totals row of 2100, 2130 and −30"
+       width="1359" height="810" loading="lazy">
+  <figcaption>The budget PDF GridCraft actually exported: four rows, the difference formulas and the revised totals. The numbers and items are a made-up example.</figcaption>
+</figure>
+
 <p>GridCraft's own notes say it was tried on Windows with 18 public synthetic fixtures plus 7 feature scenarios: 24 of the 25 saved files opened without a repair prompt, and there is no large real-world test set. So always open the finished workbook in real Excel once. <code>check</code> compares values, formulas, number formats, merged cells, tables and charts, but not fonts or fill colours, so don't expect the styling to survive perfectly. Only about 12% of the app's interface is in Simplified Chinese; this lesson doesn't rely on the interface.</p>
 <h2 id="step-6">6. If GridCraft goes wrong, check these first</h2>
 <div class="table-wrap"><table>
@@ -165,6 +172,6 @@ Then run check on the new file and read A1:D7 back to me with cat.
 <nav class="footer-nav" aria-label="Footer navigation"><a href="../../index.html">Home</a><a href="../../topics/index.html">Topics</a><a href="../../dad/index.html">Dad</a><a href="../../mom/index.html">Mum</a><a href="../../gallery/index.html">Odds & Ends</a><a href="../../search.html">Search</a><a href="https://haoli-ku.github.io/Hao-Parents-AI-Lecture/en/topics/artcraft/05-gridcraft-budget.html" target="_blank" rel="noopener">Open in browser</a></nav>
 <p class="footer-copy" lang="en-GB">© 2026 Hao Li · <a href="mailto:hli@sdu.dk">hli@sdu.dk</a> · Content <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a> · Code <a href="https://github.com/HaoLI-KU/Hao-Parents-AI-Lecture/blob/main/LICENSE" target="_blank" rel="noopener">MIT</a></p>
 </div></footer>
-<script defer src="../../../assets/ui.js?v=39902df865"></script>
+<script defer src="../../../assets/ui.js?v=ef100d2d28"></script>
 </body>
 </html>

@@ -33,7 +33,7 @@
 </script>
 <script>window.courseStrings = {"menu_open": "打开导航菜单", "menu_close": "关闭导航菜单", "copy": "复制", "copied": "已复制", "copy_failed": "请手动选择", "status_draft": "草稿", "status_followup": "后续课", "topic": "专题", "lesson_n": "第 {n} 讲", "sections_found": "找到 {n} 个段落", "search_index_missing": "搜索索引没有加载，请刷新页面。", "search_type": "输入关键词开始搜索。", "search_none": "没有找到相关内容。"};</script>
 <link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="../../assets/style.css?v=39902df865">
+<link rel="stylesheet" href="../../assets/style.css?v=ef100d2d28">
 </head>
 <body class="page-session route-both">
 <a class="skip-link" href="#main">跳到正文</a>
@@ -97,7 +97,14 @@ chmod +x ~/Deck-Work/tools/deckcraft &amp;&amp; ~/Deck-Work/tools/deckcraft --ve
 <h2 id="step-4">4. 渲染成图片，逐页看中文</h2>
 <div class="prompt"><div class="prompt-head"><span class="prompt-label">提示词</span><button class="prompt-copy" type="button" aria-label="复制提示词">复制</button></div><pre><code class="language-text">请用 render 把 output/2026-03-周末.pptx 的每一页渲染成 PNG，放到 output/预览/，用 --scale 2；做完列出每张图的路径和像素尺寸，并在「预览」里打开第一张。
 </code></pre></div>
-<p>应该得到 3 张 <strong>1920 × 1080</strong> 的图片。在「预览」里逐页核对：中文完整，没有方框或缺字；标题没被正文或表格压住，文字没跑出页面；表格四行两列都在，格子里的字没挤在一起；字号在电脑上看得清。看着不对就照实说，例如「第二页字太小」「表格太挤，行高一点」，让它把新版另存一份再渲染，别覆盖刚才那张。</p>
+<p>应该得到 3 张 <strong>1920 × 1080</strong> 的图片。在「预览」里逐页核对：中文完整，没有方框或缺字；标题没被正文或表格压住，文字没跑出页面；表格四行两列都在，格子里的字没挤在一起；字号在电脑上看得清。</p>
+<figure>
+  <img src="../../assets/topics/artcraft/screenshots/04-deckcraft-slides.png"
+       alt="DeckCraft 渲染出的三页中文演示，从上到下：标题页「春天的周末」、三条要点的「我们去了哪里」、带四行两列表格的「周末安排」"
+       width="940" height="1598" loading="lazy">
+  <figcaption>DeckCraft 实际渲染的三页：标题、三条要点和一张 4×2 表格都在，中文不缺字。内容为虚构示例。</figcaption>
+</figure>
+<p>看着不对就照实说，例如「第二页字太小」「表格太挤，行高一点」，让它把新版另存一份再渲染，别覆盖刚才那张。</p>
 <h2 id="step-5">5. 用 PowerPoint 打开核对，再导出 PDF</h2>
 <p>渲染图是 DeckCraft 自己画的，不等于 PowerPoint 里的样子。DeckCraft 还是 alpha，官方说功能面约 84%、能投入真实工作约 55%，PPTX 也只在自家做的演示上验证过，所以<strong>一定要用 PowerPoint 打开一次</strong>：在 <code>output/</code> 里双击 <code>.pptx</code>（没有 PowerPoint 就右键「打开方式」选 Keynote，或用浏览器登录网页版 PowerPoint），一页页看顺序对不对、中文有没有变成方框、表格线在不在、文字有没有跑出页面。版式和渲染图略有差别是正常的，<strong>以 PowerPoint 里看到的为准</strong>；有明显问题就回第 3、4 步让它改。</p>
 <p>核对没问题，再说：</p>
@@ -156,6 +163,6 @@ chmod +x ~/Deck-Work/tools/deckcraft &amp;&amp; ~/Deck-Work/tools/deckcraft --ve
 <nav class="footer-nav" aria-label="页脚导航"><a href="../../index.html">首页</a><a href="../../topics/index.html">专题</a><a href="../../dad/index.html">爸爸</a><a href="../../mom/index.html">妈妈</a><a href="../../gallery/index.html">拾趣</a><a href="../../search.html">搜索</a><a href="https://haoli-ku.github.io/Hao-Parents-AI-Lecture/topics/artcraft/04-deckcraft-slides.html" target="_blank" rel="noopener">在浏览器打开</a></nav>
 <p class="footer-copy" lang="zh-CN">© 2026 Hao Li · <a href="mailto:hli@sdu.dk">hli@sdu.dk</a> · 内容 <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a> · 代码 <a href="https://github.com/HaoLI-KU/Hao-Parents-AI-Lecture/blob/main/LICENSE" target="_blank" rel="noopener">MIT</a></p>
 </div></footer>
-<script defer src="../../assets/ui.js?v=39902df865"></script>
+<script defer src="../../assets/ui.js?v=ef100d2d28"></script>
 </body>
 </html>

@@ -1,7 +1,7 @@
 ---
 title: Make a three-page family presentation with DeckCraft
 summary: Install the DeckCraft app and its command-line tool, build a three-page family presentation from scratch (a title, three bullets and a small table), check every page as a rendered image, then open the result in PowerPoint and export a PDF.
-zh_hash: 2d0154c932
+zh_hash: 626d39eb27
 ---
 This lesson hands the presentation to AI: you say what each of the three pages is about, and Harness uses DeckCraft's command line to build the file. You only open it and check. It builds on [Edit a photo with one sentence](02-one-sentence-edits.md), Lesson 2: there you already said what you wanted and checked the result in Preview; this lesson uses the same habit.
 
@@ -65,6 +65,13 @@ Use render to draw every page of output/2026-03-周末.pptx as a PNG into output
 ```
 
 Expect 3 images at **1920 × 1080**. In Preview, check each page: the Chinese is complete, with no boxes or missing characters; the title isn't covered by the body text or the table, and nothing runs off the slide; the table has all four rows and two columns, with text that isn't crammed together; the type is large enough to read on a computer screen. If something looks wrong, say so — "the text on page 2 is too small", "the table is too cramped; give the rows more height" — and ask it to save a new copy before rendering again, so the previous one isn't overwritten.
+
+<figure>
+  <img src="../../../assets/topics/artcraft/screenshots/04-deckcraft-slides.png"
+       alt="Three rendered Chinese slides: a title slide '春天的周末', a bullet slide '我们去了哪里', and a slide with a four-row, two-column table '周末安排'"
+       width="940" height="1598" loading="lazy">
+  <figcaption>The three pages DeckCraft actually rendered: title, three bullets and a 4×2 table, all in Chinese. The content is a made-up example.</figcaption>
+</figure>
 
 ### 5. Check it in PowerPoint, then export a PDF
 

@@ -85,6 +85,13 @@ tools/filmcraft --project projects/spring-walk.fcproj export output/spring-walk.
 
 ### 7. 发给家人前再看一遍
 
+<figure>
+  <img src="../../../assets/topics/artcraft/screenshots/07-filmcraft-finish.png"
+       alt="成片中的一帧：夕阳海面，上方是中文片头「海边的一天」，下方是带半透明黑底的中文字幕「去年冬天，我们在上海散步。」"
+       width="1600" height="900" loading="lazy">
+  <figcaption>成片里的一帧：中文片头和字幕都烧进了画面。示例用 FilmCraft 自带演示素材，实际成片换成你的家庭视频。</figcaption>
+</figure>
+
 把 `output/spring-walk.mp4` 用「隔空投送」发到手机，或通过微信发给家人（文件较大时用「文件」而不是「视频」压缩）。在手机上看一遍：字幕清不清楚、声音会不会太小。
 
 真实家庭视频只留在你和家人的设备上，不上传到课程仓库或公开网站。

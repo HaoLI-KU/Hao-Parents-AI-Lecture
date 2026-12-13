@@ -1,7 +1,7 @@
 ---
 title: Write a letter with AI
 summary: Install the WordCraft app and command-line tool the same way as Lesson 1, set up a document workspace that only changes copies, have AI write a short letter to family and bold the closing line, export a PDF, then check the .docx in Word or Pages.
-zh_hash: cb02ef8450
+zh_hash: e435bb6f50
 ---
 In Lesson 2 of this topic you edited copies of photos. This lesson moves from pictures to words: install WordCraft, have AI write a short letter to your family, change one thing, export a PDF, and check the result in real Word at the end.
 
@@ -80,7 +80,14 @@ When it's done, open the PDF in Preview and tell me the command you ran and the 
 
 In Preview, check the PDF: it fits on one page, the Chinese is complete, and the bold sentence is there. If the conversion mentions a substituted heading font (for example Cambria replaced by Times New Roman), that's a normal font substitution, not a missing character.
 
-Now open `output/letter-bold.docx` in Word, Pages or Word for the web and check the Chinese, the paragraphs and the bold. **Don't skip this step**: WordCraft's own documentation puts DOCX fidelity at about 60%, and it hasn't been tested against a large set of real-world files. If something looks different, write it down before changing anything. If you're sending the letter to someone, send the PDF: its layout won't shift. If there's no Word or Pages on this Mac, use Word for the web (you'll need a Microsoft account), or ask a family member to open it in their Word and read it back to you.
+Now open `output/letter-bold.docx` in Word, Pages or Word for the web and check the Chinese, the paragraphs and the bold.
+
+<figure>
+  <img src="../../../assets/topics/artcraft/screenshots/03-wordcraft-letter.png"
+       alt="The PDF page exported from WordCraft: a Chinese letter title, greeting, two paragraphs and a separate closing line in bold"
+       width="1400" height="538" loading="lazy">
+  <figcaption>The PDF WordCraft actually exported: complete Chinese, with the last sentence 「等你们回来吃饭。」 (\&quot;Come back for dinner.\&quot;) in bold. The letter is a made-up example.</figcaption>
+</figure> **Don't skip this step**: WordCraft's own documentation puts DOCX fidelity at about 60%, and it hasn't been tested against a large set of real-world files. If something looks different, write it down before changing anything. If you're sending the letter to someone, send the PDF: its layout won't shift. If there's no Word or Pages on this Mac, use Word for the web (you'll need a Microsoft account), or ask a family member to open it in their Word and read it back to you.
 
 ### 5. If WordCraft goes wrong, check these first
 

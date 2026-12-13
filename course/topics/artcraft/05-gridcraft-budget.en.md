@@ -1,7 +1,7 @@
 ---
 title: Build a monthly budget with GridCraft
 summary: Install GridCraft's app and command-line tool the way the photo lesson installed PhotoCraft, have the AI build a four-item monthly budget from a blank workbook (budget, actual, difference formula, totals), read the numbers back with cat and eval and verify them with check, change one actual figure and watch the formulas update, then export a PDF and CSV and open the workbook in Excel or Numbers.
-zh_hash: 270ad7e1b6
+zh_hash: e1e02ed3d5
 ---
 
 The install routine from [Lesson 1 of the photo topic](01-install-and-first-photo.md) comes back here, this time for a spreadsheet tool. By the end you'll have a four-item monthly budget: budget, actual and difference for each item, with totals worked out by formulas. Change one actual figure and the difference and totals follow by themselves. Finish [Edit a photo with one sentence](02-one-sentence-edits.md) (photo Lesson 2) first.
@@ -74,6 +74,13 @@ Please export the revised workbook to output/ as a PDF (the current sheet only) 
 - Open the PDF in Preview: the Chinese text is complete and the table isn't cut off.
 - Open the CSV in Numbers: the four rows and the totals are all there.
 - Open `budget-2026-12-revised.xlsx` in Excel, Excel for the web or Numbers: the Chinese is fine, clicking D3 shows `=B3-C3` in the formula bar, and the totals read 2100 budget, 2130 actual and −30 difference.
+
+<figure>
+  <img src="../../../assets/topics/artcraft/screenshots/05-gridcraft-budget.png"
+       alt="The Chinese budget PDF exported from GridCraft: four columns for item, budget, actual and difference, four rows plus a totals row of 2100, 2130 and −30"
+       width="1359" height="810" loading="lazy">
+  <figcaption>The budget PDF GridCraft actually exported: four rows, the difference formulas and the revised totals. The numbers and items are a made-up example.</figcaption>
+</figure>
 
 GridCraft's own notes say it was tried on Windows with 18 public synthetic fixtures plus 7 feature scenarios: 24 of the 25 saved files opened without a repair prompt, and there is no large real-world test set. So always open the finished workbook in real Excel once. `check` compares values, formulas, number formats, merged cells, tables and charts, but not fonts or fill colours, so don't expect the styling to survive perfectly. Only about 12% of the app's interface is in Simplified Chinese; this lesson doesn't rely on the interface.
 

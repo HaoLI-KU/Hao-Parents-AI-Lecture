@@ -33,7 +33,7 @@
 </script>
 <script>window.courseStrings = {"menu_open": "Open navigation menu", "menu_close": "Close navigation menu", "copy": "Copy", "copied": "Copied", "copy_failed": "Please select it manually", "status_draft": "Draft", "status_followup": "Follow-up", "topic": "Topic", "lesson_n": "Lesson {n}", "sections_found": "Found {n} section|Found {n} sections", "search_index_missing": "The search index didn't load. Please refresh the page.", "search_type": "Type a keyword to start searching.", "search_none": "Nothing found."};</script>
 <link rel="icon" href="../../../assets/favicon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="../../../assets/style.css?v=39902df865">
+<link rel="stylesheet" href="../../../assets/style.css?v=ef100d2d28">
 </head>
 <body class="page-session route-both">
 <a class="skip-link" href="#main">Skip to content</a>
@@ -98,6 +98,13 @@ Save it as output/2026-03-周末.deckcraft first, then use convert to export out
 <div class="prompt"><div class="prompt-head"><span class="prompt-label">Prompt</span><button class="prompt-copy" type="button" aria-label="Copy prompt">Copy</button></div><pre><code class="language-text">Use render to draw every page of output/2026-03-周末.pptx as a PNG into output/预览/, at --scale 2. When you're done, list each image's path and pixel size, and open the first one in Preview.
 </code></pre></div>
 <p>Expect 3 images at <strong>1920 × 1080</strong>. In Preview, check each page: the Chinese is complete, with no boxes or missing characters; the title isn't covered by the body text or the table, and nothing runs off the slide; the table has all four rows and two columns, with text that isn't crammed together; the type is large enough to read on a computer screen. If something looks wrong, say so — "the text on page 2 is too small", "the table is too cramped; give the rows more height" — and ask it to save a new copy before rendering again, so the previous one isn't overwritten.</p>
+<figure>
+  <img src="../../../assets/topics/artcraft/screenshots/04-deckcraft-slides.png"
+       alt="Three rendered Chinese slides: a title slide '春天的周末', a bullet slide '我们去了哪里', and a slide with a four-row, two-column table '周末安排'"
+       width="940" height="1598" loading="lazy">
+  <figcaption>The three pages DeckCraft actually rendered: title, three bullets and a 4×2 table, all in Chinese. The content is a made-up example.</figcaption>
+</figure>
+
 <h2 id="step-5">5. Check it in PowerPoint, then export a PDF</h2>
 <p>The rendered images are DeckCraft's own drawing, not what PowerPoint shows. DeckCraft is still alpha: by its own account about 84% of the feature surface is there and about 55% is ready for real work, and its PPTX output has only been tested on its own presentations. So <strong>open it in PowerPoint once</strong>: double-click the <code>.pptx</code> in <code>output/</code> (if you don't have PowerPoint, right-click it, choose Open With → Keynote, or sign in to PowerPoint for the web), then go through the pages: is the order right, has any Chinese turned into boxes, are the table lines there, does any text run off the slide? Small differences from the rendered images are normal; <strong>what PowerPoint shows is what counts</strong>. If something is clearly wrong, go back to steps 3 and 4 and ask for a change.</p>
 <p>When it looks right, say:</p>
@@ -156,6 +163,6 @@ Save it as output/2026-03-周末.deckcraft first, then use convert to export out
 <nav class="footer-nav" aria-label="Footer navigation"><a href="../../index.html">Home</a><a href="../../topics/index.html">Topics</a><a href="../../dad/index.html">Dad</a><a href="../../mom/index.html">Mum</a><a href="../../gallery/index.html">Odds & Ends</a><a href="../../search.html">Search</a><a href="https://haoli-ku.github.io/Hao-Parents-AI-Lecture/en/topics/artcraft/04-deckcraft-slides.html" target="_blank" rel="noopener">Open in browser</a></nav>
 <p class="footer-copy" lang="en-GB">© 2026 Hao Li · <a href="mailto:hli@sdu.dk">hli@sdu.dk</a> · Content <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a> · Code <a href="https://github.com/HaoLI-KU/Hao-Parents-AI-Lecture/blob/main/LICENSE" target="_blank" rel="noopener">MIT</a></p>
 </div></footer>
-<script defer src="../../../assets/ui.js?v=39902df865"></script>
+<script defer src="../../../assets/ui.js?v=ef100d2d28"></script>
 </body>
 </html>

@@ -1,7 +1,7 @@
 ---
 title: Cut phone clips into a first version
 summary: Copy a few phone clips into the workspace, have the AI pull frames and look at them, and suggest three storylines from your one-sentence theme. You pick one, the AI cuts a 60–90 second first version in the open FilmCraft window, and you watch the timeline and point out what needs changing.
-zh_hash: 26837c7929
+zh_hash: b3d49ec84d
 ---
 This lesson starts on video. The AI can **see** the picture: it pulls a few frames from each clip and looks at them, then suggests storylines from your one-sentence theme. It **can't hear** the sound — this version of FilmCraft can't transcribe audio — so the words for the narration and the captions have to come from you, spoken or typed.
 
@@ -80,6 +80,13 @@ The temporary project doesn't need saving; don't create the real project yet; wa
 ```
 
 It should report what each clip actually is, and give you three different storylines. Read them, then choose one, or change a line or two, for example "The second one, but open on the shot out of the window."
+
+<figure>
+  <img src="../../../assets/topics/artcraft/screenshots/06-filmcraft-first-cut.png"
+       alt="One frame from FilmCraft's demo footage: the sun setting over the sea, with a path of light on the water"
+       width="1600" height="900" loading="lazy">
+  <figcaption>An example of what pulling a frame shows (FilmCraft's own demo footage, a synthetic picture). In the real lesson you use your own phone clips, which never enter the repository.</figcaption>
+</figure>
 
 ### 5. Cut the first version
 

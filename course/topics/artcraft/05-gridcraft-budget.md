@@ -73,6 +73,13 @@ Harness 实际运行的命令（备查，不需要你输入）：
 - PDF 用「预览」看中文完整、表格没被裁掉；CSV 用 Numbers 打开，四行数字和合计都对；
 - `家庭预算-2026-12-改后.xlsx` 用 Excel、网页版 Excel 或 Numbers 打开：中文正常，点 D3 公式栏是 `=B3-C3`，预算合计 2100、实际 2130、差额 −30。
 
+<figure>
+  <img src="../../../assets/topics/artcraft/screenshots/05-gridcraft-budget.png"
+       alt="GridCraft 导出的中文预算 PDF：项目、预算、实际、差额四列，四行数据加合计行，合计为 2100、2130、−30"
+       width="1359" height="810" loading="lazy">
+  <figcaption>GridCraft 实际导出的预算 PDF：四行数据、差额公式和改后的合计都在。数字和项目都是虚构示例。</figcaption>
+</figure>
+
 GridCraft 官方在 Windows 上用 18 个公开合成样例加 7 个功能场景试过：保存出的 25 个文件里 24 个能直接打开、没有修复提示，但没有大规模真实语料，所以成品一定要在真正的 Excel 里打开一次。`check` 比对值、公式、数字格式、合并、表和图表，不比对字体和填充色，别期待样式完全保真。App 界面只有约 12% 是简体中文，本讲不靠界面操作。
 
 ### 6. GridCraft 出问题时先查这几件事

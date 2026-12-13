@@ -76,7 +76,14 @@ tools/wordcraft run --file output/letter.docx --cmd 'select.text={"text":"等你
 
 在「预览」里看 PDF：一页装下、中文完整、加粗的那句也在。转换时如果提示标题字体被替换（例如 Cambria 换成 Times New Roman），那是正常的字体替代，不是缺字。
 
-再用 Word、Pages 或网页版 Word 打开 `output/letter-bold.docx`，核对中文、分段和加粗。**这一步不能省**：WordCraft 官方说 DOCX 保真约 60%，也没有拿大量真实文件验证过。显示得不一样时先记下来，别急着改；要发给别人就发 PDF，版式不会跑。家里没有 Word 或 Pages，就用网页版 Word（要登录微软账号），或请家人在他们的 Word 里打开念给你听。
+再用 Word、Pages 或网页版 Word 打开 `output/letter-bold.docx`，核对中文、分段和加粗。
+
+<figure>
+  <img src="../../../assets/topics/artcraft/screenshots/03-wordcraft-letter.png"
+       alt="WordCraft 导出的中文信件 PDF 页面：标题、称呼、两段正文和单独一行的结尾，结尾一句是粗体"
+       width="1400" height="538" loading="lazy">
+  <figcaption>WordCraft 实际导出的 PDF：中文完整，最后一句「等你们回来吃饭。」是粗体。信的内容是虚构示例。</figcaption>
+</figure>**这一步不能省**：WordCraft 官方说 DOCX 保真约 60%，也没有拿大量真实文件验证过。显示得不一样时先记下来，别急着改；要发给别人就发 PDF，版式不会跑。家里没有 Word 或 Pages，就用网页版 Word（要登录微软账号），或请家人在他们的 Word 里打开念给你听。
 
 ### 5. WordCraft 出问题时先查这几件事
 
