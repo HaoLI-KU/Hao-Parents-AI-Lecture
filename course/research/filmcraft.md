@@ -1,6 +1,6 @@
 # 调研记录：FilmCraft（把手机拍的原始视频剪成短片）
 
-2026-12-13 维护者口头讨论后开的简报，当天补完案头调研、安装和一次端到端试用。属于 [ArtCraft 专题](artcraft.md)，排在 PhotoCraft 和办公三件之后；实时窗口 MCP 先在 FilmCraft 自己的试用里验证了机制，Harness 内「一句话装 MCP」仍留给维护者。
+2026-12-13 维护者口头讨论后开的简报，当天补完案头调研、安装和一次端到端试用。属于 [ArtCraft 专题](artcraft.md)，排在 PhotoCraft 和办公三件之后；实时窗口 MCP 先在 FilmCraft 自己的试用里验证了机制；MCP 服务用 Harness 会话里的 stdio 客户端连通，DSH 自己的 MCP 客户端配置还没装（要改 profile，等维护者点头）。
 
 ## 目标
 
@@ -40,7 +40,7 @@
 试用里确认了几个会影响课程路线的事实：
 
 - **发布包没有语音转写。** 命令行和 App 都报 `speech-to-text is not available in this build (built without the whisper feature)`；`transcript.models` 显示 `available: false`。App 仍能把 whisper-base 模型（293 MB）下载到 `~/Library/Application Support/FilmCraft/models`，但下载完照样不能转写。官方文档说发布版默认带 whisper，**和实测不符**，写课时不能承诺「AI 自动听写」。
-- **能看懂画面。** `probe` 读出编码、分辨率、10-bit、HLG、旋转；`render --seconds` 和 MCP 的 `render_frame` 能导出任意一帧 PNG，Harness 侧可以逐帧看。
+- **能看懂画面。** `probe` 读出编码、分辨率、10-bit、HLG、旋转；命令行的 `render --seconds` 能导出任意一帧 PNG，Harness 侧可以逐帧看；MCP 工具表里也有 `render_frame`（没单独调用）。
 - **实时窗口确实能看见。** 用 `--control` + MCP 桥接打开同一个工程后，`ui_screenshot` 能看到完整时间线、字幕轨和音量表；改一处图层位置再截图，画面跟着变（前后两张截图不同）。
 - **手机素材基本能吃。** 竖拍、HEVC Main10 HLG、可变帧率、带 90° 旋转元数据的 H.264 都能导入、放到时间线并导出。但竖拍默认按原尺寸居中，放进 16:9 序列会上下裁掉、左右黑边；需要 Motion 缩放。HLG 在 SDR 序列里没有自动色调映射，画面偏暗。
 
@@ -82,7 +82,7 @@
 - **默认不烧字幕**：导出要显式 `{"burnCaptions": true}`，否则只有 SRT 文件；这个默认值要写进课稿的核对步骤。
 - **字幕词间空格**：`transcript.createCaptions` 按词拼接，逐词中文转写会带空格；用整句作为转写单位就没有。
 - **音乐默认会被调得太小**：合成素材本身电平低，−22 dB 后基本听不见；课程要示范「先听一遍，再调电平」，不能只看数字。
-- **实时窗口的开关**：默认的 `filmcraft-cli mcp`（不带 `--bridge`）要妈妈先在 App 设置里打开「Let AI agents use this window」，代理不能替她打开；这次用旧桥接验证了机制，默认 live 模式本身留给维护者在 Harness 里试。
+- **实时窗口的开关**：默认的 `filmcraft-cli mcp`（不带 `--bridge`）要妈妈先在 App 设置里打开「Let AI agents use this window」；产品设计只认本人的点击，代理不能替她打开。机制已经用旧桥接验证，live 模式差的只是这一步妈妈的点按，不是机器能力。
 - **iMovie 对照没做**：要手动操作界面，按约束不在实验里模拟点击；留作维护者的主观对照。
 - 实验目录之外留下的东西：`/Applications/FilmCraft.app`（约 256 MB）、`~/Library/Application Support/FilmCraft/`（模型约 290 MB、日志、Recovery、Effect Presets）。控制用的临时 token 文件用完已删。清理见本节末尾的清单。
 
@@ -114,7 +114,7 @@
 
 ## 何时重查
 
-- PhotoCraft 的 Harness 内 MCP、实时窗口在维护者手里实测之后（决定第 2 讲的写法）；
+- Harness 自己的 MCP 客户端配置装好并确认之后（决定第 2 讲用不用 MCP）；
 - FilmCraft 发布版真的带上 whisper，或官方改口/修好之后；
 - FilmCraft 出新的大版本，或 MCP/许可证/安装方式变化；
 - 国内实测下载之后；

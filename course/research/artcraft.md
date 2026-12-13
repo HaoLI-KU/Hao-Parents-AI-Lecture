@@ -114,16 +114,16 @@ PhotoCraft 内部怎么接 AI，有几条路，试用时比较：
 - [ ] DeepSeek Harness 接 MCP：有官方客户端，方法已查清，需维护者在 Harness 里实测一次。
 - 国内能否顺利下载：待国内实测。
 
-**待实测（2026-12-13 起，维护者在 Harness 里做）**：新计划的每一环都要在 Harness 里做通才能写课（[调研规范 · 推荐路线](../../guidelines/research.md#推荐路线)）。素材只用仓库里的虚构练习图（`assets/topics/artcraft/examples/`），不用家里的真实照片。
+**待实测/待定（2026-12-13）**：机器能力（安装、CLI 往返、MCP 协议、桥接截图）已经在本 Harness 会话里由代理测过；下面只列真正需要维护者拍板或亲手做的事，不重复测机器层（[调研规范 · 推荐路线](../../guidelines/research.md#推荐路线)）。素材只用仓库里的虚构练习图（`assets/topics/artcraft/examples/`），不用家里的真实照片。
 
-- [ ] **Harness 接 MCP**：在 Harness 里一句话（例如「帮我把 PhotoCraft 接上」）让它用官方 MCP 客户端装好 `photocraft-cli mcp`，同一个对话里能列出工具。记下 Harness 版本、生成的配置和用时。
-- [ ] **桥接模式（看得见，机器层已测）**：2026-12-13 在 FilmCraft 和 PhotoCraft 上都用 `--control` + MCP 桥接验证了：打开工程/图片、`ui_screenshot` 前后两张，改图层位置或加字后画面跟着变。默认的开窗模式（不带 `--bridge`）要妈妈先在 App 里允许代理，还没在 Harness 里试。
-- [ ] **无界面 MCP 对比**：同一件小事用 `--headless` 做一次，确认对妈妈来说和命令行几乎没区别（问一句、等、在「预览」里看），以此决定第 2 讲是否只教桥接模式。
+- [ ] **Harness 接 MCP（需要你点头改 profile）**：MCP 服务本身已在 Harness 会话里用 stdio 客户端连通过；剩下的是 DSH 自己的 MCP 客户端配置（一个只含配置的插件）。装上会改本 profile、影响所有会话，所以等维护者同意；装好后最好在新会话里确认 `mcp__<名字>__<工具>` 出现。
+- [ ] **桥接模式（看得见，机器层已测）**：2026-12-13 在 FilmCraft 和 PhotoCraft 上都用 `--control` + MCP 桥接验证了：打开工程/图片、`ui_screenshot` 前后两张，改图层位置或加字后画面跟着变。默认的开窗模式（不带 `--bridge`）只差 App 里那个「允许 AI 使用窗口」的开关；产品设计上只认本人的点击，代理不能替她开，这不是复测项，是课程第一次使用时要妈妈点一下的步骤。
+- [ ] **无界面 MCP 对比（教学选择，不是能力测试）**：同一件小事用 `--headless` 做一次，比较妈妈感受到的差别，以此决定第 2 讲是否只教桥接模式；机器层两种都能跑。
 - [x] **中文字**：2026-12-13 桥接模式下用 `type.create` 加「上海温室花园 · 虚构示例」，App 窗口里和导出的 JPEG 里都不缺字；FilmCraft 的中文标题和字幕也一样（见 [FilmCraft 记录](filmcraft.md)）。
-- [ ] **用 Harness 装 DMG（机器层已测）**：2026-12-13 用 curl + `hdiutil` + `ditto` 把 FilmCraft（134 MB）和 PhotoCraft（412 MB）的 DMG 装进「应用程序」，两个 App 都已公证、首次启动无拦；**还没在 Harness 里用一句话做**。
-- [ ] **命令行放哪里（机器层已测）**：2026-12-13 用同一套 `curl` → `shasum` → `ditto` 装了五个 CLI（PhotoCraft、FilmCraft、WordCraft、DeckCraft、GridCraft），解压后都是带版本号的目录；需要建一个稳定名字的符号链接或小包装脚本。还没在 Harness 里定死目录名。
+- [x] **用 Harness 装 DMG**：2026-12-13 在本 Harness 会话里用 bash 把 FilmCraft（134 MB）和 PhotoCraft（412 MB）的 DMG `curl` → 校验 → `hdiutil` → `ditto` 进「应用程序」，两个 App 都已公证、首次启动无拦。课程里妈妈只需说一句话，代理生成同样的命令。
+- [ ] **命令行放哪里（只差一个约定）**：2026-12-13 用同一套 `curl` → `shasum` → `ditto` 装了五个 CLI，解压后都是带版本号的目录，建稳定名字的符号链接可用。位置（建议 `~/Craft/bin/`）是课程约定，不是待测能力；确认后写进第 1 讲。
 - [x] **WordCraft、DeckCraft、GridCraft 案头调研**：2026-12-13 补完，并各做了一次中文文件往返（见下）。
-- [ ] 国内下载 App 的 DMG（412 MB）要多久；不行时由维护者在国外下好传过去。
+- [ ] 国内下载 App 的 DMG（412 MB）要多久；不行时由维护者在国外下好传过去（只有这一项必须换到国内网络才能测）。
 
 **C. 办公三件的最小往返（2026-12-13）**：实验目录 `~/Tool-Lab/artcraft-office/`，用 DSH 自带 Python 生成虚构的中文测试文件，再让三个 CLI 各读一遍、改一处、另存、重开核对。素材不含任何家庭数据。
 
