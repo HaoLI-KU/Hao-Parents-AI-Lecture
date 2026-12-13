@@ -1,0 +1,12 @@
+- insert:
+    - id: filmcraft-mcp
+      name: '@deepseek-ai/dsh-mcp-client'
+      config:
+        serverName: filmcraft
+        transport: stdio
+        command: /bin/sh
+        args:
+          - -c
+          - 'FILMCRAFT_CONTROL_TOKEN=$(cat "$HOME/Film-Work/tools/mcp/token") exec "$HOME/Film-Work/tools/filmcraft" mcp --bridge 127.0.0.1:9886'
+        failOnStartupError: false
+        startupTimeoutMs: 20000

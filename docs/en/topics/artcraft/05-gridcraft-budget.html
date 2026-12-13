@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="en-GB" data-page-dir="en/topics/artcraft/" data-page-path="en/topics/artcraft/05-gridcraft-budget.html">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Build a monthly budget with GridCraft · Mac &amp; AI Lessons for Mum and Dad</title>
+<meta name="description" content="Install GridCraft&#x27;s app and command-line tool the way the photo lesson installed PhotoCraft, have the AI build a four-item monthly budget from a blank workbook (budget, actual, difference formula, totals), read the numbers back with cat and eval and verify them with check, change one actual figure and watch the formulas update, then export a PDF and CSV and open the workbook in Excel or Numbers.">
+<meta name="theme-color" content="#f7f6f2">
+<link rel="alternate" hreflang="zh-CN" href="https://haoli-ku.github.io/Hao-Parents-AI-Lecture/topics/artcraft/05-gridcraft-budget.html">
+<link rel="alternate" hreflang="en-GB" href="https://haoli-ku.github.io/Hao-Parents-AI-Lecture/en/topics/artcraft/05-gridcraft-budget.html">
+<link rel="alternate" hreflang="x-default" href="https://haoli-ku.github.io/Hao-Parents-AI-Lecture/topics/artcraft/05-gridcraft-budget.html">
+<script data-embed-nav>
+(function () {
+  var site = "https://haoli-ku.github.io/Hao-Parents-AI-Lecture/";
+  var dir = "en/topics/artcraft/";
+  var embedded = false;
+  try { embedded = window.top !== window.self; } catch (error) { embedded = true; }
+  if (!embedded) return;
+  var base = document.createElement("base");
+  base.href = site + dir;
+  document.head.appendChild(base);
+  document.addEventListener("click", function (event) {
+    if (event.button !== 0 || event.defaultPrevented || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+    var link = event.target && event.target.closest ? event.target.closest("a[href]") : null;
+    if (!link || link.hasAttribute("download")) return;
+    if (link.target && link.target !== "_self") return;
+    var href = link.getAttribute("href");
+    if (!href || href.charAt(0) === "#" || /^(?:[a-z][a-z0-9+.-]*:|\/\/)/i.test(href)) return;
+    event.preventDefault();
+    window.location.assign(new URL(href, site + dir).href);
+  }, true);
+})();
+</script>
+<script>window.courseStrings = {"menu_open": "Open navigation menu", "menu_close": "Close navigation menu", "copy": "Copy", "copied": "Copied", "copy_failed": "Please select it manually", "status_draft": "Draft", "status_followup": "Follow-up", "topic": "Topic", "lesson_n": "Lesson {n}", "sections_found": "Found {n} section|Found {n} sections", "search_index_missing": "The search index didn't load. Please refresh the page.", "search_type": "Type a keyword to start searching.", "search_none": "Nothing found."};</script>
+<link rel="icon" href="../../../assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../../assets/style.css?v=d911c97adb">
+</head>
+<body class="page-session route-both">
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header" data-site-header>
+<div class="wrap header-inner">
+<a class="brand" href="../../index.html"><span class="brand-mark" aria-hidden="true">AI</span><span class="brand-text"><span class="brand-name">AI Lessons for Mum & Dad</span><span class="brand-role">Family course</span></span></a>
+<nav class="site-nav" id="siteNav" aria-label="Main navigation"><a href="../../index.html">Home</a><a href="../../topics/index.html" class="is-active" aria-current="true">Topics</a><a href="../../dad/index.html">Dad</a><a href="../../mom/index.html">Mum</a><a href="../../gallery/index.html">Odds & Ends</a></nav>
+<form class="header-search" action="../../search.html" method="get" role="search">
+<label class="sr-only" for="header-q">Search the course</label>
+<input id="header-q" name="q" type="search" placeholder="Search the course" autocomplete="off">
+<button type="submit">Search</button>
+</form>
+<nav class="lang-switch" aria-label="Language"><a href="../../../topics/artcraft/05-gridcraft-budget.html" hreflang="zh-CN" lang="zh-CN" title="中文">中文</a><a href="../../../en/topics/artcraft/05-gridcraft-budget.html" hreflang="en-GB" lang="en-GB" title="English" aria-current="true">EN</a></nav>
+<button class="menu-toggle" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="siteNav"><span class="menu-icon" aria-hidden="true"></span></button>
+</div>
+</header>
+<main id="main"><article class="lesson-page route-both"><div class="wrap">
+<nav class="breadcrumb" aria-label="Breadcrumb"><a href="../../index.html">Home</a><span aria-hidden="true">/</span><a href="../index.html">Topics</a><span aria-hidden="true">/</span><a href="index.html">Letting AI touch up photos, documents and videos</a><span aria-hidden="true">/</span><span>Lesson 5</span></nav>
+<header class="lesson-hero">
+<p class="eyebrow">Topic · Letting AI touch up photos, documents and videos · Lesson 5 · Both</p>
+<h1>Build a monthly budget with GridCraft</h1>
+<p class="lesson-summary">Install GridCraft&#x27;s app and command-line tool the way the photo lesson installed PhotoCraft, have the AI build a four-item monthly budget from a blank workbook (budget, actual, difference formula, totals), read the numbers back with cat and eval and verify them with check, change one actual figure and watch the formulas update, then export a PDF and CSV and open the workbook in Excel or Numbers.</p>
+</header>
+<div class="lesson-layout">
+<aside class="toc" aria-label="Steps in this lesson"><p class="toc-title">Steps in this lesson</p><nav class="toc-nav"><a href="#step-1"><span class="toc-num">01</span><span>Create the spreadsheet workspace</span></a><a href="#step-2"><span class="toc-num">02</span><span>Install GridCraft&#x27;s app and command-line tool</span></a><a href="#step-3"><span class="toc-num">03</span><span>Build the budget from a blank workbook, then read the numbers back</span></a><a href="#step-4"><span class="toc-num">04</span><span>Change one actual figure and watch the formulas follow</span></a><a href="#step-5"><span class="toc-num">05</span><span>Export a PDF and CSV, then open the workbook in Excel or Numbers</span></a><a href="#step-6"><span class="toc-num">06</span><span>If something goes wrong, check these first</span></a><a href="#step-7"><span class="toc-num">07</span><span>Checklist</span></a></nav></aside>
+<div class="lesson-body" id="session"><p>The install routine from <a href="../../topics/artcraft/01-install-and-first-photo.html">Lesson 1 of the photo topic</a> comes back here, this time for a spreadsheet tool. By the end you'll have a four-item monthly budget: budget, actual and difference for each item, with totals worked out by formulas. Change one actual figure and the difference and totals follow by themselves. Finish <a href="../../topics/artcraft/02-one-sentence-edits.html">Edit a photo with one sentence</a> (photo Lesson 2) first.</p>
+<p>GridCraft reads and writes <code>.xlsx</code> files and works much like Excel; <code>gridcraft-cli</code> is the same tool without a window, and Harness uses it to build the sheet, edit it and work out formulas. Open the finished file in Excel, Excel for the web or Numbers to check it. The command block is a record of what Harness actually runs, for reference; you don't need to type it. The items and amounts are made up, and all amounts are in yuan.</p>
+<h2 id="step-1">1. Create the spreadsheet workspace</h2>
+<p>Start a new Harness conversation and send this:</p>
+<div class="prompt"><div class="prompt-head"><span class="prompt-label">Prompt</span><button class="prompt-copy" type="button" aria-label="Copy prompt">Copy</button></div><pre><code class="language-text">Please create a spreadsheet workspace ~/Sheet-Work/ in my home folder, with tools/ and output/ inside.
+Then write ~/Sheet-Work/AGENTS.md with four rules: only edit copies, and never overwrite an original; finished files go only in output/; after any change run check and report the result; when you're done, report the paths and open output/.
+Create only these two folders and this one file. When you're done, list what's in ~/Sheet-Work/ and read AGENTS.md back to me.
+</code></pre></div>
+<p>Check it yourself: <code>output/</code> is for finished files, <code>tools/</code> for the command-line tool, and the four rules match what you sent.</p>
+<h2 id="step-2">2. Install GridCraft's app and command-line tool</h2>
+<p><strong>Start a new conversation with <code>~/Sheet-Work</code> as the workspace</strong> and send this:</p>
+<div class="prompt"><div class="prompt-head"><span class="prompt-label">Prompt</span><button class="prompt-copy" type="button" aria-label="Copy prompt">Copy</button></div><pre><code class="language-text">Please install GridCraft the same way Lesson 1 installed PhotoCraft:
+1. Find the latest release at https://github.com/storytold/gridcraft/releases/latest. Use curl to download the macOS Universal DMG (about 104.5 MB), the command-line zip (about 21 MB; its name looks like gridcraft-cli-0.20.0-macos-universal.zip) and SHA256SUMS.txt into ~/Downloads. Don't download anything that's already there.
+2. Check the DMG and the zip with shasum -a 256 against the matching lines in SHA256SUMS.txt. If they differ, stop and tell me. Then mount the DMG, copy GridCraft.app into Applications, and eject the disk image.
+3. Unzip into tools/ (keep the licence files) and make a wrapper script tools/gridcraft that uses exec to call the gridcraft-cli you unzipped, passing the arguments through unchanged. Make it executable.
+4. Run tools/gridcraft --version. If macOS blocks the command-line tool, remove the quarantine flag from that file only; the app is notarised, so leave it alone.
+Only change tools/ and these files in ~/Downloads. When you're done, report the version number, whether the two hashes match, whether the app is in Applications, and what's in tools/.
+</code></pre></div>
+<p>Check it yourself: the DMG and zip hashes match their lines in SHA256SUMS.txt; the version reads <code>gridcraft-cli 0.20.0</code> (a newer release will have higher numbers); <code>tools/</code> contains <code>gridcraft</code> and a folder with the version in its name. The DMG is about 104.5 MB and the command-line zip about 21 MB, both from GitHub. If the download is slow or fails in China, ask a family member abroad to fetch all three files and send them; put them in Downloads and send the prompt again.</p>
+<h2 id="step-3">3. Build the budget from a blank workbook, then read the numbers back</h2>
+<div class="prompt"><div class="prompt-head"><span class="prompt-label">Prompt</span><button class="prompt-copy" type="button" aria-label="Copy prompt">Copy</button></div><pre><code class="language-text">Please create a monthly budget workbook and save it as output/budget-2026-12.xlsx: column A item, B budget, C actual, D difference.
+Four items: 买菜 (groceries) 1200/1180, 交通 (transport) 300/320, 娱乐 (fun) 200/150, 水电 (utilities) 400/410. In column D use the formula budget minus actual.
+Row 1 is the title 家庭预算（虚构）, &quot;household budget (fictional)&quot;. Row 2 is the header row: 项目, 预算, 实际, 差额. Row 7 is the total row, with B7, C7 and D7 each using SUM over the four rows above.
+When it's saved, read A1:D7 back to me with cat, then work out D4, B7, C7 and D7 with eval and tell me each result. Don't change any files.
+</code></pre></div>
+<p>The totals should be 2100 / 2060 / 40. Transport at −20 and utilities at −10 are negative, which means overspent; a positive difference is money left over. It should report D4 as −20, B7 as 2100, C7 as 2060 and D7 as 40. Check one yourself: 300 − 320 = −20.</p>
+<h2 id="step-4">4. Change one actual figure and watch the formulas follow</h2>
+<div class="prompt"><div class="prompt-head"><span class="prompt-label">Prompt</span><button class="prompt-copy" type="button" aria-label="Copy prompt">Copy</button></div><pre><code class="language-text">Please change the actual spend on 买菜 (groceries) in output/budget-2026-12.xlsx from 1180 to 1250 and save it as output/budget-2026-12-revised.xlsx. Don't overwrite the original file.
+Then run check on the new file and read A1:D7 back to me with cat.
+</code></pre></div>
+<p>Expect the groceries difference to become −50, and the totals to become 2130 and −30; <code>check</code> should report 7 formulas checked, 7 matched, and <code>round trip: all equal</code>.</p>
+<p>Here is what Harness actually runs (for reference; you don't type it):</p>
+<pre><code class="language-sh">~/Sheet-Work/tools/gridcraft run --in output/budget-2026-12.xlsx --cmd 'cell.set={&quot;cell&quot;:&quot;C3&quot;,&quot;input&quot;:1250}' --out output/budget-2026-12-revised.xlsx --print A1:D7
+~/Sheet-Work/tools/gridcraft check output/budget-2026-12-revised.xlsx
+~/Sheet-Work/tools/gridcraft cat output/budget-2026-12-revised.xlsx --range A1:D7
+</code></pre>
+<p>Check it yourself: both files are in <code>output/</code>, and the original <code>budget-2026-12.xlsx</code> still shows 1180.</p>
+<h2 id="step-5">5. Export a PDF and CSV, then open the workbook in Excel or Numbers</h2>
+<div class="prompt"><div class="prompt-head"><span class="prompt-label">Prompt</span><button class="prompt-copy" type="button" aria-label="Copy prompt">Copy</button></div><pre><code class="language-text">Please export the revised workbook to output/ as a PDF (the current sheet only) and a CSV (the displayed values), then open output/.
+</code></pre></div>
+<ul>
+<li>Open the PDF in Preview: the Chinese text is complete and the table isn't cut off.</li>
+<li>Open the CSV in Numbers: the four rows and the totals are all there.</li>
+<li>Open <code>budget-2026-12-revised.xlsx</code> in Excel, Excel for the web or Numbers: the Chinese is fine, clicking D3 shows <code>=B3-C3</code> in the formula bar, and the totals read 2130 and −30.</li>
+</ul>
+<p>GridCraft's own notes say it was tried on Windows with 18 public synthetic fixtures plus 7 feature scenarios: 24 of the 25 saved files opened without a repair prompt, and there is no large real-world test set. So always open the finished workbook in real Excel once. <code>check</code> compares values, formulas, number formats, merged cells, tables and charts, but not fonts or fill colours, so don't expect the styling to survive perfectly. Only about 12% of the app's interface is in Simplified Chinese; this lesson doesn't rely on the interface.</p>
+<h2 id="step-6">6. If something goes wrong, check these first</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>What you see</th>
+<th>Try this first</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>The download is slow or fails</td>
+<td>Ask a family member abroad to send the DMG, the zip and <code>SHA256SUMS.txt</code>; put them in Downloads and send step 2 again</td>
+</tr>
+<tr>
+<td>The hashes don't match</td>
+<td>The file didn't download completely; delete it and download again. Don't skip the check</td>
+</tr>
+<tr>
+<td>The app or the command-line tool won't open</td>
+<td>Check that both came from the release and that the app is in Applications; if the command-line tool is blocked, remove the quarantine flag from <code>gridcraft-cli</code> only</td>
+</tr>
+<tr>
+<td>Excel offers to repair the file</td>
+<td>Send the exact message to the AI, keep the original and make another copy before changing anything</td>
+</tr>
+<tr>
+<td>Chinese characters are missing or show as boxes</td>
+<td>Ask the AI to confirm it wrote Chinese, redo it with the system font PingFang SC, then look again in Excel</td>
+</tr>
+<tr>
+<td>The formulas don't update</td>
+<td>Ask the AI to work them out with <code>eval</code>; if <code>check</code> reports a mismatch, fix the formula rather than typing in a number</td>
+</tr>
+<tr>
+<td>The AI says it can't find a file</td>
+<td>Check that the conversation's workspace is <code>~/Sheet-Work</code>, then ask it to list <code>output/</code></td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="step-7">Checklist</h2>
+<ul>
+<li class="task"><span class="task-box" aria-hidden="true"></span><span class="task-text"><code>~/Sheet-Work/</code> contains <code>tools/</code>, <code>output/</code> and the four-rule <code>AGENTS.md</code>.</span></li>
+<li class="task"><span class="task-box" aria-hidden="true"></span><span class="task-text">The hashes match and <code>tools/gridcraft --version</code> shows 0.20.0.</span></li>
+<li class="task"><span class="task-box" aria-hidden="true"></span><span class="task-text">The budget has four items with totals of 2100 / 2060 / 40, and a negative difference means overspent.</span></li>
+<li class="task"><span class="task-box" aria-hidden="true"></span><span class="task-text">After the change the totals are 2130 / −30, and <code>check</code> matches all 7 formulas with no round-trip difference.</span></li>
+<li class="task"><span class="task-box" aria-hidden="true"></span><span class="task-text">The PDF and CSV exported, and I looked at them in Preview and Numbers; I opened the xlsx in Excel or Excel for the web and the Chinese, formulas and totals were all correct.</span></li>
+</ul>
+<p>Previous lesson: <a href="../../topics/artcraft/04-deckcraft-slides.html">Build a three-slide family presentation with DeckCraft</a>. The prerequisite is <a href="../../topics/artcraft/02-one-sentence-edits.html">Edit a photo with one sentence</a> (photo Lesson 2), and the install routine is in <a href="../../topics/artcraft/01-install-and-first-photo.html">Install PhotoCraft and edit your first photo</a>. For reference: <a href="https://getartcraft.com/apps/gridcraft" target="_blank" rel="noopener">GridCraft website</a> · <a href="https://github.com/storytold/gridcraft/releases/latest" target="_blank" rel="noopener">Latest release</a> · <a href="https://github.com/storytold/gridcraft" target="_blank" rel="noopener">GitHub repository</a></p></div>
+</div>
+<nav class="lesson-pager" aria-label="Lesson navigation">
+<a class="pager-link" href="04-deckcraft-slides.html"><span class="pager-label">Previous lesson</span><span class="pager-title">Lesson 4 · Make a three-page family presentation with DeckCraft</span></a>
+<a class="pager-link pager-home" href="index.html"><span class="pager-label">Topic</span><span class="pager-title">Back to Letting AI touch up photos, documents and videos</span></a>
+<a class="pager-link" href="06-filmcraft-first-cut.html"><span class="pager-label">Next lesson</span><span class="pager-title">Lesson 6 · Cut phone clips into a first version</span></a>
+</nav>
+</div></article></main>
+<footer class="site-footer"><div class="wrap footer-inner">
+<div class="footer-brand"><span class="brand-mark" aria-hidden="true">AI</span><span><strong>Mac & AI Lessons for Mum and Dad</strong><small>A family course · Updated as we go</small></span></div>
+<nav class="footer-nav" aria-label="Footer navigation"><a href="../../index.html">Home</a><a href="../../topics/index.html">Topics</a><a href="../../dad/index.html">Dad</a><a href="../../mom/index.html">Mum</a><a href="../../gallery/index.html">Odds & Ends</a><a href="../../search.html">Search</a><a href="https://haoli-ku.github.io/Hao-Parents-AI-Lecture/en/topics/artcraft/05-gridcraft-budget.html" target="_blank" rel="noopener">Open in browser</a></nav>
+<p class="footer-copy" lang="en-GB">© 2026 Hao Li · <a href="mailto:hli@sdu.dk">hli@sdu.dk</a> · Content <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a> · Code <a href="https://github.com/HaoLI-KU/Hao-Parents-AI-Lecture/blob/main/LICENSE" target="_blank" rel="noopener">MIT</a></p>
+</div></footer>
+<script defer src="../../../assets/ui.js?v=d911c97adb"></script>
+</body>
+</html>

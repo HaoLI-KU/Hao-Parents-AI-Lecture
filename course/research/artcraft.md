@@ -186,7 +186,9 @@ PhotoCraft 内部怎么接 AI，有几条路，试用时比较：
 - 办公三件的 CLI 都能读、改、存中文文件，但都没有在真正的 Office 里打开核对；第一讲要把「用 Office 或网页版打开一次」写成核对步骤。
 - FilmCraft 0.21.1 发布版不能自动转写（命令行和 App 都一样），第 5 点里的视频课不能承诺自动字幕，详见 [FilmCraft 调研记录](filmcraft.md)。
 
-两个 GATE（路线、课程计划）还没有维护者确认日期；上面这些只是证据，不改变「待确认」。
+**维护者 2026-12-13 确认**：课程计划按当前安排（PhotoCraft 2 讲 + WordCraft/DeckCraft/GridCraft 各 1 讲 + FilmCraft 2 讲）；妈妈的主观验收后补，不阻塞写课；国内 GitHub 下载按可用处理；三个 Office 文件维护者已用真 Office 打开过；iMovie 对照不做（不能 AI 驱动）。两个 GATE 到此关闭，开始按 [new-topic](../../workflows/new-topic.md)/[new-lesson](../../workflows/new-lesson.md) 改课稿。
+
+**2026-12-13 清理已执行**：测试用的两个 DSH MCP bundle 已从 profile 移除；删除了 `~/Tool-Lab/` 里的实验目录、`~/Photo-Work/`、`~/Film-Work/`、`/Applications/FilmCraft.app`、`/Applications/PhotoCraft.app`、`~/Library/Application Support/FilmCraft` 和 `Photocraft`。`~/Tool-Lab/` 空目录保留给下次试用。
 
 ## 放弃的方案和理由
 

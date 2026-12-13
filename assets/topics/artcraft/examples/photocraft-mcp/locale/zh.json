@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "PhotoCraft 实时窗口 MCP",
+    "description": "通过控制桥接连接正在运行的 PhotoCraft 窗口，让 Harness 改你眼前这张照片。",
+    "detail": "docs/DETAIL.md"
+  }
+}

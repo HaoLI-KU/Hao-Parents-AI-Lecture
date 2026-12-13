@@ -1,0 +1,213 @@
+<!doctype html>
+<html lang="zh-CN" data-page-dir="topics/artcraft/" data-page-path="topics/artcraft/06-filmcraft-first-cut.html">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>把手机视频剪成初版 · 爸妈的 Mac 与 AI 课</title>
+<meta name="description" content="把几段手机视频复制进工作区，让 AI 抽帧看画面、按你的一句话主题提三条故事线；你选一条，AI 在开着的 FilmCraft 窗口里剪出 60–90 秒初版，你看着时间线指出要改的地方。">
+<meta name="theme-color" content="#f7f6f2">
+<link rel="alternate" hreflang="zh-CN" href="https://haoli-ku.github.io/Hao-Parents-AI-Lecture/topics/artcraft/06-filmcraft-first-cut.html">
+<link rel="alternate" hreflang="en-GB" href="https://haoli-ku.github.io/Hao-Parents-AI-Lecture/en/topics/artcraft/06-filmcraft-first-cut.html">
+<link rel="alternate" hreflang="x-default" href="https://haoli-ku.github.io/Hao-Parents-AI-Lecture/topics/artcraft/06-filmcraft-first-cut.html">
+<script data-embed-nav>
+(function () {
+  var site = "https://haoli-ku.github.io/Hao-Parents-AI-Lecture/";
+  var dir = "topics/artcraft/";
+  var embedded = false;
+  try { embedded = window.top !== window.self; } catch (error) { embedded = true; }
+  if (!embedded) return;
+  var base = document.createElement("base");
+  base.href = site + dir;
+  document.head.appendChild(base);
+  document.addEventListener("click", function (event) {
+    if (event.button !== 0 || event.defaultPrevented || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+    var link = event.target && event.target.closest ? event.target.closest("a[href]") : null;
+    if (!link || link.hasAttribute("download")) return;
+    if (link.target && link.target !== "_self") return;
+    var href = link.getAttribute("href");
+    if (!href || href.charAt(0) === "#" || /^(?:[a-z][a-z0-9+.-]*:|\/\/)/i.test(href)) return;
+    event.preventDefault();
+    window.location.assign(new URL(href, site + dir).href);
+  }, true);
+})();
+</script>
+<script>window.courseStrings = {"menu_open": "打开导航菜单", "menu_close": "关闭导航菜单", "copy": "复制", "copied": "已复制", "copy_failed": "请手动选择", "status_draft": "草稿", "status_followup": "后续课", "topic": "专题", "lesson_n": "第 {n} 讲", "sections_found": "找到 {n} 个段落", "search_index_missing": "搜索索引没有加载，请刷新页面。", "search_type": "输入关键词开始搜索。", "search_none": "没有找到相关内容。"};</script>
+<link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../assets/style.css?v=d911c97adb">
+</head>
+<body class="page-session route-mom">
+<a class="skip-link" href="#main">跳到正文</a>
+<header class="site-header" data-site-header>
+<div class="wrap header-inner">
+<a class="brand" href="../../index.html"><span class="brand-mark" aria-hidden="true">AI</span><span class="brand-text"><span class="brand-name">爸妈的 AI 课</span><span class="brand-role">家庭课程</span></span></a>
+<nav class="site-nav" id="siteNav" aria-label="主导航"><a href="../../index.html">首页</a><a href="../../topics/index.html" class="is-active" aria-current="true">专题</a><a href="../../dad/index.html">爸爸</a><a href="../../mom/index.html">妈妈</a><a href="../../gallery/index.html">拾趣</a></nav>
+<form class="header-search" action="../../search.html" method="get" role="search">
+<label class="sr-only" for="header-q">搜索课程</label>
+<input id="header-q" name="q" type="search" placeholder="搜索课程" autocomplete="off">
+<button type="submit">搜索</button>
+</form>
+<nav class="lang-switch" aria-label="语言"><a href="../../topics/artcraft/06-filmcraft-first-cut.html" hreflang="zh-CN" lang="zh-CN" title="中文" aria-current="true">中文</a><a href="../../en/topics/artcraft/06-filmcraft-first-cut.html" hreflang="en-GB" lang="en-GB" title="English">EN</a></nav>
+<button class="menu-toggle" type="button" aria-label="打开导航菜单" aria-expanded="false" aria-controls="siteNav"><span class="menu-icon" aria-hidden="true"></span></button>
+</div>
+</header>
+<main id="main"><article class="lesson-page route-mom"><div class="wrap">
+<nav class="breadcrumb" aria-label="面包屑"><a href="../../index.html">首页</a><span aria-hidden="true">/</span><a href="../index.html">专题</a><span aria-hidden="true">/</span><a href="index.html">让 AI 帮你修图、做文档和剪片</a><span aria-hidden="true">/</span><span>第 6 讲</span></nav>
+<header class="lesson-hero">
+<p class="eyebrow">专题 · 让 AI 帮你修图、做文档和剪片 · 第 6 讲 · 妈妈</p>
+<h1>把手机视频剪成初版</h1>
+<p class="lesson-summary">把几段手机视频复制进工作区，让 AI 抽帧看画面、按你的一句话主题提三条故事线；你选一条，AI 在开着的 FilmCraft 窗口里剪出 60–90 秒初版，你看着时间线指出要改的地方。</p>
+</header>
+<div class="lesson-layout">
+<aside class="toc" aria-label="本节步骤"><p class="toc-title">本节步骤</p><nav class="toc-nav"><a href="#step-1"><span class="toc-num">01</span><span>建视频工作区</span></a><a href="#step-2"><span class="toc-num">02</span><span>装 FilmCraft App 和命令行</span></a><a href="#step-3"><span class="toc-num">03</span><span>接上实时窗口（MCP）</span></a><a href="#step-4"><span class="toc-num">04</span><span>让 AI 先看懂素材</span></a><a href="#step-5"><span class="toc-num">05</span><span>剪出初版</span></a><a href="#step-6"><span class="toc-num">06</span><span>在窗口里指出要改的地方</span></a><a href="#step-7"><span class="toc-num">07</span><span>出问题时先查这几件事</span></a><a href="#step-8"><span class="toc-num">08</span><span>检查清单</span></a></nav></aside>
+<div class="lesson-body" id="session"><p>这一讲开始剪视频。AI 能<strong>看</strong>画面：它会把每段视频抽几帧出来看，再按你的一句话主题提故事线。它<strong>听不见</strong>声音——这一版 FilmCraft 不能自动转写，所以旁白和字幕的文字要由你说或写给它。</p>
+<p>需要准备：</p>
+<ul>
+<li>3–5 段手机随手拍的视频（每段几秒到十几秒），先复制进 <code>~/Film-Work/clips/</code>，原文件留在手机或相册里不动；</li>
+<li>一句话说清想要的主题和感觉，例如「去年冬天在上海散步，安静一点，结尾温暖」。</li>
+</ul>
+<h2 id="step-1">1. 建视频工作区</h2>
+<p>新开一个 Harness 会话，发：</p>
+<div class="prompt"><div class="prompt-head"><span class="prompt-label">提示词</span><button class="prompt-copy" type="button" aria-label="复制提示词">复制</button></div><pre><code class="language-text">请在我的个人文件夹里建一个视频工作区 ~/Film-Work/，里面建 tools、clips、projects、output 四个文件夹，再在 tools 里建 mcp 文件夹。
+只建文件夹，不要动其他文件。做完列出 ~/Film-Work/ 里有什么。
+</code></pre></div>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>文件夹</th>
+<th>放什么</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>clips/</code></td>
+<td>要剪的原始视频，<strong>只读</strong>，不移动、不覆盖</td>
+</tr>
+<tr>
+<td><code>projects/</code></td>
+<td>FilmCraft 工程文件（<code>.fcproj</code>）</td>
+</tr>
+<tr>
+<td><code>output/</code></td>
+<td>导出的 MP4</td>
+</tr>
+<tr>
+<td><code>tools/</code></td>
+<td>FilmCraft 命令行和 MCP 配置</td>
+</tr>
+</tbody>
+</table></div>
+<p>把手机里的视频用「隔空投送」发到 Mac，再让 Harness 复制进 <code>clips/</code>；告诉它只复制，不要改原文件。</p>
+<h2 id="step-2">2. 装 FilmCraft App 和命令行</h2>
+<p><strong>新开一个 Harness 会话，工作区选 <code>~/Film-Work</code></strong>，发：</p>
+<div class="prompt"><div class="prompt-head"><span class="prompt-label">提示词</span><button class="prompt-copy" type="button" aria-label="复制提示词">复制</button></div><pre><code class="language-text">请帮我安装 FilmCraft，两个都要：有窗口的 App 和命令行 filmcraft-cli。
+1. 在 https://github.com/storytold/filmcraft/releases/latest 找到最新版本，用 curl 把三个文件下载到 ~/Downloads：
+   FilmCraft 的 DMG（文件名像 filmcraft-&lt;版本&gt;-macos-universal.dmg）、
+   命令行包（filmcraft-cli-&lt;版本&gt;-macos-universal.zip）、
+   校验文件 SHA256SUMS.txt。如果已经在 ~/Downloads 里，就不要再下载。
+2. 用 shasum -a 256 分别核对 DMG 和 zip；有一个不一致就停下告诉我。
+3. 用 hdiutil 挂载 DMG，把 FilmCraft.app 用 ditto 拷进 /Applications，再推出 DMG。
+4. 把命令行包解压到 ~/Film-Work/tools/，建包装脚本 ~/Film-Work/tools/filmcraft：用 exec 调用解压出来的 filmcraft-cli，参数原样传过去；加上可执行权限。
+5. 运行 tools/filmcraft --version 和 open -a FilmCraft。
+只改 /Applications、~/Film-Work/tools/ 和 ~/Downloads 里的这几个文件。
+做完告诉我版本号、两行哈希是否一样、App 能不能打开。
+</code></pre></div>
+<p>亲手核对：哈希一致；版本像 <code>filmcraft-cli 0.21.1</code>；FilmCraft 窗口能打开。App 约 134 MB、命令行约 103 MB。</p>
+<h2 id="step-3">3. 接上实时窗口（MCP）</h2>
+<p>下载课程配置：<a href="../../assets/topics/artcraft/examples/filmcraft-mcp.zip" download>filmcraft-mcp.zip</a>。然后在 Harness 里说：</p>
+<div class="prompt"><div class="prompt-head"><span class="prompt-label">提示词</span><button class="prompt-copy" type="button" aria-label="复制提示词">复制</button></div><pre><code class="language-text">请把 FilmCraft 接到 Harness 的 MCP 客户端，用实时窗口（桥接）：
+1. 把「下载」里的 filmcraft-mcp.zip 解压，复制到 ~/Film-Work/tools/mcp/，不改内容。
+2. 先生成控制 token：python3 -c 'import secrets;print(secrets.token_hex(32))' &gt; ~/Film-Work/tools/mcp/token
+   再用它启动 FilmCraft：
+   FILMCRAFT_CONTROL_TOKEN=$(cat ~/Film-Work/tools/mcp/token) /Applications/FilmCraft.app/Contents/MacOS/FilmCraft --control 9886 &amp;
+   等窗口出现。
+3. 用你的插件管理器安装 ~/Film-Work/tools/mcp/filmcraft-mcp，直到出现 mcp__filmcraft__ 开头的工具。
+4. 任何一步失败就停下告诉我原文，不要假装成功。
+</code></pre></div>
+<p>核对：工具列表里有 <code>mcp__filmcraft__doc_inspect</code>、<code>mcp__filmcraft__command_run</code>、<code>mcp__filmcraft__ui_screenshot</code>；FilmCraft 窗口开着。</p>
+<h2 id="step-4">4. 让 AI 先看懂素材</h2>
+<div class="prompt"><div class="prompt-head"><span class="prompt-label">提示词</span><button class="prompt-copy" type="button" aria-label="复制提示词">复制</button></div><pre><code class="language-text">请先只看不改：用 MCP 读取 ~/Film-Work/clips/ 里每段视频的时长、尺寸和帧率；每段抽 3 帧看看画面里有什么，用一两句话分别告诉我。
+然后按我这句话提三条故事线，每条写：开头用什么画面、中间怎么走、结尾停在哪个画面、大约多少秒：
+「去年冬天在上海散步，安静一点，结尾温暖。」
+先不要建工程，等我选。
+</code></pre></div>
+<p>它应该报出每段素材的实际情况，并给出三条不同的故事线。你看完选一条，或者改两句，例如「第二条，但开头用窗外的镜头」。</p>
+<h2 id="step-5">5. 剪出初版</h2>
+<p>告诉它你选的故事线，然后发：</p>
+<div class="prompt"><div class="prompt-head"><span class="prompt-label">提示词</span><button class="prompt-copy" type="button" aria-label="复制提示词">复制</button></div><pre><code class="language-text">请按第二条故事线剪一个 60–90 秒的初版：
+新建工程 ~/Film-Work/projects/spring-walk.fcproj，序列 1920×1080、30 fps；
+用 MCP 把 clips 里的素材按顺序放到时间线，剪掉开头和结尾多余的部分；
+先不加转场、片头和字幕，也不加音乐。
+保存工程，并导出 ~/Film-Work/output/spring-walk-初版.mp4。
+做完在 FilmCraft 窗口里把时间线给我看，并告诉我成片多长。
+</code></pre></div>
+<p>它在窗口里操作，你能看到 clip 一段段落到时间线上。做完按播放键看一遍。</p>
+<h2 id="step-6">6. 在窗口里指出要改的地方</h2>
+<p>看完初版，说一处最想改的，例如：</p>
+<ul>
+<li>「第一段太长了，开头两秒不要。」</li>
+<li>「中间那段换到第二段后面。」</li>
+<li>「结尾停在花上，不要最后一个镜头。」</li>
+<li>「整体再快一点，剪到 60 秒以内。」</li>
+</ul>
+<p>它会用 MCP 改同一个工程；你看着时间线变，确认后再让它保存并重新导出初版。</p>
+<h2 id="step-7">7. 出问题时先查这几件事</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>现象</th>
+<th>先这样做</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>工具里没有 <code>mcp__filmcraft__</code></td>
+<td>确认 FilmCraft 开着、<code>tools/mcp/token</code> 存在；让 Harness 重装插件或新开会话</td>
+</tr>
+<tr>
+<td>Harness 说没有插件管理器</td>
+<td>请家人在「插件」页添加本地插件，指向 <code>~/Film-Work/tools/mcp/filmcraft-mcp</code></td>
+</tr>
+<tr>
+<td>竖拍视频上下被裁、左右黑边</td>
+<td>正常：竖拍默认按原尺寸居中。让它用 Motion 缩放或把序列改成竖屏</td>
+</tr>
+<tr>
+<td>画面偏暗（手机 HDR）</td>
+<td>这一版不会自动把 HDR 转成普通亮度；先接受或让它调亮度，别承诺「和手机里一模一样」</td>
+</tr>
+<tr>
+<td>转写/自动字幕没有出现</td>
+<td>这一版发布包没有这个功能；字幕要你口述、它写下来再导入</td>
+</tr>
+<tr>
+<td>导出失败或很慢</td>
+<td>先确认素材都在 <code>clips/</code>、工程在 <code>projects/</code>；1080p 一分钟通常二十多秒</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="step-8">检查清单</h2>
+<ul>
+<li class="task"><span class="task-box" aria-hidden="true"></span><span class="task-text">3–5 段素材在 <code>clips/</code> 里，原文件没动。</span></li>
+<li class="task"><span class="task-box" aria-hidden="true"></span><span class="task-text">FilmCraft App 和命令行都装好，<code>mcp__filmcraft__</code> 工具出现。</span></li>
+<li class="task"><span class="task-box" aria-hidden="true"></span><span class="task-text">AI 报出了每段素材的画面和三条故事线，我选了一条。</span></li>
+<li class="task"><span class="task-box" aria-hidden="true"></span><span class="task-text">时间线上有一段段画面，初版 60–90 秒，能播放。</span></li>
+<li class="task"><span class="task-box" aria-hidden="true"></span><span class="task-text">我指出了一处要改的地方，它在窗口里改完并重新导出。</span></li>
+<li class="task"><span class="task-box" aria-hidden="true"></span><span class="task-text">原视频没有被覆盖。</span></li>
+</ul>
+<p>下一讲：<a href="../../topics/artcraft/07-filmcraft-finish.html">精修短片并导出</a>。</p>
+<p>备查：<a href="https://getartcraft.com/apps/filmcraft" target="_blank" rel="noopener">FilmCraft 官网</a> · <a href="https://github.com/storytold/filmcraft/releases/latest" target="_blank" rel="noopener">最新版本</a> · <a href="https://github.com/storytold/filmcraft/blob/main/docs/agents.md" target="_blank" rel="noopener">FilmCraft MCP 说明</a></p></div>
+</div>
+<nav class="lesson-pager" aria-label="讲次导航">
+<a class="pager-link" href="05-gridcraft-budget.html"><span class="pager-label">上一讲</span><span class="pager-title">第 5 讲 · 用 GridCraft 做一份家庭月度预算</span></a>
+<a class="pager-link pager-home" href="index.html"><span class="pager-label">专题</span><span class="pager-title">返回让 AI 帮你修图、做文档和剪片</span></a>
+<a class="pager-link" href="07-filmcraft-finish.html"><span class="pager-label">下一讲</span><span class="pager-title">第 7 讲 · 精修短片并导出</span></a>
+</nav>
+</div></article></main>
+<footer class="site-footer"><div class="wrap footer-inner">
+<div class="footer-brand"><span class="brand-mark" aria-hidden="true">AI</span><span><strong>爸妈的 Mac 与 AI 课</strong><small>家庭课程 · 持续更新</small></span></div>
+<nav class="footer-nav" aria-label="页脚导航"><a href="../../index.html">首页</a><a href="../../topics/index.html">专题</a><a href="../../dad/index.html">爸爸</a><a href="../../mom/index.html">妈妈</a><a href="../../gallery/index.html">拾趣</a><a href="../../search.html">搜索</a><a href="https://haoli-ku.github.io/Hao-Parents-AI-Lecture/topics/artcraft/06-filmcraft-first-cut.html" target="_blank" rel="noopener">在浏览器打开</a></nav>
+<p class="footer-copy" lang="zh-CN">© 2026 Hao Li · <a href="mailto:hli@sdu.dk">hli@sdu.dk</a> · 内容 <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a> · 代码 <a href="https://github.com/HaoLI-KU/Hao-Parents-AI-Lecture/blob/main/LICENSE" target="_blank" rel="noopener">MIT</a></p>
+</div></footer>
+<script defer src="../../assets/ui.js?v=d911c97adb"></script>
+</body>
+</html>

@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "FilmCraft 实时窗口 MCP",
+    "description": "通过控制桥接连接正在运行的 FilmCraft 窗口，让 Harness 剪你眼前这条时间线。",
+    "detail": "docs/DETAIL.md"
+  }
+}

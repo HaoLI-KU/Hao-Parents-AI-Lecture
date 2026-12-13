@@ -111,7 +111,12 @@
 
 ## 课程计划草案
 
-还没写；按 [explore-new-tool](../../workflows/explore-new-tool.md) 的「路线」GATE，路线确认后再写专题归属、讲次拆分和重查条件。初步问题留在这里：开头的「AI 看懂素材、起草故事线」在转写不可用后怎么讲（只靠抽帧 + 妈妈一句话？），以及片头/片尾/字幕要做到什么程度。
+维护者 2026-12-13 认可整体安排，拆成 2 讲，放在 `artcraft` 专题最后；受众妈妈；前置：PhotoCraft 两讲（会装东西、会用桥接窗口）。
+
+1. **第 1 讲：把手机素材变成初剪**。小任务：把 3–5 段手机视频复制进工作区；让 AI 抽帧看画面、按妈妈的一句话主题起草 3 条故事线；妈妈选一条并改两句；AI 用实时窗口 MCP 剪出 60–90 秒初版（有顺序、有粗剪）。产出：一个 `.fcproj` 工程和一段初版 MP4。核对：在 FilmCraft 窗口里播放，妈妈能指出至少一处要改的地方；原素材只读。
+2. **第 2 讲：精修、字幕和导出**。小任务：加转场、片头/片尾、字幕（AI 按妈妈口述写、`transcript.set` 导入，不用自动转写）、配乐并 ducking；妈妈在窗口里自己拖一处并给一句修改；导出 MP4。产出：能发给家人的 1–2 分钟成片。核对：在「预览」里播放，字幕中文完整，音量不刺耳，文件能发微信。
+
+图片：用改前/改后的抽帧和真实的 FilmCraft 窗口截图（维护者补拍）；示例素材用虚构或已公开的画面，不用家里的真实视频。
 
 ## 何时重查
 
@@ -121,4 +126,4 @@
 - 国内实测下载之后；
 - 妈妈实际剪第一条片子之后（看片长、素材量、导出时间是否可接受）。
 
-清理清单（等维护者确认后删）：`~/Tool-Lab/filmcraft/`（约 519 MB，含下载包、测试素材、工程和成片）、`/Applications/FilmCraft.app`（约 256 MB）、`~/Library/Application Support/FilmCraft/`（约 290 MB）。保留 `~/Tool-Lab/filmcraft/out/spring-walk.mp4` 和截图直到维护者看完。MCP 测试用的两个 bundle 已从 profile 移除；`~/Tool-Lab/dsh-craft-mcp*` 目录留作以后重装。
+清理（2026-12-13 已执行）：删除了 `~/Tool-Lab/filmcraft/`（测试素材、工程和成片）、`/Applications/FilmCraft.app`、`~/Library/Application Support/FilmCraft/`（含 290 MB 模型）、`~/Film-Work/`；DSH 里的测试 MCP bundle 已移除。`~/Tool-Lab/` 空目录保留。

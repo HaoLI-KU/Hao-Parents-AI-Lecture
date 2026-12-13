@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "FilmCraft live window MCP",
+    "description": "Connects the open FilmCraft window through its control bridge so Harness can cut the timeline you are watching.",
+    "detail": "docs/DETAIL.md"
+  }
+}

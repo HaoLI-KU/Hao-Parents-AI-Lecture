@@ -1,0 +1,213 @@
+<!doctype html>
+<html lang="en-GB" data-page-dir="en/topics/artcraft/" data-page-path="en/topics/artcraft/06-filmcraft-first-cut.html">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cut phone clips into a first version · Mac &amp; AI Lessons for Mum and Dad</title>
+<meta name="description" content="Copy a few phone clips into the workspace, have the AI pull frames and look at them, and suggest three storylines from your one-sentence theme. You pick one, the AI cuts a 60–90 second first version in the open FilmCraft window, and you watch the timeline and point out what needs changing.">
+<meta name="theme-color" content="#f7f6f2">
+<link rel="alternate" hreflang="zh-CN" href="https://haoli-ku.github.io/Hao-Parents-AI-Lecture/topics/artcraft/06-filmcraft-first-cut.html">
+<link rel="alternate" hreflang="en-GB" href="https://haoli-ku.github.io/Hao-Parents-AI-Lecture/en/topics/artcraft/06-filmcraft-first-cut.html">
+<link rel="alternate" hreflang="x-default" href="https://haoli-ku.github.io/Hao-Parents-AI-Lecture/topics/artcraft/06-filmcraft-first-cut.html">
+<script data-embed-nav>
+(function () {
+  var site = "https://haoli-ku.github.io/Hao-Parents-AI-Lecture/";
+  var dir = "en/topics/artcraft/";
+  var embedded = false;
+  try { embedded = window.top !== window.self; } catch (error) { embedded = true; }
+  if (!embedded) return;
+  var base = document.createElement("base");
+  base.href = site + dir;
+  document.head.appendChild(base);
+  document.addEventListener("click", function (event) {
+    if (event.button !== 0 || event.defaultPrevented || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+    var link = event.target && event.target.closest ? event.target.closest("a[href]") : null;
+    if (!link || link.hasAttribute("download")) return;
+    if (link.target && link.target !== "_self") return;
+    var href = link.getAttribute("href");
+    if (!href || href.charAt(0) === "#" || /^(?:[a-z][a-z0-9+.-]*:|\/\/)/i.test(href)) return;
+    event.preventDefault();
+    window.location.assign(new URL(href, site + dir).href);
+  }, true);
+})();
+</script>
+<script>window.courseStrings = {"menu_open": "Open navigation menu", "menu_close": "Close navigation menu", "copy": "Copy", "copied": "Copied", "copy_failed": "Please select it manually", "status_draft": "Draft", "status_followup": "Follow-up", "topic": "Topic", "lesson_n": "Lesson {n}", "sections_found": "Found {n} section|Found {n} sections", "search_index_missing": "The search index didn't load. Please refresh the page.", "search_type": "Type a keyword to start searching.", "search_none": "Nothing found."};</script>
+<link rel="icon" href="../../../assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../../assets/style.css?v=d911c97adb">
+</head>
+<body class="page-session route-mom">
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header" data-site-header>
+<div class="wrap header-inner">
+<a class="brand" href="../../index.html"><span class="brand-mark" aria-hidden="true">AI</span><span class="brand-text"><span class="brand-name">AI Lessons for Mum & Dad</span><span class="brand-role">Family course</span></span></a>
+<nav class="site-nav" id="siteNav" aria-label="Main navigation"><a href="../../index.html">Home</a><a href="../../topics/index.html" class="is-active" aria-current="true">Topics</a><a href="../../dad/index.html">Dad</a><a href="../../mom/index.html">Mum</a><a href="../../gallery/index.html">Odds & Ends</a></nav>
+<form class="header-search" action="../../search.html" method="get" role="search">
+<label class="sr-only" for="header-q">Search the course</label>
+<input id="header-q" name="q" type="search" placeholder="Search the course" autocomplete="off">
+<button type="submit">Search</button>
+</form>
+<nav class="lang-switch" aria-label="Language"><a href="../../../topics/artcraft/06-filmcraft-first-cut.html" hreflang="zh-CN" lang="zh-CN" title="中文">中文</a><a href="../../../en/topics/artcraft/06-filmcraft-first-cut.html" hreflang="en-GB" lang="en-GB" title="English" aria-current="true">EN</a></nav>
+<button class="menu-toggle" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="siteNav"><span class="menu-icon" aria-hidden="true"></span></button>
+</div>
+</header>
+<main id="main"><article class="lesson-page route-mom"><div class="wrap">
+<nav class="breadcrumb" aria-label="Breadcrumb"><a href="../../index.html">Home</a><span aria-hidden="true">/</span><a href="../index.html">Topics</a><span aria-hidden="true">/</span><a href="index.html">Letting AI touch up photos, documents and videos</a><span aria-hidden="true">/</span><span>Lesson 6</span></nav>
+<header class="lesson-hero">
+<p class="eyebrow">Topic · Letting AI touch up photos, documents and videos · Lesson 6 · Mum</p>
+<h1>Cut phone clips into a first version</h1>
+<p class="lesson-summary">Copy a few phone clips into the workspace, have the AI pull frames and look at them, and suggest three storylines from your one-sentence theme. You pick one, the AI cuts a 60–90 second first version in the open FilmCraft window, and you watch the timeline and point out what needs changing.</p>
+</header>
+<div class="lesson-layout">
+<aside class="toc" aria-label="Steps in this lesson"><p class="toc-title">Steps in this lesson</p><nav class="toc-nav"><a href="#step-1"><span class="toc-num">01</span><span>Create the video workspace</span></a><a href="#step-2"><span class="toc-num">02</span><span>Install the FilmCraft app and command-line tool</span></a><a href="#step-3"><span class="toc-num">03</span><span>Connect the live window (MCP)</span></a><a href="#step-4"><span class="toc-num">04</span><span>Let the AI look at the footage first</span></a><a href="#step-5"><span class="toc-num">05</span><span>Cut the first version</span></a><a href="#step-6"><span class="toc-num">06</span><span>Say what to change, in the window</span></a><a href="#step-7"><span class="toc-num">07</span><span>If something goes wrong, check these first</span></a><a href="#step-8"><span class="toc-num">08</span><span>Checklist</span></a></nav></aside>
+<div class="lesson-body" id="session"><p>This lesson starts on video. The AI can <strong>see</strong> the picture: it pulls a few frames from each clip and looks at them, then suggests storylines from your one-sentence theme. It <strong>can't hear</strong> the sound — this version of FilmCraft can't transcribe audio — so the words for the narration and the captions have to come from you, spoken or typed.</p>
+<p>What you need:</p>
+<ul>
+<li>3–5 short clips you shot on your phone (a few seconds to a dozen or so each). Copy them into <code>~/Film-Work/clips/</code> first, and leave the originals on the phone or in Photos, untouched;</li>
+<li>one sentence saying what the film is about and how it should feel, for example: <em>Last winter we walked around Shanghai. Keep it quiet, and let the ending feel warm.</em></li>
+</ul>
+<h2 id="step-1">1. Create the video workspace</h2>
+<p>Start a new Harness conversation and send this:</p>
+<div class="prompt"><div class="prompt-head"><span class="prompt-label">Prompt</span><button class="prompt-copy" type="button" aria-label="Copy prompt">Copy</button></div><pre><code class="language-text">Please create a video workspace ~/Film-Work/ in my home folder, with four folders inside it: tools, clips, projects and output. Then create an mcp folder inside tools.
+Only create folders; don't touch any other files. When you're done, list what's in ~/Film-Work/.
+</code></pre></div>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Folder</th>
+<th>What goes in it</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>clips/</code></td>
+<td>The original clips to cut, <strong>read-only</strong>: never moved or overwritten</td>
+</tr>
+<tr>
+<td><code>projects/</code></td>
+<td>FilmCraft project files (<code>.fcproj</code>)</td>
+</tr>
+<tr>
+<td><code>output/</code></td>
+<td>The exported MP4</td>
+</tr>
+<tr>
+<td><code>tools/</code></td>
+<td>FilmCraft's command-line tool and the MCP configuration</td>
+</tr>
+</tbody>
+</table></div>
+<p>Send the clips from your phone to the Mac with AirDrop, then have Harness copy them into <code>clips/</code>. Tell it to copy only, and not to change the original files.</p>
+<h2 id="step-2">2. Install the FilmCraft app and command-line tool</h2>
+<p><strong>Start a new Harness conversation with <code>~/Film-Work</code> as the workspace</strong> and send this:</p>
+<div class="prompt"><div class="prompt-head"><span class="prompt-label">Prompt</span><button class="prompt-copy" type="button" aria-label="Copy prompt">Copy</button></div><pre><code class="language-text">Please install FilmCraft for me — both parts: the app with a window, and the command-line version filmcraft-cli.
+1. Find the latest release at https://github.com/storytold/filmcraft/releases/latest, and use curl to download three files into ~/Downloads:
+   FilmCraft's DMG (its name looks like filmcraft-&lt;version&gt;-macos-universal.dmg),
+   the command-line package (filmcraft-cli-&lt;version&gt;-macos-universal.zip),
+   and the checksum file SHA256SUMS.txt. If they're already in ~/Downloads, don't download them again.
+2. Check the DMG and the zip with shasum -a 256. If either one differs, stop and tell me.
+3. Mount the DMG with hdiutil, copy FilmCraft.app from it into /Applications with ditto, then eject the DMG.
+4. Unzip the command-line package into ~/Film-Work/tools/, and create a wrapper script ~/Film-Work/tools/filmcraft that uses exec to call the filmcraft-cli you unzipped, passing the arguments through unchanged. Make it executable.
+5. Run tools/filmcraft --version and open -a FilmCraft.
+Only change /Applications, ~/Film-Work/tools/ and these files in ~/Downloads.
+When you're done, tell me the version numbers, whether both hash lines match, and whether the app opens.
+</code></pre></div>
+<p>Check it yourself: the hashes match; the version reads something like <code>filmcraft-cli 0.21.1</code>; the FilmCraft window opens. The app is about 134 MB and the command-line package about 103 MB.</p>
+<h2 id="step-3">3. Connect the live window (MCP)</h2>
+<p>Download the course configuration: <a href="../../../assets/topics/artcraft/examples/filmcraft-mcp.zip" download>filmcraft-mcp.zip</a>. Then, in Harness, say:</p>
+<div class="prompt"><div class="prompt-head"><span class="prompt-label">Prompt</span><button class="prompt-copy" type="button" aria-label="Copy prompt">Copy</button></div><pre><code class="language-text">Please connect FilmCraft to Harness's MCP client, using the live window (bridge mode):
+1. Unzip filmcraft-mcp.zip from Downloads and copy it to ~/Film-Work/tools/mcp/, without changing its contents.
+2. Generate the control token first: python3 -c 'import secrets;print(secrets.token_hex(32))' &gt; ~/Film-Work/tools/mcp/token
+   Then start FilmCraft with it:
+   FILMCRAFT_CONTROL_TOKEN=$(cat ~/Film-Work/tools/mcp/token) /Applications/FilmCraft.app/Contents/MacOS/FilmCraft --control 9886 &amp;
+   Wait until the window appears.
+3. Use your plugin manager to install ~/Film-Work/tools/mcp/filmcraft-mcp, until tools starting with mcp__filmcraft__ appear.
+4. If any step fails, stop and tell me exactly what's on screen; don't pretend it worked.
+</code></pre></div>
+<p>Check: the tool list includes <code>mcp__filmcraft__doc_inspect</code>, <code>mcp__filmcraft__command_run</code> and <code>mcp__filmcraft__ui_screenshot</code>, and the FilmCraft window is open.</p>
+<h2 id="step-4">4. Let the AI look at the footage first</h2>
+<div class="prompt"><div class="prompt-head"><span class="prompt-label">Prompt</span><button class="prompt-copy" type="button" aria-label="Copy prompt">Copy</button></div><pre><code class="language-text">Please read only for now, and change nothing: use MCP to read the duration, size and frame rate of every clip in ~/Film-Work/clips/. Pull 3 frames from each clip, look at what's in them, and describe each clip to me in one or two sentences.
+Then suggest three storylines from this sentence of mine. For each one, write: which shot it opens on, how the middle runs, which shot it ends on, and roughly how many seconds it lasts:
+&quot;Last winter we walked around Shanghai. Keep it quiet, and let the ending feel warm.&quot;
+Don't create a project yet; wait for me to choose.
+</code></pre></div>
+<p>It should report what each clip actually is, and give you three different storylines. Read them, then choose one, or change a line or two, for example "The second one, but open on the shot out of the window."</p>
+<h2 id="step-5">5. Cut the first version</h2>
+<p>Tell it which storyline you've chosen, then send:</p>
+<div class="prompt"><div class="prompt-head"><span class="prompt-label">Prompt</span><button class="prompt-copy" type="button" aria-label="Copy prompt">Copy</button></div><pre><code class="language-text">Please cut a 60–90 second first version following the second storyline:
+create a project ~/Film-Work/projects/spring-walk.fcproj, sequence 1920×1080 at 30 fps;
+use MCP to put the clips from clips/ on the timeline in order, and trim the spare footage off the start and end;
+no transitions, titles or captions yet, and no music.
+Save the project, and export ~/Film-Work/output/spring-walk-初版.mp4.
+When you're done, show me the timeline in the FilmCraft window and tell me how long the film is.
+</code></pre></div>
+<p>It works in the window, so you can see each clip dropping onto the timeline. When it's done, press play and watch it through once. (初版 in the file name means "first cut".)</p>
+<h2 id="step-6">6. Say what to change, in the window</h2>
+<p>After watching the first version, name the one thing you most want changed, for example:</p>
+<ul>
+<li>"The first shot is too long. Lose the first two seconds."</li>
+<li>"Move the middle section to after the second shot."</li>
+<li>"End on the flowers, not on the last shot."</li>
+<li>"Make the whole thing faster; cut it under 60 seconds."</li>
+</ul>
+<p>It changes the same project over MCP; you watch the timeline change, and when you're happy, have it save and export the first version again.</p>
+<h2 id="step-7">7. If something goes wrong, check these first</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>What you see</th>
+<th>Try this first</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>There are no <code>mcp__filmcraft__</code> tools</td>
+<td>Check that FilmCraft is open and <code>tools/mcp/token</code> exists; have Harness reinstall the plugin, or start a new conversation</td>
+</tr>
+<tr>
+<td>Harness says it has no plugin manager</td>
+<td>Ask a family member to add a local plugin on the Plugins page, pointing at <code>~/Film-Work/tools/mcp/filmcraft-mcp</code></td>
+</tr>
+<tr>
+<td>A portrait clip is cropped top and bottom, with black bars at the sides</td>
+<td>That's normal: portrait footage is centred at its original size by default. Have it scale the clip with Motion, or change the sequence to portrait</td>
+</tr>
+<tr>
+<td>The picture looks dark (phone HDR)</td>
+<td>This version doesn't convert HDR to normal brightness automatically; accept it or have it adjust the brightness, but don't expect it to look identical to the phone</td>
+</tr>
+<tr>
+<td>No transcription or automatic captions appear</td>
+<td>This release doesn't include that feature; you say the captions out loud, it writes them down, then imports them</td>
+</tr>
+<tr>
+<td>The export fails or is very slow</td>
+<td>First check that the clips are all in <code>clips/</code> and the project is in <code>projects/</code>; a minute of 1080p usually takes twenty-odd seconds</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="step-8">Checklist</h2>
+<ul>
+<li class="task"><span class="task-box" aria-hidden="true"></span><span class="task-text">3–5 clips are in <code>clips/</code>, and the originals are untouched.</span></li>
+<li class="task"><span class="task-box" aria-hidden="true"></span><span class="task-text">Both the FilmCraft app and the command-line tool are installed, and the <code>mcp__filmcraft__</code> tools appear.</span></li>
+<li class="task"><span class="task-box" aria-hidden="true"></span><span class="task-text">The AI described what's in each clip and gave three storylines, and I chose one.</span></li>
+<li class="task"><span class="task-box" aria-hidden="true"></span><span class="task-text">The timeline has shot after shot, the first version is 60–90 seconds, and it plays.</span></li>
+<li class="task"><span class="task-box" aria-hidden="true"></span><span class="task-text">I pointed out one thing to change, and it changed it in the window and exported again.</span></li>
+<li class="task"><span class="task-box" aria-hidden="true"></span><span class="task-text">The original clips haven't been overwritten.</span></li>
+</ul>
+<p>Next lesson: <a href="../../topics/artcraft/07-filmcraft-finish.html">Polish the film and export it</a>.</p>
+<p>For reference: <a href="https://getartcraft.com/apps/filmcraft" target="_blank" rel="noopener">FilmCraft website</a> · <a href="https://github.com/storytold/filmcraft/releases/latest" target="_blank" rel="noopener">Latest release</a> · <a href="https://github.com/storytold/filmcraft/blob/main/docs/agents.md" target="_blank" rel="noopener">FilmCraft MCP notes</a></p></div>
+</div>
+<nav class="lesson-pager" aria-label="Lesson navigation">
+<a class="pager-link" href="05-gridcraft-budget.html"><span class="pager-label">Previous lesson</span><span class="pager-title">Lesson 5 · Build a monthly budget with GridCraft</span></a>
+<a class="pager-link pager-home" href="index.html"><span class="pager-label">Topic</span><span class="pager-title">Back to Letting AI touch up photos, documents and videos</span></a>
+<a class="pager-link" href="07-filmcraft-finish.html"><span class="pager-label">Next lesson</span><span class="pager-title">Lesson 7 · Polish the film and export it</span></a>
+</nav>
+</div></article></main>
+<footer class="site-footer"><div class="wrap footer-inner">
+<div class="footer-brand"><span class="brand-mark" aria-hidden="true">AI</span><span><strong>Mac & AI Lessons for Mum and Dad</strong><small>A family course · Updated as we go</small></span></div>
+<nav class="footer-nav" aria-label="Footer navigation"><a href="../../index.html">Home</a><a href="../../topics/index.html">Topics</a><a href="../../dad/index.html">Dad</a><a href="../../mom/index.html">Mum</a><a href="../../gallery/index.html">Odds & Ends</a><a href="../../search.html">Search</a><a href="https://haoli-ku.github.io/Hao-Parents-AI-Lecture/en/topics/artcraft/06-filmcraft-first-cut.html" target="_blank" rel="noopener">Open in browser</a></nav>
+<p class="footer-copy" lang="en-GB">© 2026 Hao Li · <a href="mailto:hli@sdu.dk">hli@sdu.dk</a> · Content <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a> · Code <a href="https://github.com/HaoLI-KU/Hao-Parents-AI-Lecture/blob/main/LICENSE" target="_blank" rel="noopener">MIT</a></p>
+</div></footer>
+<script defer src="../../../assets/ui.js?v=d911c97adb"></script>
+</body>
+</html>

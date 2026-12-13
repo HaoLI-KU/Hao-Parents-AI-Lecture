@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>一句话改照片 · 爸妈的 Mac 与 AI 课</title>
-<meta name="description" content="在练习照片上先一次只改一件事：裁成正方形、加一行中文字；再用一句话连做调亮、裁剪、缩小和加字，做出一张能发微信的照片；最后换成自己的照片。">
+<title>一句话改照片，还能在 App 里看着改 · 爸妈的 Mac 与 AI 课</title>
+<meta name="description" content="先像上一讲那样用命令行改一张照片；再把 PhotoCraft 接到 Harness 的 MCP 上，同一件事在开着的 App 窗口里做一遍，你看着它变、再让它改一处；最后说出两种做法哪里不一样。">
 <meta name="theme-color" content="#f7f6f2">
 <link rel="alternate" hreflang="zh-CN" href="https://haoli-ku.github.io/Hao-Parents-AI-Lecture/topics/artcraft/02-one-sentence-edits.html">
 <link rel="alternate" hreflang="en-GB" href="https://haoli-ku.github.io/Hao-Parents-AI-Lecture/en/topics/artcraft/02-one-sentence-edits.html">
@@ -33,7 +33,7 @@
 </script>
 <script>window.courseStrings = {"menu_open": "打开导航菜单", "menu_close": "关闭导航菜单", "copy": "复制", "copied": "已复制", "copy_failed": "请手动选择", "status_draft": "草稿", "status_followup": "后续课", "topic": "专题", "lesson_n": "第 {n} 讲", "sections_found": "找到 {n} 个段落", "search_index_missing": "搜索索引没有加载，请刷新页面。", "search_type": "输入关键词开始搜索。", "search_none": "没有找到相关内容。"};</script>
 <link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="../../assets/style.css?v=260e2dd965">
+<link rel="stylesheet" href="../../assets/style.css?v=d911c97adb">
 </head>
 <body class="page-session route-mom">
 <a class="skip-link" href="#main">跳到正文</a>
@@ -51,82 +51,153 @@
 </div>
 </header>
 <main id="main"><article class="lesson-page route-mom"><div class="wrap">
-<nav class="breadcrumb" aria-label="面包屑"><a href="../../index.html">首页</a><span aria-hidden="true">/</span><a href="../index.html">专题</a><span aria-hidden="true">/</span><a href="index.html">让 AI 帮你修照片</a><span aria-hidden="true">/</span><span>第 2 讲</span></nav>
+<nav class="breadcrumb" aria-label="面包屑"><a href="../../index.html">首页</a><span aria-hidden="true">/</span><a href="../index.html">专题</a><span aria-hidden="true">/</span><a href="index.html">让 AI 帮你修图、做文档和剪片</a><span aria-hidden="true">/</span><span>第 2 讲</span></nav>
 <header class="lesson-hero">
-<p class="eyebrow">专题 · 让 AI 帮你修照片 · 第 2 讲 · 妈妈</p>
-<h1>一句话改照片</h1>
-<p class="lesson-summary">在练习照片上先一次只改一件事：裁成正方形、加一行中文字；再用一句话连做调亮、裁剪、缩小和加字，做出一张能发微信的照片；最后换成自己的照片。</p>
+<p class="eyebrow">专题 · 让 AI 帮你修图、做文档和剪片 · 第 2 讲 · 妈妈</p>
+<h1>一句话改照片，还能在 App 里看着改</h1>
+<p class="lesson-summary">先像上一讲那样用命令行改一张照片；再把 PhotoCraft 接到 Harness 的 MCP 上，同一件事在开着的 App 窗口里做一遍，你看着它变、再让它改一处；最后说出两种做法哪里不一样。</p>
 </header>
 <div class="lesson-layout">
-<aside class="toc" aria-label="本节步骤"><p class="toc-title">本节步骤</p><nav class="toc-nav"><a href="#step-1"><span class="toc-num">01</span><span>打开照片工作区</span></a><a href="#step-2"><span class="toc-num">02</span><span>裁成正方形</span></a><a href="#step-3"><span class="toc-num">03</span><span>加一行中文字</span></a><a href="#step-4"><span class="toc-num">04</span><span>一句话做一张发微信的照片</span></a><a href="#step-5"><span class="toc-num">05</span><span>看着不对就照实说</span></a><a href="#step-6"><span class="toc-num">06</span><span>换成自己的照片</span></a><a href="#step-7"><span class="toc-num">07</span><span>检查清单</span></a></nav></aside>
-<div class="lesson-body" id="session"><p>上一讲装好了 PhotoCraft，也把一张照片调亮了。这一讲练「怎么说」：先一次只让它做一件事，看懂结果；再把几件事放进一句话，做出一张能直接发微信的照片。</p>
-<p>需要准备：上一讲放进 <code>originals/</code> 的练习照片 <code>practice-living-room.jpg</code>（1200 × 800）。</p>
-<p>在「预览」里核对尺寸的办法：打开照片后按 <code>⌘I（Command + I）</code> 打开检查器，里面能看到宽和高（像素）。</p>
-<h2 id="step-1">1. 打开照片工作区</h2>
-<p>每次改照片，都<strong>新开一个 Harness 会话，工作区选 <code>~/Photo-Work</code></strong>。这样它会先读工作区的规则，知道原图不能动、照片放哪里。</p>
-<h2 id="step-2">2. 裁成正方形</h2>
-<div class="prompt"><div class="prompt-head"><span class="prompt-label">提示词</span><button class="prompt-copy" type="button" aria-label="复制提示词">复制</button></div><pre><code class="language-text">请把 originals/practice-living-room.jpg 裁成正方形，沙发要完整，存到 output/。
-做完告诉我新照片的宽和高，并在「预览」里打开它。
-</code></pre></div>
-<p>亲手核对：</p>
-<ul>
-<li>沙发完整，没有被裁掉一截；</li>
-<li>按 <code>⌘I</code> 看尺寸，应该是 <strong>800 × 800</strong>：原图高 800，正方形最大只能这么大。</li>
-</ul>
-<h2 id="step-3">3. 加一行中文字</h2>
-<div class="prompt"><div class="prompt-head"><span class="prompt-label">提示词</span><button class="prompt-copy" type="button" aria-label="复制提示词">复制</button></div><pre><code class="language-text">在刚才那张正方形照片上加一行字：周末的客厅 · 12 月 26 日。
-放在左上角的墙上，颜色要和墙面看得清，不要盖住沙发。另存一张新照片，不要覆盖刚才那张，然后在「预览」里打开。
-</code></pre></div>
-<p>亲手核对：在「预览」里按 <code>⌘+（Command + 加号）</code> 放大，逐字看一遍，中文和数字都完整，没有方框或缺字。</p>
-<h2 id="step-4">4. 一句话做一张发微信的照片</h2>
-<p>前面是一次一件事。熟悉以后，可以把几件事放进一句话：</p>
+<aside class="toc" aria-label="本节步骤"><p class="toc-title">本节步骤</p><nav class="toc-nav"><a href="#step-1"><span class="toc-num">01</span><span>先用命令行做一遍</span></a><a href="#step-2"><span class="toc-num">02</span><span>把 PhotoCraft 接到 Harness 的 MCP 上</span></a><a href="#step-3"><span class="toc-num">03</span><span>在窗口里看着它改</span></a><a href="#step-4"><span class="toc-num">04</span><span>自己动手改一处</span></a><a href="#step-5"><span class="toc-num">05</span><span>两种做法有什么不一样</span></a><a href="#step-6"><span class="toc-num">06</span><span>出问题时先查这几件事</span></a><a href="#step-7"><span class="toc-num">07</span><span>检查清单</span></a></nav></aside>
+<div class="lesson-body" id="session"><p>上一讲用命令行把照片调亮了。这一讲做同一件事的两种做法：先不说话、等结果；再让 AI 在开着的 PhotoCraft 窗口里改，你看着照片一点点变，随时叫它停或改。</p>
+<p>需要准备：上一讲的 <code>~/Photo-Work/</code>、<code>tools/photocraft</code> 和练习照片 <code>originals/practice-living-room.jpg</code>（1200 × 800）。</p>
+<h2 id="step-1">1. 先用命令行做一遍</h2>
+<p><strong>新开一个 Harness 会话，工作区选 <code>~/Photo-Work</code></strong>，发：</p>
 <div class="prompt"><div class="prompt-head"><span class="prompt-label">提示词</span><button class="prompt-copy" type="button" aria-label="复制提示词">复制</button></div><pre><code class="language-text">请用 originals/practice-living-room.jpg 做一张发微信的照片：
 调亮一点，颜色自然；裁成正方形，沙发要完整；缩小到适合发微信（长边不超过 1600 像素，本来就小的不要放大）；
 在左上角的墙上加一行字「周末的客厅 · 12 月 26 日」，颜色看得清；去掉拍摄地点等信息；存成 JPEG 放到 output/。
 做完告诉我每一步做了什么和新照片的尺寸，然后在「预览」里把原图和成品一起打开。
 </code></pre></div>
-<p>它应该告诉你：裁完是 800 × 800，已经比 1600 小，所以<strong>没有放大</strong>。如果它把照片放大了，就提醒它「只缩不放」，让它重做。</p>
+<p>它应该告诉你：裁完是 800 × 800，已经比 1600 小，所以<strong>没有放大</strong>。在「预览」里按 <code>⌘I（Command + I）</code> 看尺寸；按 <code>⌘+</code> 放大看中文有没有缺字。</p>
 <figure>
   <img src="../../assets/topics/artcraft/screenshots/02-wechat-square.jpg"
        alt="调亮后的正方形客厅照片，沙发完整，左上角墙上有一行深灰色的字：周末的客厅 · 12 月 26 日"
        width="800" height="800" loading="lazy">
-  <figcaption>PhotoCraft 命令行做出的实际结果：调亮、裁成 800 × 800、加字，字体是工具自带的 Noto Sans CJK SC。练习照片由 AI 生成的客厅图调暗而来。</figcaption>
+  <figcaption>命令行做出来的结果：调亮、裁成 800 × 800、加字。这一讲会用 MCP 在 App 窗口里再做一遍，结果应当一样。</figcaption>
 </figure>
 
-<h2 id="step-5">5. 看着不对就照实说</h2>
-<p>AI 选的位置、颜色和大小不一定合你心意。看着哪里不对，就说哪里：</p>
+<h2 id="step-2">2. 把 PhotoCraft 接到 Harness 的 MCP 上</h2>
+<p>这一步只做一次，最好请家人在旁边。它让 Harness 能改<strong>正在运行的</strong> PhotoCraft 窗口，而不是在后台偷偷做。</p>
+<p>先下载课程里的配置文件：<a href="../../assets/topics/artcraft/examples/photocraft-mcp.zip" download>photocraft-mcp.zip</a>，它会出现在「下载」里。然后在 Harness 里说：</p>
+<div class="prompt"><div class="prompt-head"><span class="prompt-label">提示词</span><button class="prompt-copy" type="button" aria-label="复制提示词">复制</button></div><pre><code class="language-text">请把 PhotoCraft 接到 Harness 的 MCP 客户端，用实时窗口（桥接）：
+1. 把「下载」里的 photocraft-mcp.zip 解压，得到 photocraft-mcp 文件夹，复制到 ~/Photo-Work/tools/mcp/；只复制这些配置文件，不改内容。
+2. 启动 PhotoCraft 的桥接：
+   open -a PhotoCraft --args --control 7878 --control-token-file ~/Photo-Work/tools/mcp/token --automation-read-root ~/Photo-Work --automation-write-root ~/Photo-Work
+   等 ~/Photo-Work/tools/mcp/token 出现。
+3. 用你的插件管理器安装 ~/Photo-Work/tools/mcp/photocraft-mcp，直到工具列表里出现 mcp__photocraft__ 开头的工具。
+4. 不要改别的设置；任何一步失败就停下，把屏幕上的原文告诉我，不要假装成功。
+</code></pre></div>
+<p>如果它说没有插件管理器，请家人帮忙：在 Harness 的「插件」页选择「添加本地插件」，指向 <code>~/Photo-Work/tools/mcp/photocraft-mcp</code>，再回到会话里让它确认工具出现。</p>
+<p>亲手核对：</p>
+<ul>
+<li>PhotoCraft 窗口开着；</li>
+<li>Harness 报出的工具名里有 <code>mcp__photocraft__doc_open</code>、<code>mcp__photocraft__command_run</code>、<code>mcp__photocraft__doc_save</code>；</li>
+<li><code>~/Photo-Work/tools/mcp/token</code> 存在。</li>
+</ul>
+<h2 id="step-3">3. 在窗口里看着它改</h2>
+<p>在同一个会话里发：</p>
+<div class="prompt"><div class="prompt-head"><span class="prompt-label">提示词</span><button class="prompt-copy" type="button" aria-label="复制提示词">复制</button></div><pre><code class="language-text">请用 MCP 在当前开着的 PhotoCraft 窗口里改 originals/practice-living-room.jpg：
+先打开它，然后把亮度加 25，颜色自然一点；我要看着窗口变。
+做完把窗口截图给我看，先不要保存。
+</code></pre></div>
+<p>PhotoCraft 窗口里应该能看到照片变亮。接着发：</p>
+<div class="prompt"><div class="prompt-head"><span class="prompt-label">提示词</span><button class="prompt-copy" type="button" aria-label="复制提示词">复制</button></div><pre><code class="language-text">在左下角加一行中文「上海温室花园 · 虚构示例」，苹方字体、白色、字号 52。
+做完截图给我看，然后存成 JPEG 放到 output/practice-living-room-mcp.jpg。
+</code></pre></div>
+<p>看截图和窗口核对：中文完整、位置在画面里（如果跑出画布，让它读画布尺寸再挪回来）；保存时它会提示「图层被拼合」，这是 JPEG 的正常提醒。</p>
+<h2 id="step-4">4. 自己动手改一处</h2>
+<p>现在轮到你指挥。看着窗口说一句，例如：</p>
 <ul>
 <li>「字太小了，大一点。」</li>
-<li>「字挡住窗帘了，往右挪一点。」</li>
-<li>「字的颜色太淡，看不清。」</li>
-<li>「给我做两个版本：一个字在左上角，一个字在下面，我挑一个。」</li>
+<li>「字挡住沙发了，往下挪。」</li>
+<li>「再亮一点，但别让窗外发白。」</li>
+<li>「刚才那步不要了，退回去。」</li>
 </ul>
-<p>每改一次它都会另存一张，不会覆盖之前的。最后告诉它你选哪张就行。</p>
-<h2 id="step-6">6. 换成自己的照片</h2>
-<p>练熟了，就换成自己的照片：</p>
-<ol>
-<li>在 iPhone 上选中照片，用「隔空投送」发到这台 Mac；照片会出现在「下载」里。</li>
-<li>在 Harness 里说：</li>
-</ol>
-<div class="prompt"><div class="prompt-head"><span class="prompt-label">提示词</span><button class="prompt-copy" type="button" aria-label="复制提示词">复制</button></div><pre><code class="language-text">请把「下载」里最新的那张照片复制到 originals/，告诉我它的文件名和尺寸。
-然后做一张发微信的版本：调亮一点；长边不超过 1600 像素；去掉拍摄地点等信息；存成 JPEG 放到 output/。
-做完在「预览」里把原图和成品一起打开。
-</code></pre></div>
-<p>iPhone 照片一般有 4000 像素左右宽，这次它应该真的缩小到长边 1600。自己的照片只留在这台 Mac 的 <code>~/Photo-Work/</code> 里，不发给课程，也不上传到网上。</p>
+<p>它会在同一个窗口里改；不满意就继续说，直到你说「就这样，存下来」。</p>
+<h2 id="step-5">5. 两种做法有什么不一样</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th></th>
+<th>命令行（第 1 步）</th>
+<th>MCP 实时窗口（第 3–4 步）</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>你怎么等</td>
+<td>说完等它做完，在「预览」里看结果</td>
+<td>看着窗口一点点变，随时叫停或改</td>
+</tr>
+<tr>
+<td>改坏了</td>
+<td>另存一张新的，再对比</td>
+<td>可以退回上一步，窗口里立刻看到</td>
+</tr>
+<tr>
+<td>适合</td>
+<td>一次做完、批量、不想盯屏幕</td>
+<td>想参与、想微调、想看清每一步</td>
+</tr>
+<tr>
+<td>这次的结果</td>
+<td><code>output/</code> 里的命令行版本</td>
+<td><code>output/practice-living-room-mcp.jpg</code></td>
+</tr>
+</tbody>
+</table></div>
+<p>两张都留着，在「预览」里对比；它们应该很接近。你觉得哪种更顺手，以后就用哪种。</p>
+<h2 id="step-6">6. 出问题时先查这几件事</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>现象</th>
+<th>先这样做</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>工具列表里没有 <code>mcp__photocraft__</code></td>
+<td>确认 PhotoCraft 开着、<code>tools/mcp/token</code> 存在；让 Harness 重新安装插件，或新开一个会话</td>
+</tr>
+<tr>
+<td>Harness 说没有插件管理器</td>
+<td>请家人在「插件」页添加本地插件，指向 <code>~/Photo-Work/tools/mcp/photocraft-mcp</code></td>
+</tr>
+<tr>
+<td>窗口没变化</td>
+<td>确认工具是 <code>mcp__photocraft__</code>，不是又跑了一个后台命令行；让它报告 <code>doc_inspect</code> 的当前文件</td>
+</tr>
+<tr>
+<td>保存时报「format/quality 不能用」</td>
+<td>桥接模式下格式和画质跟随 App 的设置；只给路径，让它按扩展名存</td>
+</tr>
+<tr>
+<td>字跑出画布</td>
+<td>让它先用 <code>doc_inspect</code> 读宽高，再用 <code>layer.translate</code> 挪回画面</td>
+</tr>
+<tr>
+<td>改坏了想重来</td>
+<td>说「退回上一步」或「重新打开 originals 里的原图」，别让它覆盖原图</td>
+</tr>
+</tbody>
+</table></div>
 <h2 id="step-7">检查清单</h2>
 <ul>
-<li class="task"><span class="task-box" aria-hidden="true"></span><span class="task-text">正方形照片是 800 × 800，沙发完整。</span></li>
-<li class="task"><span class="task-box" aria-hidden="true"></span><span class="task-text">加的中文字放大后完整，没有缺字。</span></li>
-<li class="task"><span class="task-box" aria-hidden="true"></span><span class="task-text">一句话做出了发微信的照片，它说明了没有放大。</span></li>
-<li class="task"><span class="task-box" aria-hidden="true"></span><span class="task-text">我至少说过一次「哪里不对」，它另存了一张新照片。</span></li>
-<li class="task"><span class="task-box" aria-hidden="true"></span><span class="task-text">用自己的一张照片做了发微信的版本，在「预览」里看过。</span></li>
+<li class="task"><span class="task-box" aria-hidden="true"></span><span class="task-text">先用命令行做出了 800 × 800 的发微信照片。</span></li>
+<li class="task"><span class="task-box" aria-hidden="true"></span><span class="task-text"><code>mcp__photocraft__</code> 工具出现在 Harness 里，PhotoCraft 窗口开着。</span></li>
+<li class="task"><span class="task-box" aria-hidden="true"></span><span class="task-text">我看着窗口里的照片变亮、加字，而不是只在「预览」里看结果。</span></li>
+<li class="task"><span class="task-box" aria-hidden="true"></span><span class="task-text">我至少指挥它改了一处，它照做并另存了新照片。</span></li>
+<li class="task"><span class="task-box" aria-hidden="true"></span><span class="task-text">两张成品都看过，说得出哪种做法更顺手。</span></li>
+<li class="task"><span class="task-box" aria-hidden="true"></span><span class="task-text">原图没有变。</span></li>
 </ul>
-<p>上一讲：<a href="../../topics/artcraft/01-install-and-first-photo.html">装好 PhotoCraft，改第一张照片</a> · 下一讲：<a href="../../topics/artcraft/03-batch-photos.html">一组照片一起处理</a>。</p></div>
+<p>上一讲：<a href="../../topics/artcraft/01-install-and-first-photo.html">装好 PhotoCraft，改第一张照片</a> · 下一讲：<a href="../../topics/artcraft/03-wordcraft-letter.html">用 WordCraft 写一封信</a>。</p>
+<p>备查：<a href="https://getartcraft.com/apps/photocraft" target="_blank" rel="noopener">PhotoCraft 官网</a> · <a href="https://github.com/storytold/photocraft/blob/main/docs/control-protocol.md" target="_blank" rel="noopener">PhotoCraft 控制协议（桥接）</a></p></div>
 </div>
 <nav class="lesson-pager" aria-label="讲次导航">
 <a class="pager-link" href="01-install-and-first-photo.html"><span class="pager-label">上一讲</span><span class="pager-title">第 1 讲 · 装好 PhotoCraft，改第一张照片</span></a>
-<a class="pager-link pager-home" href="index.html"><span class="pager-label">专题</span><span class="pager-title">返回让 AI 帮你修照片</span></a>
-<a class="pager-link" href="03-batch-photos.html"><span class="pager-label">下一讲</span><span class="pager-title">第 3 讲 · 一组照片一起处理</span></a>
+<a class="pager-link pager-home" href="index.html"><span class="pager-label">专题</span><span class="pager-title">返回让 AI 帮你修图、做文档和剪片</span></a>
+<a class="pager-link" href="03-wordcraft-letter.html"><span class="pager-label">下一讲</span><span class="pager-title">第 3 讲 · 让 AI 写一封信</span></a>
 </nav>
 </div></article></main>
 <footer class="site-footer"><div class="wrap footer-inner">
@@ -134,6 +205,6 @@
 <nav class="footer-nav" aria-label="页脚导航"><a href="../../index.html">首页</a><a href="../../topics/index.html">专题</a><a href="../../dad/index.html">爸爸</a><a href="../../mom/index.html">妈妈</a><a href="../../gallery/index.html">拾趣</a><a href="../../search.html">搜索</a><a href="https://haoli-ku.github.io/Hao-Parents-AI-Lecture/topics/artcraft/02-one-sentence-edits.html" target="_blank" rel="noopener">在浏览器打开</a></nav>
 <p class="footer-copy" lang="zh-CN">© 2026 Hao Li · <a href="mailto:hli@sdu.dk">hli@sdu.dk</a> · 内容 <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a> · 代码 <a href="https://github.com/HaoLI-KU/Hao-Parents-AI-Lecture/blob/main/LICENSE" target="_blank" rel="noopener">MIT</a></p>
 </div></footer>
-<script defer src="../../assets/ui.js?v=260e2dd965"></script>
+<script defer src="../../assets/ui.js?v=d911c97adb"></script>
 </body>
 </html>

@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "PhotoCraft live window MCP",
+    "description": "Connects the open PhotoCraft window through its control bridge so Harness can edit the photo you are looking at.",
+    "detail": "docs/DETAIL.md"
+  }
+}

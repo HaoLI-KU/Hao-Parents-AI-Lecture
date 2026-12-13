@@ -1,93 +1,117 @@
 ---
-title: Edit a photo with one sentence
-summary: On the practice photo, first do one thing at a time (crop it square, add a line of Chinese text), then do brightening, cropping, shrinking and captioning in one sentence to make a photo ready for WeChat. Finally, try it on a photo of your own.
-zh_hash: e7ab9736ee
+title: Edit a photo with one sentence, and watch it happen in the app
+summary: First edit a photo with the command line, as in the last lesson; then connect PhotoCraft to Harness over MCP and do the same job in the open app window, watching it change and asking for one more fix; finally say how the two ways differ.
+zh_hash: a5823b3d14
 ---
-In the last lesson you installed PhotoCraft and brightened a photo. This lesson is about *how to ask*. First you ask for one thing at a time and get to know the results; then you put several things into one sentence and make a photo you can send straight to WeChat (China's main messaging app).
+Last lesson you brightened a photo from the command line. This lesson does the same job two ways: first you say nothing and wait for the result; then you let the AI change the photo in the PhotoCraft window that's open, so you watch it change bit by bit and can ask it to stop or change something at any point.
 
-You'll need the practice photo `practice-living-room.jpg` (1200 × 800) that you put in `originals/` last time.
+You'll need what you made last time: `~/Photo-Work/`, `tools/photocraft` and the practice photo `originals/practice-living-room.jpg` (1200 × 800).
 
-To check a photo's size in Preview: open the photo and press `⌘I (Command + I)` to open the Inspector, which shows the width and height in pixels.
+### 1. Do it once from the command line
 
-### 1. Open the photo workspace
-
-Every time you edit photos, **start a new Harness conversation with `~/Photo-Work` as the workspace**. That way Harness reads the workspace rules first: it knows the originals mustn't be touched and where the photos go.
-
-### 2. Crop it square
-
-```text
-Please crop originals/practice-living-room.jpg to a square, keeping the whole sofa in, and save it to output/.
-When you're done, tell me the new photo's width and height and open it in Preview.
-```
-
-Check it yourself:
-
-- The whole sofa is there; no part of it has been cut off.
-- Press `⌘I` to see the size. It should be **800 × 800**: the original is 800 high, so that's the largest square it can be.
-
-### 3. Add a line of Chinese text
-
-The caption below means "Weekend living room · 26 December". Keep it in Chinese: this is how you check that Chinese characters come out complete.
-
-```text
-On the square photo you just made, add a line of text: 周末的客厅 · 12 月 26 日
-Put it on the wall in the top-left corner, in a colour that stands out clearly against the wall, without covering the sofa. Save it as a new photo, don't overwrite the last one, then open it in Preview.
-```
-
-Check it yourself: in Preview, press `⌘+ (Command + plus)` to zoom in and read every character. The Chinese characters and numbers should all be complete, with no boxes or missing characters.
-
-### 4. Make a photo for WeChat with one sentence
-
-So far it has been one thing at a time. Once you're comfortable, you can put several things into one sentence:
+**Start a new Harness conversation with `~/Photo-Work` as the workspace** and send this:
 
 ```text
 Please use originals/practice-living-room.jpg to make a photo for WeChat:
-make it a bit brighter, with natural colours; crop it to a square, keeping the whole sofa in; make it a suitable size for WeChat (the long side no more than 1600 pixels, and don't enlarge a photo that's already smaller);
-add a line of text 周末的客厅 · 12 月 26 日 on the wall in the top-left corner, in a colour that's easy to read; remove the shooting location and other details; save it as a JPEG in output/.
+make it a bit brighter, with natural colours; crop it to a square, keeping the whole sofa in; shrink it to a size that suits WeChat (the long side no more than 1600 pixels, and don't enlarge a photo that's already smaller);
+add a line of Chinese text 周末的客厅 · 12 月 26 日 ("Weekend living room · 26 December") on the wall in the top-left corner, in a colour that's easy to read; remove the shooting location and other details; save it as a JPEG in output/.
 When you're done, tell me what you did at each step and the new photo's size, then open the original and the finished photo together in Preview.
 ```
 
-It should tell you that after cropping the photo is 800 × 800, already smaller than 1600, so it **didn't enlarge it**. If it did enlarge it, remind it of the rule "only shrink, never enlarge" and ask it to do it again.
+It should tell you the photo is 800 × 800 after cropping, already smaller than 1600, so it **didn't enlarge it**. In Preview, press `⌘I (Command + I)` to see the size, and `⌘+ (Command + plus)` to zoom in and check that no Chinese characters are missing.
 
 <figure>
   <img src="../../../assets/topics/artcraft/screenshots/02-wechat-square.jpg"
        alt="A brightened square photo of the living room with the whole sofa in it; on the wall at the top left is a line of dark grey Chinese text: 周末的客厅 · 12 月 26 日"
        width="800" height="800" loading="lazy">
-  <figcaption>The actual result from PhotoCraft's command-line tool: brightened, cropped to 800 × 800 and captioned in Noto Sans CJK SC, a font that comes with the tool. The practice photo was made by darkening an AI-generated living room picture.</figcaption>
+  <figcaption>The result from the command line: brightened, cropped to 800 × 800 and captioned. This lesson does the same job again over MCP in the app window, and the result should look the same.</figcaption>
 </figure>
 
-### 5. If it looks wrong, say exactly what you see
+### 2. Connect PhotoCraft to Harness over MCP
 
-The position, colour and size the AI picks may not be what you had in mind. Say what's wrong:
+You only do this once, so it's best to have a family member next to you. It lets Harness change the PhotoCraft window that's **actually running**, instead of quietly working in the background.
 
-- "The text is too small. Make it bigger."
-- "The text is covering the curtain. Move it a bit to the right."
-- "The text colour is too pale; I can't read it."
-- "Make me two versions: one with the text at the top left and one with it at the bottom, and I'll choose."
-
-Each time it saves a new photo and doesn't overwrite the earlier ones. When you're done, just tell it which one you've chosen.
-
-### 6. Try it on your own photo
-
-Once you're comfortable, use one of your own photos:
-
-1. On your iPhone, select the photo and send it to this Mac with AirDrop. It appears in Downloads.
-2. In Harness, say:
+First download the course configuration file: [photocraft-mcp.zip](../../../assets/topics/artcraft/examples/photocraft-mcp.zip). It lands in Downloads. Then, in Harness, say:
 
 ```text
-Please copy the newest photo in Downloads into originals/ and tell me its file name and size.
-Then make a WeChat version: a bit brighter; the long side no more than 1600 pixels; remove the shooting location and other details; save it as a JPEG in output/.
-When you're done, open the original and the finished photo together in Preview.
+Please connect PhotoCraft to Harness's MCP client, using the live window (bridge mode):
+1. Unzip photocraft-mcp.zip from Downloads to get a photocraft-mcp folder, and copy it to ~/Photo-Work/tools/mcp/. Copy only these configuration files; don't change their contents.
+2. Start PhotoCraft's bridge:
+   open -a PhotoCraft --args --control 7878 --control-token-file ~/Photo-Work/tools/mcp/token --automation-read-root ~/Photo-Work --automation-write-root ~/Photo-Work
+   Wait until ~/Photo-Work/tools/mcp/token appears.
+3. Use your plugin manager to install ~/Photo-Work/tools/mcp/photocraft-mcp, until tools starting with mcp__photocraft__ appear in the tool list.
+4. Don't change any other settings. If any step fails, stop and tell me exactly what's on screen; don't pretend it worked.
 ```
 
-iPhone photos are usually about 4000 pixels wide, so this time it should really shrink the photo to 1600 on the long side. Your own photos stay only on this Mac, in `~/Photo-Work/`. Don't send them to the course and don't upload them anywhere.
+If it says it has no plugin manager, ask a family member to help: in Harness, go to the Plugins page, choose Add local plugin, and point it at `~/Photo-Work/tools/mcp/photocraft-mcp`. Then come back to the conversation and have it confirm the tools have appeared.
+
+Check it yourself:
+
+- The PhotoCraft window is open;
+- the tool names Harness reports include `mcp__photocraft__doc_open`, `mcp__photocraft__command_run` and `mcp__photocraft__doc_save`;
+- `~/Photo-Work/tools/mcp/token` exists.
+
+### 3. Watch it work in the window
+
+In the same conversation, send:
+
+```text
+Please use MCP to edit originals/practice-living-room.jpg in the PhotoCraft window that's open now:
+open it first, then raise the brightness by 25 and make the colours a little more natural; I want to watch the window change.
+When you're done, show me a screenshot of the window, but don't save yet.
+```
+
+You should see the photo get brighter in the PhotoCraft window. Then send:
+
+```text
+Add a line of Chinese text in the bottom-left corner: 上海温室花园 · 虚构示例 ("Shanghai glasshouse garden · fictional example"), in PingFang, white, size 52.
+When you're done, show me a screenshot, then save it as a JPEG in output/practice-living-room-mcp.jpg.
+```
+
+Check the screenshot against the window: the Chinese is complete and sits inside the frame (if it runs off the canvas, have it read the canvas size and move the text back in). When it saves, it will warn that the layers will be flattened; that's a normal JPEG reminder.
+
+### 4. Make one change yourself
+
+Now it's your turn to direct. Watch the window and say one thing, for example:
+
+- "The text is too small. Make it bigger."
+- "The text is covering the sofa. Move it down."
+- "A bit brighter, but don't let the view out of the window go white."
+- "Drop that last step and go back."
+
+It changes the same window; if you don't like it, keep going until you say "that's it, save it".
+
+### 5. How the two ways differ
+
+| | Command line (step 1) | MCP live window (steps 3–4) |
+|---|---|---|
+| How you wait | You ask, wait for it to finish, then look at the result in Preview | You watch the window change, and can stop or change things at any point |
+| If it goes wrong | It saves another new photo, and you compare | You can step back, and see the change in the window straight away |
+| Good for | Getting one job done, batches, not wanting to watch the screen | Joining in, fine-tuning, seeing every step |
+| This time's result | The command-line version in `output/` | `output/practice-living-room-mcp.jpg` |
+
+Keep both and compare them in Preview; they should be very close. Whichever feels easier, use that one from now on.
+
+### 6. If something goes wrong, check these first
+
+| What you see | Try this first |
+|---|---|
+| There are no `mcp__photocraft__` tools | Check that PhotoCraft is open and `tools/mcp/token` exists; have Harness install the plugin again, or start a new conversation |
+| Harness says it has no plugin manager | Ask a family member to add a local plugin on the Plugins page, pointing at `~/Photo-Work/tools/mcp/photocraft-mcp` |
+| The window doesn't change | Check the tool is an `mcp__photocraft__` one and not another command-line run in the background; have it report the current file from `doc_inspect` |
+| Saving says format/quality can't be used | In bridge mode the format and quality follow the app's settings; give it only a path and let it save by file extension |
+| The text runs off the canvas | Have it read the width and height with `doc_inspect` first, then move the text back in with `layer.translate` |
+| You've made a mess and want to start again | Say "go back one step" or "open the original in originals/ again"; don't let it overwrite the original |
 
 ### Checklist
 
-- [ ] The square photo is 800 × 800, with the whole sofa in it.
-- [ ] Zoomed in, the Chinese text is complete, with no missing characters.
-- [ ] One sentence produced a WeChat photo, and it told me it didn't enlarge the photo.
-- [ ] At least once, I said what was wrong and it saved a new photo.
-- [ ] I made a WeChat version of one of my own photos and looked at it in Preview.
+- [ ] The command line made an 800 × 800 photo ready for WeChat.
+- [ ] The `mcp__photocraft__` tools appear in Harness, and the PhotoCraft window is open.
+- [ ] I watched the photo get brighter and the text appear in the window, not just the result in Preview.
+- [ ] I directed at least one change, it did as asked and saved a new photo.
+- [ ] I've looked at both results and can say which way felt easier.
+- [ ] The original hasn't changed.
 
-Previous lesson: [Install PhotoCraft and edit your first photo](01-install-and-first-photo.md) · Next lesson: [Process a set of photos in one go](03-batch-photos.md).
+Previous lesson: [Install PhotoCraft and edit your first photo](01-install-and-first-photo.md) · Next lesson: [Write a letter with AI](03-wordcraft-letter.md) (in WordCraft).
+
+For reference: [PhotoCraft website](https://getartcraft.com/apps/photocraft) · [PhotoCraft control protocol (bridge)](https://github.com/storytold/photocraft/blob/main/docs/control-protocol.md)

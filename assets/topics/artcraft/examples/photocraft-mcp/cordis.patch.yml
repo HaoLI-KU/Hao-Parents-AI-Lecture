@@ -1,0 +1,15 @@
+- insert:
+    - id: photocraft-mcp
+      name: '@deepseek-ai/dsh-mcp-client'
+      config:
+        serverName: photocraft
+        transport: stdio
+        command: !!js process.env.HOME + '/Photo-Work/tools/photocraft'
+        args:
+          - mcp
+          - --bridge
+          - 127.0.0.1:7878
+          - --control-token-file
+          - !!js process.env.HOME + '/Photo-Work/tools/mcp/token'
+        failOnStartupError: false
+        startupTimeoutMs: 20000

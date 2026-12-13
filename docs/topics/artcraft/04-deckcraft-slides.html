@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="zh-CN" data-page-dir="topics/artcraft/" data-page-path="topics/artcraft/04-deckcraft-slides.html">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>用 DeckCraft 做三页家庭小演示 · 爸妈的 Mac 与 AI 课</title>
+<meta name="description" content="装好 DeckCraft App 和命令行，用一句话从零做出三页家庭演示（标题、三条要点、一张小表格），渲染成图片逐页核对，再用 PowerPoint 打开成品并导出 PDF。">
+<meta name="theme-color" content="#f7f6f2">
+<link rel="alternate" hreflang="zh-CN" href="https://haoli-ku.github.io/Hao-Parents-AI-Lecture/topics/artcraft/04-deckcraft-slides.html">
+<link rel="alternate" hreflang="en-GB" href="https://haoli-ku.github.io/Hao-Parents-AI-Lecture/en/topics/artcraft/04-deckcraft-slides.html">
+<link rel="alternate" hreflang="x-default" href="https://haoli-ku.github.io/Hao-Parents-AI-Lecture/topics/artcraft/04-deckcraft-slides.html">
+<script data-embed-nav>
+(function () {
+  var site = "https://haoli-ku.github.io/Hao-Parents-AI-Lecture/";
+  var dir = "topics/artcraft/";
+  var embedded = false;
+  try { embedded = window.top !== window.self; } catch (error) { embedded = true; }
+  if (!embedded) return;
+  var base = document.createElement("base");
+  base.href = site + dir;
+  document.head.appendChild(base);
+  document.addEventListener("click", function (event) {
+    if (event.button !== 0 || event.defaultPrevented || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+    var link = event.target && event.target.closest ? event.target.closest("a[href]") : null;
+    if (!link || link.hasAttribute("download")) return;
+    if (link.target && link.target !== "_self") return;
+    var href = link.getAttribute("href");
+    if (!href || href.charAt(0) === "#" || /^(?:[a-z][a-z0-9+.-]*:|\/\/)/i.test(href)) return;
+    event.preventDefault();
+    window.location.assign(new URL(href, site + dir).href);
+  }, true);
+})();
+</script>
+<script>window.courseStrings = {"menu_open": "打开导航菜单", "menu_close": "关闭导航菜单", "copy": "复制", "copied": "已复制", "copy_failed": "请手动选择", "status_draft": "草稿", "status_followup": "后续课", "topic": "专题", "lesson_n": "第 {n} 讲", "sections_found": "找到 {n} 个段落", "search_index_missing": "搜索索引没有加载，请刷新页面。", "search_type": "输入关键词开始搜索。", "search_none": "没有找到相关内容。"};</script>
+<link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../assets/style.css?v=d911c97adb">
+</head>
+<body class="page-session route-both">
+<a class="skip-link" href="#main">跳到正文</a>
+<header class="site-header" data-site-header>
+<div class="wrap header-inner">
+<a class="brand" href="../../index.html"><span class="brand-mark" aria-hidden="true">AI</span><span class="brand-text"><span class="brand-name">爸妈的 AI 课</span><span class="brand-role">家庭课程</span></span></a>
+<nav class="site-nav" id="siteNav" aria-label="主导航"><a href="../../index.html">首页</a><a href="../../topics/index.html" class="is-active" aria-current="true">专题</a><a href="../../dad/index.html">爸爸</a><a href="../../mom/index.html">妈妈</a><a href="../../gallery/index.html">拾趣</a></nav>
+<form class="header-search" action="../../search.html" method="get" role="search">
+<label class="sr-only" for="header-q">搜索课程</label>
+<input id="header-q" name="q" type="search" placeholder="搜索课程" autocomplete="off">
+<button type="submit">搜索</button>
+</form>
+<nav class="lang-switch" aria-label="语言"><a href="../../topics/artcraft/04-deckcraft-slides.html" hreflang="zh-CN" lang="zh-CN" title="中文" aria-current="true">中文</a><a href="../../en/topics/artcraft/04-deckcraft-slides.html" hreflang="en-GB" lang="en-GB" title="English">EN</a></nav>
+<button class="menu-toggle" type="button" aria-label="打开导航菜单" aria-expanded="false" aria-controls="siteNav"><span class="menu-icon" aria-hidden="true"></span></button>
+</div>
+</header>
+<main id="main"><article class="lesson-page route-both"><div class="wrap">
+<nav class="breadcrumb" aria-label="面包屑"><a href="../../index.html">首页</a><span aria-hidden="true">/</span><a href="../index.html">专题</a><span aria-hidden="true">/</span><a href="index.html">让 AI 帮你修图、做文档和剪片</a><span aria-hidden="true">/</span><span>第 4 讲</span></nav>
+<header class="lesson-hero">
+<p class="eyebrow">专题 · 让 AI 帮你修图、做文档和剪片 · 第 4 讲 · 共同</p>
+<h1>用 DeckCraft 做三页家庭小演示</h1>
+<p class="lesson-summary">装好 DeckCraft App 和命令行，用一句话从零做出三页家庭演示（标题、三条要点、一张小表格），渲染成图片逐页核对，再用 PowerPoint 打开成品并导出 PDF。</p>
+</header>
+<div class="lesson-layout">
+<aside class="toc" aria-label="本节步骤"><p class="toc-title">本节步骤</p><nav class="toc-nav"><a href="#step-1"><span class="toc-num">01</span><span>建演示工作区</span></a><a href="#step-2"><span class="toc-num">02</span><span>装 DeckCraft App 和命令行</span></a><a href="#step-3"><span class="toc-num">03</span><span>说清三页，让 AI 从零做出来</span></a><a href="#step-4"><span class="toc-num">04</span><span>渲染成图片，逐页看中文</span></a><a href="#step-5"><span class="toc-num">05</span><span>用 PowerPoint 打开核对，再导出 PDF</span></a><a href="#step-6"><span class="toc-num">06</span><span>出问题时先查这几件事</span></a><a href="#step-7"><span class="toc-num">07</span><span>检查清单</span></a></nav></aside>
+<div class="lesson-body" id="session"><p>这一讲把做演示交给 AI：你说清三页各讲什么，Harness 用 DeckCraft 的命令行把文件做出来，你只负责打开核对。前置是<a href="../../topics/artcraft/02-one-sentence-edits.html">一句话改照片</a>（修照片 02）：那一讲你已经在会话里说清要什么、在「预览」里核对过结果，这一讲用同一套办法。</p>
+<p>先认识几个名字：DeckCraft 是做演示的工具，作用类似 PowerPoint；<code>deckcraft-cli</code> 是没有窗口的 DeckCraft，Harness 用它做文件，你不用打开；<code>.deckcraft</code> 是它自己的格式，改起来不丢内容，留作底稿；<code>.pptx</code> 是拿去打开和发送的 PowerPoint 文件。两条规矩：<strong>只在副本上改，不覆盖原件</strong>；成品放 <code>~/Deck-Work/output/</code>。DeckCraft 的菜单是英文（目前没有简体中文界面），但幻灯片里的中文能正常显示；本讲不靠点菜单，App 只用来打开看结果。课稿里的命令块是「Harness 实际做了什么」的备查记录，不需要你输入。</p>
+<h2 id="step-1">1. 建演示工作区</h2>
+<p>打开 Harness，新开一个会话，发下面这段；它应该列出 <code>input</code>、<code>tools</code>、<code>output</code> 和 <code>AGENTS.md</code>。</p>
+<div class="prompt"><div class="prompt-head"><span class="prompt-label">提示词</span><button class="prompt-copy" type="button" aria-label="复制提示词">复制</button></div><pre><code class="language-text">请在我的个人文件夹里建演示工作区 ~/Deck-Work/，里面建 input、tools、output 三个文件夹，再写一个简短的 AGENTS.md：只在副本上改、不覆盖原件；做好的演示和导出文件都放 output/，文件名带日期；每页 960 × 540 点（16:9），中文用系统中文字体；做完报告每个文件的完整路径，不上传任何文件。
+只建文件夹和这一个 AGENTS.md，不要动其他文件。做完列出 ~/Deck-Work/ 里有什么，并把 AGENTS.md 念一遍。
+</code></pre></div>
+<h2 id="step-2">2. 装 DeckCraft App 和命令行</h2>
+<p><strong>新开一个会话，工作区选 <code>~/Deck-Work</code></strong>，发：</p>
+<div class="prompt"><div class="prompt-head"><span class="prompt-label">提示词</span><button class="prompt-copy" type="button" aria-label="复制提示词">复制</button></div><pre><code class="language-text">请帮我装 DeckCraft，App 和命令行都要（macOS，Apple 芯片）。
+1. 从 https://github.com/storytold/deckcraft/releases/latest 用 curl 下载 macOS 的 DMG（deckcraft-&lt;版本&gt;-macos-universal.dmg）、命令行 zip（deckcraft-cli-&lt;版本&gt;-macos-universal.zip）和 SHA256SUMS.txt 到 ~/Downloads；已经下过就不再下。
+2. 用 shasum -a 256 算 DMG 和 zip 的哈希，和 SHA256SUMS.txt 里对应两行逐字比较；不一致就停下来告诉我，不要继续。
+3. 挂载 DMG，把 DeckCraft.app 拷进「应用程序」后卸载；解压 zip 到 ~/Deck-Work/tools/，保留许可文件；再建 ~/Deck-Work/tools/deckcraft 包装脚本，用 exec 调用解压出来的 deckcraft-cli、参数原样传过去，并加上可执行权限。
+4. 运行 tools/deckcraft --version；只改 ~/Deck-Work/tools/、「应用程序」和 ~/Downloads 里这几个文件。做完告诉我：版本号、两个哈希是否完全一样、tools 里有什么、DeckCraft 是否在「应用程序」里。
+</code></pre></div>
+<p>亲手核对：两个哈希和 <code>SHA256SUMS.txt</code> 里对应行完全一样；版本号像 <code>deckcraft-cli 0.20.0</code>；<code>tools/</code> 里有 <code>deckcraft</code> 和解压出来的文件夹；「应用程序」里有 DeckCraft，第一次打开不会提示「已损坏」（App 已公证）。</p>
+<p>App 的 DMG 约 124 MB，命令行 zip 约 96 MB，都从 GitHub 下载。国内下载慢或失败时，请家人在能顺利访问 GitHub 的地方把这三个文件下好，用微信电脑版发过来存到「下载」，再把上面这段原样发一次：它会跳过下载，照样核对哈希。</p>
+<p>Harness 会运行类似下面的命令（备查，版本号以实际为准）：</p>
+<pre><code class="language-sh">cd ~/Downloads
+curl -LO https://github.com/storytold/deckcraft/releases/download/v0.20.0/deckcraft-0.20.0-macos-universal.dmg -LO https://github.com/storytold/deckcraft/releases/download/v0.20.0/deckcraft-cli-0.20.0-macos-universal.zip -LO https://github.com/storytold/deckcraft/releases/download/v0.20.0/SHA256SUMS.txt
+shasum -a 256 deckcraft-0.20.0-macos-universal.dmg deckcraft-cli-0.20.0-macos-universal.zip
+hdiutil attach deckcraft-0.20.0-macos-universal.dmg &amp;&amp; ditto &quot;/Volumes/DeckCraft/DeckCraft.app&quot; /Applications/DeckCraft.app &amp;&amp; hdiutil detach &quot;/Volumes/DeckCraft&quot;
+ditto -x -k deckcraft-cli-0.20.0-macos-universal.zip ~/Deck-Work/tools/
+printf '#!/bin/sh\nexec &quot;$HOME/Deck-Work/tools/deckcraft-cli-0.20.0-macos-universal/deckcraft-cli&quot; &quot;$@&quot;\n' &gt; ~/Deck-Work/tools/deckcraft
+chmod +x ~/Deck-Work/tools/deckcraft &amp;&amp; ~/Deck-Work/tools/deckcraft --version
+</code></pre>
+<h2 id="step-3">3. 说清三页，让 AI 从零做出来</h2>
+<p><strong>新开一个会话，工作区选 <code>~/Deck-Work</code></strong>。先把三页内容说清楚：</p>
+<div class="prompt"><div class="prompt-head"><span class="prompt-label">提示词</span><button class="prompt-copy" type="button" aria-label="复制提示词">复制</button></div><pre><code class="language-text">请用 DeckCraft 命令行的 run 从零做一个三页的家庭小演示，主题「春天的周末」（虚构示例），16:9，中文，第一页就是标题页，前面不要留空白页。
+第 1 页标题「春天的周末」，下面一行小字「2026 年 3 月」。
+第 2 页标题「我们去了哪里」，三条要点：中山公园看早樱、河边慢慢走、回家一起包饺子。
+第 3 页标题「周末安排」，一张 4 行 2 列的小表格：时间 / 做什么；周六上午 / 中山公园；周六下午 / 在家休息；周日 / 包饺子。
+先存成 output/2026-03-周末.deckcraft，再用 convert 导出 output/2026-03-周末.pptx，只写这两个文件；做完报告两个文件的路径和大小、每页标题、一共几页。
+</code></pre></div>
+<p>它应该报告 <strong>3 页</strong>，第一页是「春天的周末」。从零新建时 DeckCraft 会先放一张空白标题页；如果它没处理，提醒它「删掉多出来的空白页」。<code>.pptx</code> 大约二十多 KB，内容不同会有出入；页数和标题对得上才算做完。</p>
+<h2 id="step-4">4. 渲染成图片，逐页看中文</h2>
+<div class="prompt"><div class="prompt-head"><span class="prompt-label">提示词</span><button class="prompt-copy" type="button" aria-label="复制提示词">复制</button></div><pre><code class="language-text">请用 render 把 output/2026-03-周末.pptx 的每一页渲染成 PNG，放到 output/预览/，用 --scale 2；做完列出每张图的路径和像素尺寸，并在「预览」里打开第一张。
+</code></pre></div>
+<p>应该得到 3 张 <strong>1920 × 1080</strong> 的图片。在「预览」里逐页核对：中文完整，没有方框或缺字；标题没被正文或表格压住，文字没跑出页面；表格四行两列都在，格子里的字没挤在一起；字号在电脑上看得清。看着不对就照实说，例如「第二页字太小」「表格太挤，行高一点」，让它把新版另存一份再渲染，别覆盖刚才那张。</p>
+<h2 id="step-5">5. 用 PowerPoint 打开核对，再导出 PDF</h2>
+<p>渲染图是 DeckCraft 自己画的，不等于 PowerPoint 里的样子。DeckCraft 还是 alpha，官方说功能面约 84%、能投入真实工作约 55%，PPTX 也只在自家做的演示上验证过，所以<strong>一定要用 PowerPoint 打开一次</strong>：在 <code>output/</code> 里双击 <code>.pptx</code>（没有 PowerPoint 就右键「打开方式」选 Keynote，或用浏览器登录网页版 PowerPoint），一页页看顺序对不对、中文有没有变成方框、表格线在不在、文字有没有跑出页面。版式和渲染图略有差别是正常的，<strong>以 PowerPoint 里看到的为准</strong>；有明显问题就回第 3、4 步让它改。</p>
+<p>核对没问题，再说：</p>
+<div class="prompt"><div class="prompt-head"><span class="prompt-label">提示词</span><button class="prompt-copy" type="button" aria-label="复制提示词">复制</button></div><pre><code class="language-text">请用 convert 把 output/2026-03-周末.pptx 导出成 output/2026-03-周末.pdf，不要动 pptx；做完告诉我路径和大小，并在「预览」里打开。
+</code></pre></div>
+<p>在「预览」里翻一遍 PDF，中文和版式都正常，就可以发微信给家人。想看看 <code>.deckcraft</code> 本身，可以双击用 DeckCraft App 打开；菜单是英文的，但内容正常显示。</p>
+<h2 id="step-6">6. 出问题时先查这几件事</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>现象</th>
+<th>先这样做</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>下载很慢、失败或哈希不一致</td>
+<td>请家人在国外下好三个文件发过来，放进「下载」，再发一次第 2 步的提示词；哈希不一致就删掉重下，不要跳过核对</td>
+</tr>
+<tr>
+<td>App 提示「无法打开」或「已损坏」</td>
+<td>先确认 DMG 哈希一致；仍然不行就只对 DeckCraft.app 去掉隔离标记（<code>xattr -d com.apple.quarantine</code>），或先只用命令行做文件</td>
+</tr>
+<tr>
+<td>渲染图里中文是方框或缺字</td>
+<td>让它换成系统中文字体（例如 PingFang SC）重做这一页再渲染；不行就以 PowerPoint 里看到的为准</td>
+</tr>
+<tr>
+<td>PowerPoint 里版式错位、字跑出页面</td>
+<td>说清哪一页哪个元素，让它改 <code>.deckcraft</code> 后重新导出；不要直接改 pptx</td>
+</tr>
+<tr>
+<td>Harness 说找不到文件</td>
+<td>先确认会话工作区是 <code>~/Deck-Work</code>，再让它列出 <code>output/</code> 里有什么</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="step-7">检查清单</h2>
+<ul>
+<li class="task"><span class="task-box" aria-hidden="true"></span><span class="task-text"><code>~/Deck-Work/</code> 里有 <code>input</code>、<code>tools</code>、<code>output</code> 和 <code>AGENTS.md</code>，新会话能复述规则。</span></li>
+<li class="task"><span class="task-box" aria-hidden="true"></span><span class="task-text">两个哈希完全一样，<code>tools/deckcraft --version</code> 显示版本号，「应用程序」里有 DeckCraft。</span></li>
+<li class="task"><span class="task-box" aria-hidden="true"></span><span class="task-text"><code>output/</code> 里有 <code>.deckcraft</code> 和 <code>.pptx</code>，正好 3 页，第一页是标题页。</span></li>
+<li class="task"><span class="task-box" aria-hidden="true"></span><span class="task-text">渲染出 3 张 1920 × 1080 的图片，逐页看过中文和版式。</span></li>
+<li class="task"><span class="task-box" aria-hidden="true"></span><span class="task-text">用 PowerPoint、Keynote 或网页版 PowerPoint 打开过，中文和表格都正常，PDF 也打开了，原件没被改。</span></li>
+</ul>
+<p>上一讲：<a href="../../topics/artcraft/03-wordcraft-letter.html">让 AI 写一封信</a> · 下一讲：<a href="../../topics/artcraft/05-gridcraft-budget.html">用 GridCraft 做一份家庭月度预算</a>。备查：<a href="https://getartcraft.com/apps/deckcraft" target="_blank" rel="noopener">DeckCraft 官网</a> · <a href="https://github.com/storytold/deckcraft/releases/latest" target="_blank" rel="noopener">最新版本</a> · <a href="https://github.com/storytold/deckcraft" target="_blank" rel="noopener">GitHub 仓库</a></p></div>
+</div>
+<nav class="lesson-pager" aria-label="讲次导航">
+<a class="pager-link" href="03-wordcraft-letter.html"><span class="pager-label">上一讲</span><span class="pager-title">第 3 讲 · 让 AI 写一封信</span></a>
+<a class="pager-link pager-home" href="index.html"><span class="pager-label">专题</span><span class="pager-title">返回让 AI 帮你修图、做文档和剪片</span></a>
+<a class="pager-link" href="05-gridcraft-budget.html"><span class="pager-label">下一讲</span><span class="pager-title">第 5 讲 · 用 GridCraft 做一份家庭月度预算</span></a>
+</nav>
+</div></article></main>
+<footer class="site-footer"><div class="wrap footer-inner">
+<div class="footer-brand"><span class="brand-mark" aria-hidden="true">AI</span><span><strong>爸妈的 Mac 与 AI 课</strong><small>家庭课程 · 持续更新</small></span></div>
+<nav class="footer-nav" aria-label="页脚导航"><a href="../../index.html">首页</a><a href="../../topics/index.html">专题</a><a href="../../dad/index.html">爸爸</a><a href="../../mom/index.html">妈妈</a><a href="../../gallery/index.html">拾趣</a><a href="../../search.html">搜索</a><a href="https://haoli-ku.github.io/Hao-Parents-AI-Lecture/topics/artcraft/04-deckcraft-slides.html" target="_blank" rel="noopener">在浏览器打开</a></nav>
+<p class="footer-copy" lang="zh-CN">© 2026 Hao Li · <a href="mailto:hli@sdu.dk">hli@sdu.dk</a> · 内容 <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a> · 代码 <a href="https://github.com/HaoLI-KU/Hao-Parents-AI-Lecture/blob/main/LICENSE" target="_blank" rel="noopener">MIT</a></p>
+</div></footer>
+<script defer src="../../assets/ui.js?v=d911c97adb"></script>
+</body>
+</html>

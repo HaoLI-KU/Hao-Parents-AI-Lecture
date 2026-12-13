@@ -1,0 +1,175 @@
+<!doctype html>
+<html lang="zh-CN" data-page-dir="topics/artcraft/" data-page-path="topics/artcraft/07-filmcraft-finish.html">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>精修短片并导出 · 爸妈的 Mac 与 AI 课</title>
+<meta name="description" content="在初版上加转场、中文片头片尾、字幕和配乐，让音乐在人说话时自动变小；你在窗口里自己拖一处、说一句修改；最后导出能发给家人的 MP4，在 Mac 和手机上各看一遍。">
+<meta name="theme-color" content="#f7f6f2">
+<link rel="alternate" hreflang="zh-CN" href="https://haoli-ku.github.io/Hao-Parents-AI-Lecture/topics/artcraft/07-filmcraft-finish.html">
+<link rel="alternate" hreflang="en-GB" href="https://haoli-ku.github.io/Hao-Parents-AI-Lecture/en/topics/artcraft/07-filmcraft-finish.html">
+<link rel="alternate" hreflang="x-default" href="https://haoli-ku.github.io/Hao-Parents-AI-Lecture/topics/artcraft/07-filmcraft-finish.html">
+<script data-embed-nav>
+(function () {
+  var site = "https://haoli-ku.github.io/Hao-Parents-AI-Lecture/";
+  var dir = "topics/artcraft/";
+  var embedded = false;
+  try { embedded = window.top !== window.self; } catch (error) { embedded = true; }
+  if (!embedded) return;
+  var base = document.createElement("base");
+  base.href = site + dir;
+  document.head.appendChild(base);
+  document.addEventListener("click", function (event) {
+    if (event.button !== 0 || event.defaultPrevented || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+    var link = event.target && event.target.closest ? event.target.closest("a[href]") : null;
+    if (!link || link.hasAttribute("download")) return;
+    if (link.target && link.target !== "_self") return;
+    var href = link.getAttribute("href");
+    if (!href || href.charAt(0) === "#" || /^(?:[a-z][a-z0-9+.-]*:|\/\/)/i.test(href)) return;
+    event.preventDefault();
+    window.location.assign(new URL(href, site + dir).href);
+  }, true);
+})();
+</script>
+<script>window.courseStrings = {"menu_open": "打开导航菜单", "menu_close": "关闭导航菜单", "copy": "复制", "copied": "已复制", "copy_failed": "请手动选择", "status_draft": "草稿", "status_followup": "后续课", "topic": "专题", "lesson_n": "第 {n} 讲", "sections_found": "找到 {n} 个段落", "search_index_missing": "搜索索引没有加载，请刷新页面。", "search_type": "输入关键词开始搜索。", "search_none": "没有找到相关内容。"};</script>
+<link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../assets/style.css?v=d911c97adb">
+</head>
+<body class="page-session route-mom">
+<a class="skip-link" href="#main">跳到正文</a>
+<header class="site-header" data-site-header>
+<div class="wrap header-inner">
+<a class="brand" href="../../index.html"><span class="brand-mark" aria-hidden="true">AI</span><span class="brand-text"><span class="brand-name">爸妈的 AI 课</span><span class="brand-role">家庭课程</span></span></a>
+<nav class="site-nav" id="siteNav" aria-label="主导航"><a href="../../index.html">首页</a><a href="../../topics/index.html" class="is-active" aria-current="true">专题</a><a href="../../dad/index.html">爸爸</a><a href="../../mom/index.html">妈妈</a><a href="../../gallery/index.html">拾趣</a></nav>
+<form class="header-search" action="../../search.html" method="get" role="search">
+<label class="sr-only" for="header-q">搜索课程</label>
+<input id="header-q" name="q" type="search" placeholder="搜索课程" autocomplete="off">
+<button type="submit">搜索</button>
+</form>
+<nav class="lang-switch" aria-label="语言"><a href="../../topics/artcraft/07-filmcraft-finish.html" hreflang="zh-CN" lang="zh-CN" title="中文" aria-current="true">中文</a><a href="../../en/topics/artcraft/07-filmcraft-finish.html" hreflang="en-GB" lang="en-GB" title="English">EN</a></nav>
+<button class="menu-toggle" type="button" aria-label="打开导航菜单" aria-expanded="false" aria-controls="siteNav"><span class="menu-icon" aria-hidden="true"></span></button>
+</div>
+</header>
+<main id="main"><article class="lesson-page route-mom"><div class="wrap">
+<nav class="breadcrumb" aria-label="面包屑"><a href="../../index.html">首页</a><span aria-hidden="true">/</span><a href="../index.html">专题</a><span aria-hidden="true">/</span><a href="index.html">让 AI 帮你修图、做文档和剪片</a><span aria-hidden="true">/</span><span>第 7 讲</span></nav>
+<header class="lesson-hero">
+<p class="eyebrow">专题 · 让 AI 帮你修图、做文档和剪片 · 第 7 讲 · 妈妈</p>
+<h1>精修短片并导出</h1>
+<p class="lesson-summary">在初版上加转场、中文片头片尾、字幕和配乐，让音乐在人说话时自动变小；你在窗口里自己拖一处、说一句修改；最后导出能发给家人的 MP4，在 Mac 和手机上各看一遍。</p>
+</header>
+<div class="lesson-layout">
+<aside class="toc" aria-label="本节步骤"><p class="toc-title">本节步骤</p><nav class="toc-nav"><a href="#step-1"><span class="toc-num">01</span><span>打开工程，确认还在</span></a><a href="#step-2"><span class="toc-num">02</span><span>加转场和片头片尾</span></a><a href="#step-3"><span class="toc-num">03</span><span>加字幕</span></a><a href="#step-4"><span class="toc-num">04</span><span>配乐和自动闪避</span></a><a href="#step-5"><span class="toc-num">05</span><span>你自己拖一处</span></a><a href="#step-6"><span class="toc-num">06</span><span>导出成片</span></a><a href="#step-7"><span class="toc-num">07</span><span>发给家人前再看一遍</span></a><a href="#step-8"><span class="toc-num">08</span><span>出问题时先查这几件事</span></a><a href="#step-9"><span class="toc-num">09</span><span>检查清单</span></a></nav></aside>
+<div class="lesson-body" id="session"><p>初版有了顺序，这一讲把它变成能发出去的短片：加转场、片头和片尾、字幕、配乐，再导出 MP4。字幕的文字要你说给 AI 或写给它——这一版 FilmCraft 不能自动听写。</p>
+<p>需要准备：上一讲的工程 <code>~/Film-Work/projects/spring-walk.fcproj</code>、<code>~/Film-Work/clips/</code> 里的素材；如果上一讲的 FilmCraft 窗口关了，先在 Harness 里让它重新启动桥接。</p>
+<h2 id="step-1">1. 打开工程，确认还在</h2>
+<p><strong>新开一个 Harness 会话，工作区选 <code>~/Film-Work</code></strong>，发：</p>
+<div class="prompt"><div class="prompt-head"><span class="prompt-label">提示词</span><button class="prompt-copy" type="button" aria-label="复制提示词">复制</button></div><pre><code class="language-text">请用 MCP 打开 ~/Film-Work/projects/spring-walk.fcproj，在 FilmCraft 窗口里显示时间线，并告诉我现在一共多长、有几段画面。
+如果 MCP 工具不在，先用 FILMCRAFT_CONTROL_TOKEN=$(cat ~/Film-Work/tools/mcp/token) 启动 FilmCraft --control 9886，等窗口出现。
+</code></pre></div>
+<p>它应该报出总时长和片段数。窗口里能看到上一讲的时间线。</p>
+<h2 id="step-2">2. 加转场和片头片尾</h2>
+<div class="prompt"><div class="prompt-head"><span class="prompt-label">提示词</span><button class="prompt-copy" type="button" aria-label="复制提示词">复制</button></div><pre><code class="language-text">请在三个剪辑点各加一个 15 帧的交叉溶解。
+然后加中文片头「春天的周末」和副标题「一部虚构的家庭短片」，放在开头 0–5 秒；片尾「给小花园」放在最后 4 秒，黑底白字。
+做完截图给我看片头和片尾各一帧。
+</code></pre></div>
+<p>看截图核对：中文完整、没有方框；片头不挡主要画面；片尾停得够久。</p>
+<h2 id="step-3">3. 加字幕</h2>
+<p>先把你想要的字幕说给它；如果旁白是你自己录的，就按你记得的句子写。例如：</p>
+<div class="prompt"><div class="prompt-head"><span class="prompt-label">提示词</span><button class="prompt-copy" type="button" aria-label="复制提示词">复制</button></div><pre><code class="language-text">请给这部短片加中文字幕，用下面四句，时间按旁白的位置大致对齐：
+1. 去年冬天，我们在上海的家附近散步。
+2. 那天风很大，梧桐树的叶子落了一地。
+3. 妈妈说，等春天来了，我们再去那个小花园看看。
+4. 现在，春天真的来了。
+用 transcript.set 导入这四句（不要用自动转写，这一版没有），再用 transcript.createCaptions 生成字幕轨；
+字体用 PingFang SC、白色、带半透明黑底，放在画面下方。
+做完把字幕轨给我看，并导出 SRT 到 output/。
+</code></pre></div>
+<p>核对：字幕出现在时间线上；在窗口里把播放头拖到有旁白的位置，字幕应该出现；中文完整。</p>
+<h2 id="step-4">4. 配乐和自动闪避</h2>
+<p>用一段你有权使用的音乐（自己录的环境声、自己买的曲子，或明确允许使用的免费音乐）。把文件复制进 <code>~/Film-Work/clips/</code>，然后说：</p>
+<div class="prompt"><div class="prompt-head"><span class="prompt-label">提示词</span><button class="prompt-copy" type="button" aria-label="复制提示词">复制</button></div><pre><code class="language-text">请把 clips 里的音乐放到 A1 轨，铺满整条片子；把这段标成 music，把旁白轨标成 dialogue；
+用 essentialSound.generateDucking 生成闪避，让说话时音乐自动变小；
+如果音乐太轻或太响，调整音乐电平后再让我听。
+</code></pre></div>
+<p>它做完后，在窗口里播放一遍：人说话时音乐应该退下去，说完再回来；不能盖住人声，也不能忽大忽小。</p>
+<h2 id="step-5">5. 你自己拖一处</h2>
+<p>现在轮到你：在 FilmCraft 窗口里，把某一段的结尾往左拖一点，或者把片头字幕往右挪一点。拖完告诉 Harness：</p>
+<div class="prompt"><div class="prompt-head"><span class="prompt-label">提示词</span><button class="prompt-copy" type="button" aria-label="复制提示词">复制</button></div><pre><code class="language-text">我刚才在窗口里手动改了时间线。请读一下当前工程，告诉我你看到的变化，不要覆盖我的改动；然后保存。
+</code></pre></div>
+<p>这一步是在练：AI 改完你可以接着改，它不会把你拖的那一下抹掉。</p>
+<h2 id="step-6">6. 导出成片</h2>
+<div class="prompt"><div class="prompt-head"><span class="prompt-label">提示词</span><button class="prompt-copy" type="button" aria-label="复制提示词">复制</button></div><pre><code class="language-text">请先保存工程，然后用命令行导出：
+tools/filmcraft --project projects/spring-walk.fcproj export output/spring-walk.mp4 --preset &quot;Match Source – Adaptive High Bitrate&quot; --settings '{&quot;burnCaptions&quot;:true}'
+导出完告诉我时长、文件大小和路径，并在「预览」里打开给我看。
+</code></pre></div>
+<p>核对：</p>
+<ul>
+<li>时长 1–2 分钟；文件在 <code>output/</code>；</li>
+<li>在「预览」里播放：画面、字幕、音乐都在；</li>
+<li>字幕是烧进画面的（换一台设备也能看到）；</li>
+<li>原素材没有被改。</li>
+</ul>
+<h2 id="step-7">7. 发给家人前再看一遍</h2>
+<p>把 <code>output/spring-walk.mp4</code> 用「隔空投送」发到手机，或通过微信发给家人（文件较大时用「文件」而不是「视频」压缩）。在手机上看一遍：字幕清不清楚、声音会不会太小。</p>
+<p>真实家庭视频只留在你和家人的设备上，不上传到课程仓库或公开网站。</p>
+<h2 id="step-8">8. 出问题时先查这几件事</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>现象</th>
+<th>先这样做</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>字幕没出现</td>
+<td>确认字幕轨存在、播放头在字幕时间段内；确认导出时带了 <code>"burnCaptions":true</code></td>
+</tr>
+<tr>
+<td>导出的片子没有声音</td>
+<td>检查 A1/A2 没有静音；音乐文件还在 <code>clips/</code> 里</td>
+</tr>
+<tr>
+<td>字是方框或缺字</td>
+<td>换 <code>PingFang SC</code> 或 <code>Noto Sans CJK SC</code>，重新设置字幕样式</td>
+</tr>
+<tr>
+<td>窗口里手动改完被覆盖</td>
+<td>让 AI 先读当前工程再动手；保存前不要重新打开旧工程</td>
+</tr>
+<tr>
+<td>导出很慢</td>
+<td>1080p 一分钟通常二十多秒；关掉其他占 CPU 的程序再试</td>
+</tr>
+<tr>
+<td>竖拍画面被裁</td>
+<td>用 Motion 缩放，或把序列改成竖屏尺寸后重新导出</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="step-9">检查清单</h2>
+<ul>
+<li class="task"><span class="task-box" aria-hidden="true"></span><span class="task-text">三个剪辑点有转场；片头、片尾中文完整。</span></li>
+<li class="task"><span class="task-box" aria-hidden="true"></span><span class="task-text">四句字幕在时间线上，中文不缺字，导出了 SRT。</span></li>
+<li class="task"><span class="task-box" aria-hidden="true"></span><span class="task-text">音乐在人说话时自动变小，不盖住人声。</span></li>
+<li class="task"><span class="task-box" aria-hidden="true"></span><span class="task-text">我在窗口里自己拖了一处，AI 读到了我的改动、没有覆盖。</span></li>
+<li class="task"><span class="task-box" aria-hidden="true"></span><span class="task-text">导出的 MP4 在「预览」和手机上都能播放，字幕烧进了画面。</span></li>
+<li class="task"><span class="task-box" aria-hidden="true"></span><span class="task-text">原视频没有被改，成片只发给家人。</span></li>
+</ul>
+<p>上一讲：<a href="../../topics/artcraft/06-filmcraft-first-cut.html">把手机视频剪成初版</a>。</p>
+<p>备查：<a href="https://getartcraft.com/apps/filmcraft" target="_blank" rel="noopener">FilmCraft 官网</a> · <a href="https://github.com/storytold/filmcraft/blob/main/docs/captions.md" target="_blank" rel="noopener">字幕说明</a> · <a href="https://github.com/storytold/filmcraft/blob/main/docs/control-protocol.md" target="_blank" rel="noopener">声音与闪避</a></p></div>
+</div>
+<nav class="lesson-pager" aria-label="讲次导航">
+<a class="pager-link" href="06-filmcraft-first-cut.html"><span class="pager-label">上一讲</span><span class="pager-title">第 6 讲 · 把手机视频剪成初版</span></a>
+<a class="pager-link pager-home" href="index.html"><span class="pager-label">专题</span><span class="pager-title">返回让 AI 帮你修图、做文档和剪片</span></a>
+<span class="pager-link is-empty" aria-hidden="true"></span>
+</nav>
+</div></article></main>
+<footer class="site-footer"><div class="wrap footer-inner">
+<div class="footer-brand"><span class="brand-mark" aria-hidden="true">AI</span><span><strong>爸妈的 Mac 与 AI 课</strong><small>家庭课程 · 持续更新</small></span></div>
+<nav class="footer-nav" aria-label="页脚导航"><a href="../../index.html">首页</a><a href="../../topics/index.html">专题</a><a href="../../dad/index.html">爸爸</a><a href="../../mom/index.html">妈妈</a><a href="../../gallery/index.html">拾趣</a><a href="../../search.html">搜索</a><a href="https://haoli-ku.github.io/Hao-Parents-AI-Lecture/topics/artcraft/07-filmcraft-finish.html" target="_blank" rel="noopener">在浏览器打开</a></nav>
+<p class="footer-copy" lang="zh-CN">© 2026 Hao Li · <a href="mailto:hli@sdu.dk">hli@sdu.dk</a> · 内容 <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a> · 代码 <a href="https://github.com/HaoLI-KU/Hao-Parents-AI-Lecture/blob/main/LICENSE" target="_blank" rel="noopener">MIT</a></p>
+</div></footer>
+<script defer src="../../assets/ui.js?v=d911c97adb"></script>
+</body>
+</html>

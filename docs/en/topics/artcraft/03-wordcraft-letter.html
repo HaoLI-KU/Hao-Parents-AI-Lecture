@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="en-GB" data-page-dir="en/topics/artcraft/" data-page-path="en/topics/artcraft/03-wordcraft-letter.html">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Write a letter with AI · Mac &amp; AI Lessons for Mum and Dad</title>
+<meta name="description" content="Install the WordCraft app and command-line tool the same way as Lesson 1, set up a document workspace that only changes copies, have AI write a short letter to family and bold the closing line, export a PDF, then check the .docx in Word or Pages.">
+<meta name="theme-color" content="#f7f6f2">
+<link rel="alternate" hreflang="zh-CN" href="https://haoli-ku.github.io/Hao-Parents-AI-Lecture/topics/artcraft/03-wordcraft-letter.html">
+<link rel="alternate" hreflang="en-GB" href="https://haoli-ku.github.io/Hao-Parents-AI-Lecture/en/topics/artcraft/03-wordcraft-letter.html">
+<link rel="alternate" hreflang="x-default" href="https://haoli-ku.github.io/Hao-Parents-AI-Lecture/topics/artcraft/03-wordcraft-letter.html">
+<script data-embed-nav>
+(function () {
+  var site = "https://haoli-ku.github.io/Hao-Parents-AI-Lecture/";
+  var dir = "en/topics/artcraft/";
+  var embedded = false;
+  try { embedded = window.top !== window.self; } catch (error) { embedded = true; }
+  if (!embedded) return;
+  var base = document.createElement("base");
+  base.href = site + dir;
+  document.head.appendChild(base);
+  document.addEventListener("click", function (event) {
+    if (event.button !== 0 || event.defaultPrevented || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+    var link = event.target && event.target.closest ? event.target.closest("a[href]") : null;
+    if (!link || link.hasAttribute("download")) return;
+    if (link.target && link.target !== "_self") return;
+    var href = link.getAttribute("href");
+    if (!href || href.charAt(0) === "#" || /^(?:[a-z][a-z0-9+.-]*:|\/\/)/i.test(href)) return;
+    event.preventDefault();
+    window.location.assign(new URL(href, site + dir).href);
+  }, true);
+})();
+</script>
+<script>window.courseStrings = {"menu_open": "Open navigation menu", "menu_close": "Close navigation menu", "copy": "Copy", "copied": "Copied", "copy_failed": "Please select it manually", "status_draft": "Draft", "status_followup": "Follow-up", "topic": "Topic", "lesson_n": "Lesson {n}", "sections_found": "Found {n} section|Found {n} sections", "search_index_missing": "The search index didn't load. Please refresh the page.", "search_type": "Type a keyword to start searching.", "search_none": "Nothing found."};</script>
+<link rel="icon" href="../../../assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../../assets/style.css?v=d911c97adb">
+</head>
+<body class="page-session route-both">
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header" data-site-header>
+<div class="wrap header-inner">
+<a class="brand" href="../../index.html"><span class="brand-mark" aria-hidden="true">AI</span><span class="brand-text"><span class="brand-name">AI Lessons for Mum & Dad</span><span class="brand-role">Family course</span></span></a>
+<nav class="site-nav" id="siteNav" aria-label="Main navigation"><a href="../../index.html">Home</a><a href="../../topics/index.html" class="is-active" aria-current="true">Topics</a><a href="../../dad/index.html">Dad</a><a href="../../mom/index.html">Mum</a><a href="../../gallery/index.html">Odds & Ends</a></nav>
+<form class="header-search" action="../../search.html" method="get" role="search">
+<label class="sr-only" for="header-q">Search the course</label>
+<input id="header-q" name="q" type="search" placeholder="Search the course" autocomplete="off">
+<button type="submit">Search</button>
+</form>
+<nav class="lang-switch" aria-label="Language"><a href="../../../topics/artcraft/03-wordcraft-letter.html" hreflang="zh-CN" lang="zh-CN" title="中文">中文</a><a href="../../../en/topics/artcraft/03-wordcraft-letter.html" hreflang="en-GB" lang="en-GB" title="English" aria-current="true">EN</a></nav>
+<button class="menu-toggle" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="siteNav"><span class="menu-icon" aria-hidden="true"></span></button>
+</div>
+</header>
+<main id="main"><article class="lesson-page route-both"><div class="wrap">
+<nav class="breadcrumb" aria-label="Breadcrumb"><a href="../../index.html">Home</a><span aria-hidden="true">/</span><a href="../index.html">Topics</a><span aria-hidden="true">/</span><a href="index.html">Letting AI touch up photos, documents and videos</a><span aria-hidden="true">/</span><span>Lesson 3</span></nav>
+<header class="lesson-hero">
+<p class="eyebrow">Topic · Letting AI touch up photos, documents and videos · Lesson 3 · Both</p>
+<h1>Write a letter with AI</h1>
+<p class="lesson-summary">Install the WordCraft app and command-line tool the same way as Lesson 1, set up a document workspace that only changes copies, have AI write a short letter to family and bold the closing line, export a PDF, then check the .docx in Word or Pages.</p>
+</header>
+<div class="lesson-layout">
+<aside class="toc" aria-label="Steps in this lesson"><p class="toc-title">Steps in this lesson</p><nav class="toc-nav"><a href="#step-1"><span class="toc-num">01</span><span>Create the document workspace</span></a><a href="#step-2"><span class="toc-num">02</span><span>Install the WordCraft app and command-line tool</span></a><a href="#step-3"><span class="toc-num">03</span><span>Have AI write a letter, then change one thing</span></a><a href="#step-4"><span class="toc-num">04</span><span>Export a PDF and check it in real Word</span></a><a href="#step-5"><span class="toc-num">05</span><span>If something goes wrong, check these first</span></a><a href="#step-6"><span class="toc-num">06</span><span>Checklist</span></a></nav></aside>
+<div class="lesson-body" id="session"><p>In Lesson 2 of this topic you edited copies of photos. This lesson moves from pictures to words: install WordCraft, have AI write a short letter to your family, change one thing, export a PDF, and check the result in real Word at the end.</p>
+<p>WordCraft is a word processor like Word (in this lesson you only use the app to open the finished file and look at it). <code>wordcraft-cli</code> is the version without a window; Harness uses it to write, edit and convert files. You'll open the <code>.docx</code> in Word, Pages or Word for the web to check it. The command blocks are a record of what Harness actually runs, for reference; you don't need to type them. WordCraft is still an early version, so as before <strong>only work on copies; the originals stay untouched</strong>.</p>
+<h2 id="step-1">1. Create the document workspace</h2>
+<p>Start a new Harness conversation and send this:</p>
+<div class="prompt"><div class="prompt-head"><span class="prompt-label">Prompt</span><button class="prompt-copy" type="button" aria-label="Copy prompt">Copy</button></div><pre><code class="language-text">Please create a document workspace ~/Doc-Work/ in my home folder, with three folders inside it: tools, originals and output.
+Then write a short ~/Doc-Work/AGENTS.md with just five rules:
+1. Files in originals/ are originals: read-only, never overwritten.
+2. To change a file, copy it into output/ first; finished files go only in output/.
+3. Never overwrite an old file for the same job; save it under a new name.
+4. Don't upload any files.
+5. When you're done, report the file paths and open the result in WordCraft for me.
+Create only these three folders and this one file. When you're done, read AGENTS.md back to me.
+</code></pre></div>
+<h2 id="step-2">2. Install the WordCraft app and command-line tool</h2>
+<p><strong>Start a new conversation with <code>~/Doc-Work</code> as the workspace</strong> and send this:</p>
+<div class="prompt"><div class="prompt-head"><span class="prompt-label">Prompt</span><button class="prompt-copy" type="button" aria-label="Copy prompt">Copy</button></div><pre><code class="language-text">Please install the WordCraft app and command-line tool, latest version.
+1. At https://github.com/storytold/wordcraft/releases/latest, use curl to download the macOS dmg, the command-line zip (both names contain wordcraft and macos-universal) and SHA256SUMS.txt into ~/Downloads. Skip any file that's already there.
+2. Check both files with shasum -a 256. If either doesn't match SHA256SUMS.txt, stop and tell me; don't install.
+3. Open the dmg, copy WordCraft.app into Applications, then eject it. Unzip the command-line package into ~/Doc-Work/tools/ and keep the licence files.
+4. Create a wrapper script ~/Doc-Work/tools/wordcraft that uses exec to call the unzipped wordcraft-cli, passing arguments through unchanged, and make it executable.
+5. Run tools/wordcraft --version, then open the app once with open -a WordCraft.
+Only change these three files in ~/Downloads, ~/Doc-Work/tools/ and WordCraft.app in Applications.
+When you're done, tell me the version number, whether both files match SHA256SUMS.txt exactly, whether the app opens, and what's in tools.
+</code></pre></div>
+<p>Check it yourself: both files show <strong>OK</strong>; the version is <code>wordcraft-cli 0.21.0</code> (higher numbers mean a newer release); WordCraft is in Applications, and <code>tools/</code> holds <code>wordcraft</code> and a <code>wordcraft-cli-…-macos-universal</code> folder.</p>
+<p>The two packages total about 474 MB (352.9 MB for the app, 120.9 MB for the command-line tool). If the download is slow or fails in China, ask a family member abroad to download all three files and send them with WeChat for Mac (China's main messaging app). Save them in Downloads and send the prompt from step 2 again: it will skip the download and still check the hashes. The app is signed and notarised, so it opens with a normal double-click. DeckCraft and GridCraft use the same routine later; only the names change.</p>
+<h2 id="step-3">3. Have AI write a letter, then change one thing</h2>
+<div class="prompt"><div class="prompt-head"><span class="prompt-label">Prompt</span><button class="prompt-copy" type="button" aria-label="Copy prompt">Copy</button></div><pre><code class="language-text">Please write a short letter to my family, in Chinese.
+To: my older sister (use this for the practice; replace it with whoever you actually want to write to).
+What to say: the weather has turned cold, ask how things are with her, tell her I'm doing well, and invite her to dinner on New Year's Day.
+Length: no more than 200 Chinese characters. Tone: plain and warm, no formal 此致敬礼 (&quot;yours sincerely&quot;) closing.
+First write a Markdown draft to ~/Doc-Work/output/letter.md, then convert it to output/letter.docx with tools/wordcraft.
+Write only these two files and don't touch anything in originals/. When you're done, tell me the paths and the character count, and open the .docx in WordCraft.
+</code></pre></div>
+<p>Check it yourself: the title and paragraphs are there; no boxes or missing Chinese characters; the last sentence is on its own line; it's under 200 characters.</p>
+<p>When it looks right, change one thing:</p>
+<div class="prompt"><div class="prompt-head"><span class="prompt-label">Prompt</span><button class="prompt-copy" type="button" aria-label="Copy prompt">Copy</button></div><pre><code class="language-text">Please change one thing only: bold the last sentence in output/letter.docx, 「等你们回来吃饭。」 (&quot;Come back for dinner.&quot;), and leave every other word, punctuation mark and paragraph as it is.
+Save it as output/letter-bold.docx; don't overwrite letter.docx. When you're done, read it back with tools/wordcraft text to confirm the words haven't changed, then open letter-bold.docx in WordCraft for me.
+</code></pre></div>
+<p>Check it yourself: the last sentence is clearly bold and everything else matches the previous version; <code>output/</code> now holds two .docx files.</p>
+<p>Harness runs commands like these (for reference; the version number will be whatever is current):</p>
+<pre><code class="language-sh">cd ~/Doc-Work
+tools/wordcraft convert output/letter.md output/letter.docx
+tools/wordcraft run --file output/letter.docx --cmd 'select.text={&quot;text&quot;:&quot;等你们回来吃饭。&quot;}' --cmd format.bold --save output/letter-bold.docx
+</code></pre>
+<h2 id="step-4">4. Export a PDF and check it in real Word</h2>
+<div class="prompt"><div class="prompt-head"><span class="prompt-label">Prompt</span><button class="prompt-copy" type="button" aria-label="Copy prompt">Copy</button></div><pre><code class="language-text">Please convert output/letter-bold.docx to output/letter-bold.pdf with --strict. If any character can't be drawn, stop and tell me; don't work around it.
+When it's done, open the PDF in Preview and tell me the command you ran and the result.
+</code></pre></div>
+<p>In Preview, check the PDF: it fits on one page, the Chinese is complete, and the bold sentence is there. If the conversion mentions a substituted heading font (for example Cambria replaced by Times New Roman), that's a normal font substitution, not a missing character.</p>
+<p>Now open <code>output/letter-bold.docx</code> in Word, Pages or Word for the web and check the Chinese, the paragraphs and the bold. <strong>Don't skip this step</strong>: WordCraft's own documentation puts DOCX fidelity at about 60%, and it hasn't been tested against a large set of real-world files. If something looks different, write it down before changing anything. If you're sending the letter to someone, send the PDF: its layout won't shift. If there's no Word or Pages on this Mac, use Word for the web (you'll need a Microsoft account), or ask a family member to open it in their Word and read it back to you.</p>
+<h2 id="step-5">5. If something goes wrong, check these first</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>What you see</th>
+<th>Try this first</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>The download is slow, fails, or a hash doesn't match</td>
+<td>Ask a family member to download the dmg, zip and <code>SHA256SUMS.txt</code> and send them; put them in Downloads and send the prompt from step 2 again. If a hash doesn't match, delete the file and download it again; don't skip the check.</td>
+</tr>
+<tr>
+<td>The app or command-line tool won't open</td>
+<td>For the app, check it's in Applications and try <code>open -a WordCraft</code> again. For the command-line tool, remove the quarantine flag from <code>wordcraft-cli</code> only. Don't turn off macOS security.</td>
+</tr>
+<tr>
+<td>The PDF has boxes, or <code>--strict</code> reports an error</td>
+<td>Some character couldn't be drawn. Give Harness the exact error and ask it to try another font; don't drop <code>--strict</code>.</td>
+</tr>
+<tr>
+<td>Harness can't find <code>tools/wordcraft</code></td>
+<td>Check the conversation's workspace is <code>~/Doc-Work</code>, then ask it to list what's in <code>tools/</code>.</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="step-6">Checklist</h2>
+<ul>
+<li class="task"><span class="task-box" aria-hidden="true"></span><span class="task-text"><code>~/Doc-Work/</code> holds <code>tools</code>, <code>originals</code> and <code>output</code>, and <code>AGENTS.md</code> says what I asked for.</span></li>
+<li class="task"><span class="task-box" aria-hidden="true"></span><span class="task-text">The app opens; <code>tools/wordcraft --version</code> shows <code>0.21.0</code> or newer; both hashes match <code>SHA256SUMS.txt</code> exactly.</span></li>
+<li class="task"><span class="task-box" aria-hidden="true"></span><span class="task-text"><code>output/letter.docx</code> is complete in Chinese; <code>letter-bold.docx</code> bolds only the last sentence and leaves the rest alone, with the old file still there.</span></li>
+<li class="task"><span class="task-box" aria-hidden="true"></span><span class="task-text"><code>output/letter-bold.pdf</code> fits on one page with no missing characters, and I've opened the .docx in Word or Pages.</span></li>
+</ul>
+<p>Previous lesson: <a href="../../topics/artcraft/02-one-sentence-edits.html">Edit a photo with one sentence</a> · Next lesson: <a href="../../topics/artcraft/04-deckcraft-slides.html">Make a three-page family presentation with DeckCraft</a>.</p>
+<p>For reference: <a href="https://github.com/storytold/wordcraft/releases/latest" target="_blank" rel="noopener">Latest WordCraft release</a> · <a href="https://github.com/storytold/wordcraft" target="_blank" rel="noopener">GitHub repository</a></p></div>
+</div>
+<nav class="lesson-pager" aria-label="Lesson navigation">
+<a class="pager-link" href="02-one-sentence-edits.html"><span class="pager-label">Previous lesson</span><span class="pager-title">Lesson 2 · Edit a photo with one sentence, and watch it happen in the app</span></a>
+<a class="pager-link pager-home" href="index.html"><span class="pager-label">Topic</span><span class="pager-title">Back to Letting AI touch up photos, documents and videos</span></a>
+<a class="pager-link" href="04-deckcraft-slides.html"><span class="pager-label">Next lesson</span><span class="pager-title">Lesson 4 · Make a three-page family presentation with DeckCraft</span></a>
+</nav>
+</div></article></main>
+<footer class="site-footer"><div class="wrap footer-inner">
+<div class="footer-brand"><span class="brand-mark" aria-hidden="true">AI</span><span><strong>Mac & AI Lessons for Mum and Dad</strong><small>A family course · Updated as we go</small></span></div>
+<nav class="footer-nav" aria-label="Footer navigation"><a href="../../index.html">Home</a><a href="../../topics/index.html">Topics</a><a href="../../dad/index.html">Dad</a><a href="../../mom/index.html">Mum</a><a href="../../gallery/index.html">Odds & Ends</a><a href="../../search.html">Search</a><a href="https://haoli-ku.github.io/Hao-Parents-AI-Lecture/en/topics/artcraft/03-wordcraft-letter.html" target="_blank" rel="noopener">Open in browser</a></nav>
+<p class="footer-copy" lang="en-GB">© 2026 Hao Li · <a href="mailto:hli@sdu.dk">hli@sdu.dk</a> · Content <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a> · Code <a href="https://github.com/HaoLI-KU/Hao-Parents-AI-Lecture/blob/main/LICENSE" target="_blank" rel="noopener">MIT</a></p>
+</div></footer>
+<script defer src="../../../assets/ui.js?v=d911c97adb"></script>
+</body>
+</html>

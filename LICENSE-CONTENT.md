@@ -18,7 +18,7 @@
 
 > Hao Li，《爸妈的 Mac 与 AI 课》，<https://github.com/HaoLI-KU/Hao-Parents-AI-Lecture>，CC BY 4.0。
 
-代码（`site/` 等）采用 MIT，见 [LICENSE](LICENSE)。
+代码（`site/` 等）采用 MIT，见 [LICENSE](LICENSE)。课程里的 MCP 配置包 `assets/topics/artcraft/examples/photocraft-mcp/`、`filmcraft-mcp/` 及其 zip 是课程自写代码和原创图标，同样按 MIT 许可。
 
 ## 第三方素材
 
@@ -41,7 +41,7 @@ MIT（代码）和 CC BY 4.0（课程内容）只覆盖作者自己的部分。�
 
 - `assets/site/whiteboard-lineart.svg`：白板画的整理版线稿，由 ChatGPT 生成。
 - `assets/topics/image-generation/screenshots/*.jpg`：课程练习中由图像生成服务生成的虚构房间图。
-- `assets/topics/artcraft/examples/practice-living-room.jpg`、`practice-iphone-photos.zip` 和 `assets/topics/artcraft/screenshots/*.jpg`：用上面的虚构房间图经 PhotoCraft 命令行裁剪、调暗或调亮制作的练习照片和实际结果；练习 HEIC 里的拍摄地点是虚构的。
+- `assets/topics/artcraft/examples/practice-living-room.jpg` 和 `assets/topics/artcraft/screenshots/*.jpg`：用上面的虚构房间图经 PhotoCraft 命令行调暗或调亮制作的练习照片和实际结果。
 
 这些图按生成工具的服务条款使用；图注写明生成工具，不冒充真实照片或真实界面。
 

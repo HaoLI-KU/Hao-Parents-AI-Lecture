@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="en-GB" data-page-dir="en/topics/artcraft/" data-page-path="en/topics/artcraft/04-deckcraft-slides.html">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Make a three-page family presentation with DeckCraft · Mac &amp; AI Lessons for Mum and Dad</title>
+<meta name="description" content="Install the DeckCraft app and its command-line tool, build a three-page family presentation from scratch (a title, three bullets and a small table), check every page as a rendered image, then open the result in PowerPoint and export a PDF.">
+<meta name="theme-color" content="#f7f6f2">
+<link rel="alternate" hreflang="zh-CN" href="https://haoli-ku.github.io/Hao-Parents-AI-Lecture/topics/artcraft/04-deckcraft-slides.html">
+<link rel="alternate" hreflang="en-GB" href="https://haoli-ku.github.io/Hao-Parents-AI-Lecture/en/topics/artcraft/04-deckcraft-slides.html">
+<link rel="alternate" hreflang="x-default" href="https://haoli-ku.github.io/Hao-Parents-AI-Lecture/topics/artcraft/04-deckcraft-slides.html">
+<script data-embed-nav>
+(function () {
+  var site = "https://haoli-ku.github.io/Hao-Parents-AI-Lecture/";
+  var dir = "en/topics/artcraft/";
+  var embedded = false;
+  try { embedded = window.top !== window.self; } catch (error) { embedded = true; }
+  if (!embedded) return;
+  var base = document.createElement("base");
+  base.href = site + dir;
+  document.head.appendChild(base);
+  document.addEventListener("click", function (event) {
+    if (event.button !== 0 || event.defaultPrevented || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+    var link = event.target && event.target.closest ? event.target.closest("a[href]") : null;
+    if (!link || link.hasAttribute("download")) return;
+    if (link.target && link.target !== "_self") return;
+    var href = link.getAttribute("href");
+    if (!href || href.charAt(0) === "#" || /^(?:[a-z][a-z0-9+.-]*:|\/\/)/i.test(href)) return;
+    event.preventDefault();
+    window.location.assign(new URL(href, site + dir).href);
+  }, true);
+})();
+</script>
+<script>window.courseStrings = {"menu_open": "Open navigation menu", "menu_close": "Close navigation menu", "copy": "Copy", "copied": "Copied", "copy_failed": "Please select it manually", "status_draft": "Draft", "status_followup": "Follow-up", "topic": "Topic", "lesson_n": "Lesson {n}", "sections_found": "Found {n} section|Found {n} sections", "search_index_missing": "The search index didn't load. Please refresh the page.", "search_type": "Type a keyword to start searching.", "search_none": "Nothing found."};</script>
+<link rel="icon" href="../../../assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../../assets/style.css?v=d911c97adb">
+</head>
+<body class="page-session route-both">
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header" data-site-header>
+<div class="wrap header-inner">
+<a class="brand" href="../../index.html"><span class="brand-mark" aria-hidden="true">AI</span><span class="brand-text"><span class="brand-name">AI Lessons for Mum & Dad</span><span class="brand-role">Family course</span></span></a>
+<nav class="site-nav" id="siteNav" aria-label="Main navigation"><a href="../../index.html">Home</a><a href="../../topics/index.html" class="is-active" aria-current="true">Topics</a><a href="../../dad/index.html">Dad</a><a href="../../mom/index.html">Mum</a><a href="../../gallery/index.html">Odds & Ends</a></nav>
+<form class="header-search" action="../../search.html" method="get" role="search">
+<label class="sr-only" for="header-q">Search the course</label>
+<input id="header-q" name="q" type="search" placeholder="Search the course" autocomplete="off">
+<button type="submit">Search</button>
+</form>
+<nav class="lang-switch" aria-label="Language"><a href="../../../topics/artcraft/04-deckcraft-slides.html" hreflang="zh-CN" lang="zh-CN" title="中文">中文</a><a href="../../../en/topics/artcraft/04-deckcraft-slides.html" hreflang="en-GB" lang="en-GB" title="English" aria-current="true">EN</a></nav>
+<button class="menu-toggle" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="siteNav"><span class="menu-icon" aria-hidden="true"></span></button>
+</div>
+</header>
+<main id="main"><article class="lesson-page route-both"><div class="wrap">
+<nav class="breadcrumb" aria-label="Breadcrumb"><a href="../../index.html">Home</a><span aria-hidden="true">/</span><a href="../index.html">Topics</a><span aria-hidden="true">/</span><a href="index.html">Letting AI touch up photos, documents and videos</a><span aria-hidden="true">/</span><span>Lesson 4</span></nav>
+<header class="lesson-hero">
+<p class="eyebrow">Topic · Letting AI touch up photos, documents and videos · Lesson 4 · Both</p>
+<h1>Make a three-page family presentation with DeckCraft</h1>
+<p class="lesson-summary">Install the DeckCraft app and its command-line tool, build a three-page family presentation from scratch (a title, three bullets and a small table), check every page as a rendered image, then open the result in PowerPoint and export a PDF.</p>
+</header>
+<div class="lesson-layout">
+<aside class="toc" aria-label="Steps in this lesson"><p class="toc-title">Steps in this lesson</p><nav class="toc-nav"><a href="#step-1"><span class="toc-num">01</span><span>Create the presentation workspace</span></a><a href="#step-2"><span class="toc-num">02</span><span>Install the DeckCraft app and command-line tool</span></a><a href="#step-3"><span class="toc-num">03</span><span>Say what the three pages are</span></a><a href="#step-4"><span class="toc-num">04</span><span>Render the pages and look at the Chinese</span></a><a href="#step-5"><span class="toc-num">05</span><span>Check it in PowerPoint, then export a PDF</span></a><a href="#step-6"><span class="toc-num">06</span><span>If something goes wrong, check these first</span></a><a href="#step-7"><span class="toc-num">07</span><span>Checklist</span></a></nav></aside>
+<div class="lesson-body" id="session"><p>This lesson hands the presentation to AI: you say what each of the three pages is about, and Harness uses DeckCraft's command line to build the file. You only open it and check. It builds on <a href="../../topics/artcraft/02-one-sentence-edits.html">Edit a photo with one sentence</a>, Lesson 2: there you already said what you wanted and checked the result in Preview; this lesson uses the same habit.</p>
+<p>A few names first: DeckCraft makes presentations, much like PowerPoint. <code>deckcraft-cli</code> is DeckCraft without a window; Harness uses it to build files, so you never open it. <code>.deckcraft</code> is DeckCraft's own format, which keeps everything editable — your working copy. <code>.pptx</code> is the PowerPoint file you open and send. Two rules: <strong>work on copies only, never overwrite the original</strong>, and put finished files in <code>~/Deck-Work/output/</code>. DeckCraft's menus are in English (there is currently no Simplified Chinese interface), but Chinese text on the slides displays properly. This lesson doesn't depend on the menus at all: the app is only for opening the result. The command blocks record what Harness actually runs; you don't type them.</p>
+<h2 id="step-1">1. Create the presentation workspace</h2>
+<p>Open Harness, start a new conversation and send this; it should list <code>input</code>, <code>tools</code>, <code>output</code> and <code>AGENTS.md</code>.</p>
+<div class="prompt"><div class="prompt-head"><span class="prompt-label">Prompt</span><button class="prompt-copy" type="button" aria-label="Copy prompt">Copy</button></div><pre><code class="language-text">Please create a presentation workspace ~/Deck-Work/ in my home folder, with three folders inside it: input, tools and output. Then write a short AGENTS.md there: work on copies only and never overwrite an original; finished presentations and exports go in output/ with the date in the file name; each slide is 960 × 540 points (16:9) and Chinese text uses a system Chinese font; when you finish, report the full path of every file, and upload nothing.
+Create only the folders and this one AGENTS.md; don't touch anything else. When you're done, list what's in ~/Deck-Work/ and read AGENTS.md back to me.
+</code></pre></div>
+<h2 id="step-2">2. Install the DeckCraft app and command-line tool</h2>
+<p><strong>Start a new conversation with <code>~/Deck-Work</code> as the workspace</strong> and send this:</p>
+<div class="prompt"><div class="prompt-head"><span class="prompt-label">Prompt</span><button class="prompt-copy" type="button" aria-label="Copy prompt">Copy</button></div><pre><code class="language-text">Please install DeckCraft for me, both the app and the command-line tool (macOS, Apple silicon).
+1. Find the latest release at https://github.com/storytold/deckcraft/releases/latest and use curl to download the macOS DMG (deckcraft-&lt;version&gt;-macos-universal.dmg), the command-line zip (deckcraft-cli-&lt;version&gt;-macos-universal.zip) and SHA256SUMS.txt into ~/Downloads. If they're already there, don't download them again.
+2. Work out the hashes of the DMG and the zip with shasum -a 256 and compare them character by character with the matching lines in SHA256SUMS.txt. If they differ, stop and tell me; don't carry on.
+3. Mount the DMG, copy DeckCraft.app into Applications, then unmount it. Unzip the zip into ~/Deck-Work/tools/ and keep the licence files. Create a wrapper script ~/Deck-Work/tools/deckcraft that uses exec to call the unzipped deckcraft-cli and passes the arguments through unchanged; make it executable.
+4. Run tools/deckcraft --version. Only change ~/Deck-Work/tools/, Applications and these files in ~/Downloads. When you're done, tell me the version number, whether the two hashes are exactly the same, what's in tools, and whether DeckCraft is in Applications.
+</code></pre></div>
+<p>Check it yourself: both hashes are exactly the same as the matching lines in <code>SHA256SUMS.txt</code>; the version looks like <code>deckcraft-cli 0.20.0</code>; <code>tools/</code> contains <code>deckcraft</code> and the unzipped folder; DeckCraft is in Applications, and the first launch doesn't report it as damaged (the app is notarised).</p>
+<p>The app's DMG is about 124 MB and the command-line zip about 96 MB, both from GitHub. If the download is slow or fails in China, ask a family member somewhere with reliable access to GitHub to download the three files and send them with WeChat for Mac (China's main messaging app). Save them to Downloads, then send the prompt above again unchanged: it will skip the download and still check the hashes.</p>
+<p>Harness runs commands like these (for reference; the version number will be whatever is current):</p>
+<pre><code class="language-sh">cd ~/Downloads
+curl -LO https://github.com/storytold/deckcraft/releases/download/v0.20.0/deckcraft-0.20.0-macos-universal.dmg -LO https://github.com/storytold/deckcraft/releases/download/v0.20.0/deckcraft-cli-0.20.0-macos-universal.zip -LO https://github.com/storytold/deckcraft/releases/download/v0.20.0/SHA256SUMS.txt
+shasum -a 256 deckcraft-0.20.0-macos-universal.dmg deckcraft-cli-0.20.0-macos-universal.zip
+hdiutil attach deckcraft-0.20.0-macos-universal.dmg &amp;&amp; ditto &quot;/Volumes/DeckCraft/DeckCraft.app&quot; /Applications/DeckCraft.app &amp;&amp; hdiutil detach &quot;/Volumes/DeckCraft&quot;
+ditto -x -k deckcraft-cli-0.20.0-macos-universal.zip ~/Deck-Work/tools/
+printf '#!/bin/sh\nexec &quot;$HOME/Deck-Work/tools/deckcraft-cli-0.20.0-macos-universal/deckcraft-cli&quot; &quot;$@&quot;\n' &gt; ~/Deck-Work/tools/deckcraft
+chmod +x ~/Deck-Work/tools/deckcraft &amp;&amp; ~/Deck-Work/tools/deckcraft --version
+</code></pre>
+<h2 id="step-3">3. Say what the three pages are</h2>
+<p><strong>Start a new conversation with <code>~/Deck-Work</code> as the workspace.</strong> Describe the three pages:</p>
+<div class="prompt"><div class="prompt-head"><span class="prompt-label">Prompt</span><button class="prompt-copy" type="button" aria-label="Copy prompt">Copy</button></div><pre><code class="language-text">Please use the run command in DeckCraft's command line to build a three-page family presentation from scratch. The subject is &quot;A spring weekend&quot; (a made-up example), 16:9, in Chinese. The first slide must be the title slide; leave no blank slide in front of it.
+Page 1: title 春天的周末, with a small line underneath: 2026 年 3 月.
+Page 2: title 我们去了哪里, with three bullets: 中山公园看早樱 / 河边慢慢走 / 回家一起包饺子.
+Page 3: title 周末安排, with a small 4-row, 2-column table: 时间 / 做什么; 周六上午 / 中山公园; 周六下午 / 在家休息; 周日 / 包饺子.
+Save it as output/2026-03-周末.deckcraft first, then use convert to export output/2026-03-周末.pptx. Write only those two files. When you're done, tell me the path and size of both files, the title of each page, and how many pages there are.
+</code></pre></div>
+<p>It should report <strong>3 pages</strong>, with 春天的周末 as the first. A new DeckCraft presentation starts with a blank title slide, so if it leaves that in, ask it to "delete the extra blank slide". The <code>.pptx</code> is around twenty-odd KB and varies with the content; what matters is that the page count and titles match.</p>
+<h2 id="step-4">4. Render the pages and look at the Chinese</h2>
+<div class="prompt"><div class="prompt-head"><span class="prompt-label">Prompt</span><button class="prompt-copy" type="button" aria-label="Copy prompt">Copy</button></div><pre><code class="language-text">Use render to draw every page of output/2026-03-周末.pptx as a PNG into output/预览/, at --scale 2. When you're done, list each image's path and pixel size, and open the first one in Preview.
+</code></pre></div>
+<p>Expect 3 images at <strong>1920 × 1080</strong>. In Preview, check each page: the Chinese is complete, with no boxes or missing characters; the title isn't covered by the body text or the table, and nothing runs off the slide; the table has all four rows and two columns, with text that isn't crammed together; the type is large enough to read on a computer screen. If something looks wrong, say so — "the text on page 2 is too small", "the table is too cramped; give the rows more height" — and ask it to save a new copy before rendering again, so the previous one isn't overwritten.</p>
+<h2 id="step-5">5. Check it in PowerPoint, then export a PDF</h2>
+<p>The rendered images are DeckCraft's own drawing, not what PowerPoint shows. DeckCraft is still alpha: by its own account about 84% of the feature surface is there and about 55% is ready for real work, and its PPTX output has only been tested on its own presentations. So <strong>open it in PowerPoint once</strong>: double-click the <code>.pptx</code> in <code>output/</code> (if you don't have PowerPoint, right-click it, choose Open With → Keynote, or sign in to PowerPoint for the web), then go through the pages: is the order right, has any Chinese turned into boxes, are the table lines there, does any text run off the slide? Small differences from the rendered images are normal; <strong>what PowerPoint shows is what counts</strong>. If something is clearly wrong, go back to steps 3 and 4 and ask for a change.</p>
+<p>When it looks right, say:</p>
+<div class="prompt"><div class="prompt-head"><span class="prompt-label">Prompt</span><button class="prompt-copy" type="button" aria-label="Copy prompt">Copy</button></div><pre><code class="language-text">Please use convert to export output/2026-03-周末.pptx as output/2026-03-周末.pdf without changing the pptx. When you're done, tell me the path and size and open it in Preview.
+</code></pre></div>
+<p>Flip through the PDF in Preview. If the Chinese and the layout look right, you can send it to your family on WeChat. To look at the <code>.deckcraft</code> itself, double-click it to open it in the DeckCraft app; the menus are in English, but the slides display normally.</p>
+<h2 id="step-6">6. If something goes wrong, check these first</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>What you see</th>
+<th>Try this first</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>The download is slow or fails, or the hashes differ</td>
+<td>Ask a family member abroad to download the three files and send them; put them in Downloads and send step 2's prompt again. If a hash differs, delete the file and download it again; never skip the check</td>
+</tr>
+<tr>
+<td>The app won't open or is "damaged"</td>
+<td>First confirm the DMG hash matches. If it still won't open, remove the quarantine flag from DeckCraft.app only (<code>xattr -d com.apple.quarantine</code>), or use the command line alone to make the files</td>
+</tr>
+<tr>
+<td>Chinese shows as boxes or is missing in the rendered images</td>
+<td>Ask it to use a system Chinese font (PingFang SC, for example), redo that page and render it again. If that doesn't help, trust what PowerPoint shows</td>
+</tr>
+<tr>
+<td>The layout is off in PowerPoint, or text runs off the slide</td>
+<td>Say which page and which element; ask it to change the <code>.deckcraft</code> and export again. Don't edit the pptx directly</td>
+</tr>
+<tr>
+<td>Harness can't find a file</td>
+<td>Check that the conversation's workspace is <code>~/Deck-Work</code>, then ask it to list what's in <code>output/</code></td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="step-7">Checklist</h2>
+<ul>
+<li class="task"><span class="task-box" aria-hidden="true"></span><span class="task-text"><code>~/Deck-Work/</code> contains <code>input</code>, <code>tools</code>, <code>output</code> and <code>AGENTS.md</code>, and a new conversation can repeat the rules back.</span></li>
+<li class="task"><span class="task-box" aria-hidden="true"></span><span class="task-text">Both hashes are exactly the same, <code>tools/deckcraft --version</code> shows a version number, and DeckCraft is in Applications.</span></li>
+<li class="task"><span class="task-box" aria-hidden="true"></span><span class="task-text"><code>output/</code> contains the <code>.deckcraft</code> and the <code>.pptx</code>, exactly 3 pages, with the title slide first.</span></li>
+<li class="task"><span class="task-box" aria-hidden="true"></span><span class="task-text">3 images at 1920 × 1080 were rendered, and I checked every page's Chinese and layout.</span></li>
+<li class="task"><span class="task-box" aria-hidden="true"></span><span class="task-text">I opened it in PowerPoint, Keynote or PowerPoint for the web, the Chinese and the table were fine, the PDF opened, and the original is unchanged.</span></li>
+</ul>
+<p>Previous lesson: <a href="../../topics/artcraft/03-wordcraft-letter.html">Write a letter with AI</a> · Next lesson: <a href="../../topics/artcraft/05-gridcraft-budget.html">Build a household budget with GridCraft</a>. For reference: <a href="https://getartcraft.com/apps/deckcraft" target="_blank" rel="noopener">DeckCraft website</a> · <a href="https://github.com/storytold/deckcraft/releases/latest" target="_blank" rel="noopener">Latest release</a> · <a href="https://github.com/storytold/deckcraft" target="_blank" rel="noopener">GitHub repository</a></p></div>
+</div>
+<nav class="lesson-pager" aria-label="Lesson navigation">
+<a class="pager-link" href="03-wordcraft-letter.html"><span class="pager-label">Previous lesson</span><span class="pager-title">Lesson 3 · Write a letter with AI</span></a>
+<a class="pager-link pager-home" href="index.html"><span class="pager-label">Topic</span><span class="pager-title">Back to Letting AI touch up photos, documents and videos</span></a>
+<a class="pager-link" href="05-gridcraft-budget.html"><span class="pager-label">Next lesson</span><span class="pager-title">Lesson 5 · Build a monthly budget with GridCraft</span></a>
+</nav>
+</div></article></main>
+<footer class="site-footer"><div class="wrap footer-inner">
+<div class="footer-brand"><span class="brand-mark" aria-hidden="true">AI</span><span><strong>Mac & AI Lessons for Mum and Dad</strong><small>A family course · Updated as we go</small></span></div>
+<nav class="footer-nav" aria-label="Footer navigation"><a href="../../index.html">Home</a><a href="../../topics/index.html">Topics</a><a href="../../dad/index.html">Dad</a><a href="../../mom/index.html">Mum</a><a href="../../gallery/index.html">Odds & Ends</a><a href="../../search.html">Search</a><a href="https://haoli-ku.github.io/Hao-Parents-AI-Lecture/en/topics/artcraft/04-deckcraft-slides.html" target="_blank" rel="noopener">Open in browser</a></nav>
+<p class="footer-copy" lang="en-GB">© 2026 Hao Li · <a href="mailto:hli@sdu.dk">hli@sdu.dk</a> · Content <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a> · Code <a href="https://github.com/HaoLI-KU/Hao-Parents-AI-Lecture/blob/main/LICENSE" target="_blank" rel="noopener">MIT</a></p>
+</div></footer>
+<script defer src="../../../assets/ui.js?v=d911c97adb"></script>
+</body>
+</html>

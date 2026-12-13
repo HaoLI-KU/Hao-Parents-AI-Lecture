@@ -1,10 +1,10 @@
 ---
-title: Letting AI touch up your photos
-subtitle: Brighten, crop, caption and batch-process photos in one sentence with PhotoCraft
-summary: First Harness installs PhotoCraft's command-line tool. Then you brighten, crop, shrink and add Chinese captions to copies of your photos with one sentence each, and finally turn a set of iPhone photos into JPEGs ready for WeChat. You look at every result in Preview.
-zh_hash: a999098857
+title: Letting AI touch up photos, documents and videos
+subtitle: PhotoCraft, WordCraft, DeckCraft, GridCraft and FilmCraft, all driven by one sentence
+summary: Harness first installs PhotoCraft and brightens your first photo. The same routine then writes a letter, builds a small family slide show and makes a household budget, before turning phone clips into a one- to two-minute film. Everything works on copies, and you check every result yourself.
+zh_hash: 78b68fe8c1
 ---
 
-You don't need to know any photo-editing software for this topic, and you won't click a single editing button. You say in one sentence what you want; Harness uses PhotoCraft's command-line tool to edit the photo, then opens the result in Preview, the image viewer built into your Mac. Your part is to say clearly what you want, look at the result, and say plainly what's wrong if you don't like it.
+This topic is about the Craft family: free, open-source tools that run on your own Mac, all with "Craft" in the name. You don't learn their interfaces or click photo, layout or editing buttons. You say in one sentence what you want, Harness runs the matching command-line tool, and then opens the result for you. Your part is to say what you want, look at the result, and say plainly what is wrong if you don't like it.
 
-PhotoCraft is the photo editor in the ArtCraft family. ArtCraft is the name for a set of free, open-source creative tools (photo editing, technical drawings, PDFs, video and more). This topic uses only PhotoCraft, and only its command-line version, which has no window.
+The order starts with Mum's photos, then uses the same install-and-ask routine for three office tools, and ends with video. PhotoCraft and FilmCraft are for Mum first; WordCraft, DeckCraft and GridCraft are for both parents. The tools are young, so you only ever edit copies: the originals and the original clips never change.

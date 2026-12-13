@@ -40,13 +40,17 @@
 | 03 | topics/cad/03-edit-and-verify.md | 按 handle 改图，写副本并核对 | 爸爸 | active | CAD 02 | 能用三段自然语言完成「先计划、再执行、后核对」，只改副本并验证 | 修改副本；前后预览；校验记录 | cad-attedit, cad-save-verify, cad-roundtrip | — |
 | 04 | topics/cad/04-batch-and-deliver.md | 批量梳理、跨图核对与交付 | 爸爸 | active | CAD 03 | 能用自然语言让 Harness 批量只读台账、列跨图疑点、选一张修改并交付 | 台账；疑点清单；交付目录 | cad-batch, cad-cross-check, cad-delivery | — |
 
-## 专题：artcraft｜让 AI 帮你修照片
+## 专题：artcraft｜让 AI 帮你修图、做文档和剪片
 
 | 讲 | 文件 | 标题 | 受众 | 状态 | 前置 | 学完能做到 | 产出 / 验收 | 覆盖点 | 视觉 |
 |---|---|---|---|---|---|---|---|---|---|
-| 01 | topics/artcraft/01-install-and-first-photo.md | 装好 PhotoCraft，改第一张照片 | 妈妈 | active | AI 02 | 能让 Harness 下载、核对并装好 PhotoCraft 命令行，放好照片工作区规则，用一句话调亮一张照片 | 版本号；两行哈希一致；AGENTS.md 被读到；调亮的新照片，原图未变 | photocraft-install, photo-workspace, photo-brighten | 对照 |
-| 02 | topics/artcraft/02-one-sentence-edits.md | 一句话改照片 | 妈妈 | active | 修照片 01 | 能用一句话让 AI 裁剪、加中文字、只缩不放，做出一张发微信的照片 | 800 × 800 正方形；中文字完整；发微信版本；自己的一张照片 | photo-crop, photo-caption, photo-wechat | 结果图 |
-| 03 | topics/artcraft/03-batch-photos.md | 一组照片一起处理 | 妈妈 | active | 修照片 02 | 能让 AI 先只看再试一张，把一组 iPhone 照片转成 JPEG、去掉拍摄地点、只缩不放 | 张数一致；尺寸表；无拍摄地点；保存的批量做法 | photo-batch, heic-to-jpeg, location-scrub | — |
+| 01 | topics/artcraft/01-install-and-first-photo.md | 装好 PhotoCraft，改第一张照片 | 妈妈 | active | AI 02 | 能让 Harness 下载、核对并装好 PhotoCraft App 和命令行，放好照片工作区规则，用一句话调亮一张照片 | 两个包哈希一致；App 和命令行版本号；AGENTS.md 被读到；调亮的新照片，原图未变 | photocraft-install, photo-workspace, photo-brighten | 对照 |
+| 02 | topics/artcraft/02-one-sentence-edits.md | 一句话改照片，还能在 App 里看着改 | 妈妈 | active | 修照片 01 | 能先用命令行做一张发微信照片，再把 PhotoCraft 接到 Harness 的 MCP，在开着的窗口里看着 AI 改、自己指挥一处修改 | 800 × 800 发微信照片；MCP 工具出现；窗口里看到变化；两张成品对比 | photocraft-mcp, photo-cli-vs-mcp, photo-window-tweak | 结果图 |
+| 03 | topics/artcraft/03-wordcraft-letter.md | 让 AI 写一封信 | 共同 | active | 修照片 02 | 能装好 WordCraft App 和命令行，让 AI 写一封中文短信、加粗一句、导出 PDF，并用 Word/Pages 核对 docx | docx；只改一处的加粗版本；PDF；真 Office 打开核对 | wordcraft-install, wordcraft-letter, wordcraft-pdf | — |
+| 04 | topics/artcraft/04-deckcraft-slides.md | 用 DeckCraft 做三页家庭小演示 | 共同 | active | 修照片 02 | 能装好 DeckCraft，让 AI 从零做三页中文演示，渲染成 PNG 逐页核对，再用 PowerPoint 打开并导出 PDF | 3 页 pptx；3 张渲染图；PowerPoint 核对；PDF | deckcraft-install, deckcraft-slides, deckcraft-render | — |
+| 05 | topics/artcraft/05-gridcraft-budget.md | 用 GridCraft 做一份家庭月度预算 | 共同 | active | 修照片 02 | 能装好 GridCraft，让 AI 从空白表建 4 项预算（含差额和合计公式），改一个数字后核对公式，导出 PDF 和 CSV | xlsx；check 全匹配；PDF/CSV；Excel/Numbers 核对 | gridcraft-install, gridcraft-budget, gridcraft-check | — |
+| 06 | topics/artcraft/06-filmcraft-first-cut.md | 把手机视频剪成初版 | 妈妈 | active | 修照片 02 | 能把手机素材复制进工作区，让 AI 抽帧看画面并提故事线，用实时窗口 MCP 剪出 60–90 秒初版 | 初版 MP4；工程文件；窗口里指出并改一处 | filmcraft-install, filmcraft-look, filmcraft-first-cut | — |
+| 07 | topics/artcraft/07-filmcraft-finish.md | 精修短片并导出 | 妈妈 | active | FilmCraft 06 | 能加转场、中文片头片尾、字幕和配乐闪避，在窗口里自己拖一处，导出带字幕的 MP4 并在手机上看 | 成片 MP4；烧入字幕；窗口改动保留；手机播放 | filmcraft-finish, filmcraft-captions, filmcraft-ducking, filmcraft-export | — |
 
 ## 专题：image-generation｜把想法画出来
 
