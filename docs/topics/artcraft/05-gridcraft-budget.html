@@ -33,7 +33,7 @@
 </script>
 <script>window.courseStrings = {"menu_open": "打开导航菜单", "menu_close": "关闭导航菜单", "copy": "复制", "copied": "已复制", "copy_failed": "请手动选择", "status_draft": "草稿", "status_followup": "后续课", "topic": "专题", "lesson_n": "第 {n} 讲", "sections_found": "找到 {n} 个段落", "search_index_missing": "搜索索引没有加载，请刷新页面。", "search_type": "输入关键词开始搜索。", "search_none": "没有找到相关内容。"};</script>
 <link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="../../assets/style.css?v=d911c97adb">
+<link rel="stylesheet" href="../../assets/style.css?v=cdf6681ec6">
 </head>
 <body class="page-session route-both">
 <a class="skip-link" href="#main">跳到正文</a>
@@ -58,7 +58,7 @@
 <p class="lesson-summary">照修照片专题第 1 讲的安装套路装好 GridCraft 的 App 和命令行，让 AI 从空白表建一份 4 项的月度预算（预算、实际、差额公式、合计），用 cat、eval 和 check 核对数字，改一个实际支出看公式自己变，最后导出 PDF、CSV，并用 Excel 或 Numbers 打开核对。</p>
 </header>
 <div class="lesson-layout">
-<aside class="toc" aria-label="本节步骤"><p class="toc-title">本节步骤</p><nav class="toc-nav"><a href="#step-1"><span class="toc-num">01</span><span>建表格工作区</span></a><a href="#step-2"><span class="toc-num">02</span><span>装 GridCraft 的 App 和命令行</span></a><a href="#step-3"><span class="toc-num">03</span><span>从空白表建预算，让它念数字</span></a><a href="#step-4"><span class="toc-num">04</span><span>改一个实际数字，公式自己会变</span></a><a href="#step-5"><span class="toc-num">05</span><span>导出 PDF、CSV，用 Excel 或 Numbers 打开</span></a><a href="#step-6"><span class="toc-num">06</span><span>出问题时先查这几件事</span></a><a href="#step-7"><span class="toc-num">07</span><span>检查清单</span></a></nav></aside>
+<aside class="toc" aria-label="本节步骤"><p class="toc-title">本节步骤</p><nav class="toc-nav"><a href="#step-1"><span class="toc-num">01</span><span>建表格工作区</span></a><a href="#step-2"><span class="toc-num">02</span><span>装 GridCraft 的 App 和命令行</span></a><a href="#step-3"><span class="toc-num">03</span><span>从空白表建预算，让它念数字</span></a><a href="#step-4"><span class="toc-num">04</span><span>改一个实际数字，公式自己会变</span></a><a href="#step-5"><span class="toc-num">05</span><span>导出 PDF、CSV，用 Excel 或 Numbers 打开</span></a><a href="#step-6"><span class="toc-num">06</span><span>GridCraft 出问题时先查这几件事</span></a><a href="#step-7"><span class="toc-num">07</span><span>检查清单</span></a></nav></aside>
 <div class="lesson-body" id="session"><p>修照片专题第 1 讲里装 PhotoCraft 的套路，这一讲照做一遍，换成表格工具 GridCraft。做完你会有一份 4 项的月度预算：每项有预算、实际和差额，合计行用公式算；改一个实际数字，差额和合计自己会变。先做完<a href="../../topics/artcraft/02-one-sentence-edits.html">一句话改照片</a>（修照片 02）。GridCraft 做表格、读写 <code>.xlsx</code>，功能类似 Excel；<code>gridcraft-cli</code> 是它没有窗口的版本，Harness 用它建表、改表和算公式。成品用 Excel、网页版 Excel 或 Numbers 打开核对。命令块是「Harness 实际做了什么」的备查记录，不需要你输入；项目和金额都是虚构的。</p>
 <h2 id="step-1">1. 建表格工作区</h2>
 <p>新开一个 Harness 会话，发：</p>
@@ -103,7 +103,7 @@
 <li><code>家庭预算-2026-12-改后.xlsx</code> 用 Excel、网页版 Excel 或 Numbers 打开：中文正常，点 D3 公式栏是 <code>=B3-C3</code>，合计 2130 / −30。</li>
 </ul>
 <p>GridCraft 官方在 Windows 上用 18 个公开合成样例加 7 个功能场景试过：保存出的 25 个文件里 24 个能直接打开、没有修复提示，但没有大规模真实语料，所以成品一定要在真正的 Excel 里打开一次。<code>check</code> 比对值、公式、数字格式、合并、表和图表，不比对字体和填充色，别期待样式完全保真。App 界面只有约 12% 是简体中文，本讲不靠界面操作。</p>
-<h2 id="step-6">6. 出问题时先查这几件事</h2>
+<h2 id="step-6">6. GridCraft 出问题时先查这几件事</h2>
 <div class="table-wrap"><table>
 <thead>
 <tr>
@@ -163,6 +163,6 @@
 <nav class="footer-nav" aria-label="页脚导航"><a href="../../index.html">首页</a><a href="../../topics/index.html">专题</a><a href="../../dad/index.html">爸爸</a><a href="../../mom/index.html">妈妈</a><a href="../../gallery/index.html">拾趣</a><a href="../../search.html">搜索</a><a href="https://haoli-ku.github.io/Hao-Parents-AI-Lecture/topics/artcraft/05-gridcraft-budget.html" target="_blank" rel="noopener">在浏览器打开</a></nav>
 <p class="footer-copy" lang="zh-CN">© 2026 Hao Li · <a href="mailto:hli@sdu.dk">hli@sdu.dk</a> · 内容 <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a> · 代码 <a href="https://github.com/HaoLI-KU/Hao-Parents-AI-Lecture/blob/main/LICENSE" target="_blank" rel="noopener">MIT</a></p>
 </div></footer>
-<script defer src="../../assets/ui.js?v=d911c97adb"></script>
+<script defer src="../../assets/ui.js?v=cdf6681ec6"></script>
 </body>
 </html>

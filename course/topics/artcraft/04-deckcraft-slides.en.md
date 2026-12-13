@@ -1,7 +1,7 @@
 ---
 title: Make a three-page family presentation with DeckCraft
 summary: Install the DeckCraft app and its command-line tool, build a three-page family presentation from scratch (a title, three bullets and a small table), check every page as a rendered image, then open the result in PowerPoint and export a PDF.
-zh_hash: df49630a13
+zh_hash: 2d0154c932
 ---
 This lesson hands the presentation to AI: you say what each of the three pages is about, and Harness uses DeckCraft's command line to build the file. You only open it and check. It builds on [Edit a photo with one sentence](02-one-sentence-edits.md), Lesson 2: there you already said what you wanted and checked the result in Preview; this lesson uses the same habit.
 
@@ -78,7 +78,7 @@ Please use convert to export output/2026-03-周末.pptx as output/2026-03-周末
 
 Flip through the PDF in Preview. If the Chinese and the layout look right, you can send it to your family on WeChat. To look at the `.deckcraft` itself, double-click it to open it in the DeckCraft app; the menus are in English, but the slides display normally.
 
-### 6. If something goes wrong, check these first
+### 6. If DeckCraft goes wrong, check these first
 
 | What you see | Try this first |
 |---|---|

@@ -1,7 +1,7 @@
 ---
 title: Polish the film and export it
 summary: Add transitions, a Chinese title card and end card, captions and music to the first version, with the music ducking under speech; drag one thing yourself in the window and ask for one more change; then export an MP4 you can send to family and watch it once on the Mac and once on the phone.
-zh_hash: 8299daee27
+zh_hash: ceb0ea9314
 ---
 The first version has its order. This lesson turns it into a short film you can send out: transitions, a title card and an end card, captions and music, then an exported MP4. The caption text has to be spoken to the AI or typed for it — this version of FilmCraft can't transcribe audio by itself.
 
@@ -88,7 +88,7 @@ Send `output/spring-walk.mp4` to your phone with AirDrop, or to your family over
 
 Real family video stays on your devices and your family's. It doesn't go into the course repository or onto any public website.
 
-### 8. If something goes wrong, check these first
+### 8. If polishing or export goes wrong, check these first
 
 | What you see | Try this first |
 |---|---|

@@ -1,7 +1,7 @@
 ---
 title: Edit a photo with one sentence, and watch it happen in the app
 summary: First edit a photo with the command line, as in the last lesson; then connect PhotoCraft to Harness over MCP and do the same job in the open app window, watching it change and asking for one more fix; finally say how the two ways differ.
-zh_hash: a5823b3d14
+zh_hash: 52d61d91d6
 ---
 Last lesson you brightened a photo from the command line. This lesson does the same job two ways: first you say nothing and wait for the result; then you let the AI change the photo in the PhotoCraft window that's open, so you watch it change bit by bit and can ask it to stop or change something at any point.
 
@@ -92,7 +92,7 @@ It changes the same window; if you don't like it, keep going until you say "that
 
 Keep both and compare them in Preview; they should be very close. Whichever feels easier, use that one from now on.
 
-### 6. If something goes wrong, check these first
+### 6. If the live window goes wrong, check these first
 
 | What you see | Try this first |
 |---|---|

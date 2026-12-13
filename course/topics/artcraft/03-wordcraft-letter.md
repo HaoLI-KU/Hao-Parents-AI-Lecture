@@ -78,7 +78,7 @@ tools/wordcraft run --file output/letter.docx --cmd 'select.text={"text":"等你
 
 再用 Word、Pages 或网页版 Word 打开 `output/letter-bold.docx`，核对中文、分段和加粗。**这一步不能省**：WordCraft 官方说 DOCX 保真约 60%，也没有拿大量真实文件验证过。显示得不一样时先记下来，别急着改；要发给别人就发 PDF，版式不会跑。家里没有 Word 或 Pages，就用网页版 Word（要登录微软账号），或请家人在他们的 Word 里打开念给你听。
 
-### 5. 出问题时先查这几件事
+### 5. WordCraft 出问题时先查这几件事
 
 | 现象 | 先这样做 |
 |---|---|

@@ -89,7 +89,7 @@ tools/filmcraft --project projects/spring-walk.fcproj export output/spring-walk.
 
 真实家庭视频只留在你和家人的设备上，不上传到课程仓库或公开网站。
 
-### 8. 出问题时先查这几件事
+### 8. 精修和导出出问题时先查这几件事
 
 | 现象 | 先这样做 |
 |---|---|

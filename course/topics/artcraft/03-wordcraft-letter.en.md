@@ -1,7 +1,7 @@
 ---
 title: Write a letter with AI
 summary: Install the WordCraft app and command-line tool the same way as Lesson 1, set up a document workspace that only changes copies, have AI write a short letter to family and bold the closing line, export a PDF, then check the .docx in Word or Pages.
-zh_hash: 8ba4ccdef7
+zh_hash: 5af8d6de13
 ---
 In Lesson 2 of this topic you edited copies of photos. This lesson moves from pictures to words: install WordCraft, have AI write a short letter to your family, change one thing, export a PDF, and check the result in real Word at the end.
 
@@ -82,7 +82,7 @@ In Preview, check the PDF: it fits on one page, the Chinese is complete, and the
 
 Now open `output/letter-bold.docx` in Word, Pages or Word for the web and check the Chinese, the paragraphs and the bold. **Don't skip this step**: WordCraft's own documentation puts DOCX fidelity at about 60%, and it hasn't been tested against a large set of real-world files. If something looks different, write it down before changing anything. If you're sending the letter to someone, send the PDF: its layout won't shift. If there's no Word or Pages on this Mac, use Word for the web (you'll need a Microsoft account), or ask a family member to open it in their Word and read it back to you.
 
-### 5. If something goes wrong, check these first
+### 5. If WordCraft goes wrong, check these first
 
 | What you see | Try this first |
 |---|---|

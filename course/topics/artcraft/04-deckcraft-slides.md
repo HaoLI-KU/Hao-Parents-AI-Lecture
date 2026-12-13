@@ -79,7 +79,7 @@ chmod +x ~/Deck-Work/tools/deckcraft && ~/Deck-Work/tools/deckcraft --version
 
 在「预览」里翻一遍 PDF，中文和版式都正常，就可以发微信给家人。想看看 `.deckcraft` 本身，可以双击用 DeckCraft App 打开；菜单是英文的，但内容正常显示。
 
-### 6. 出问题时先查这几件事
+### 6. DeckCraft 出问题时先查这几件事
 
 | 现象 | 先这样做 |
 |---|---|

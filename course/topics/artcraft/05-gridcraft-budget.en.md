@@ -1,7 +1,7 @@
 ---
 title: Build a monthly budget with GridCraft
 summary: Install GridCraft's app and command-line tool the way the photo lesson installed PhotoCraft, have the AI build a four-item monthly budget from a blank workbook (budget, actual, difference formula, totals), read the numbers back with cat and eval and verify them with check, change one actual figure and watch the formulas update, then export a PDF and CSV and open the workbook in Excel or Numbers.
-zh_hash: a99bd806ec
+zh_hash: 0d35ceacf9
 ---
 
 The install routine from [Lesson 1 of the photo topic](01-install-and-first-photo.md) comes back here, this time for a spreadsheet tool. By the end you'll have a four-item monthly budget: budget, actual and difference for each item, with totals worked out by formulas. Change one actual figure and the difference and totals follow by themselves. Finish [Edit a photo with one sentence](02-one-sentence-edits.md) (photo Lesson 2) first.
@@ -77,7 +77,7 @@ Please export the revised workbook to output/ as a PDF (the current sheet only) 
 
 GridCraft's own notes say it was tried on Windows with 18 public synthetic fixtures plus 7 feature scenarios: 24 of the 25 saved files opened without a repair prompt, and there is no large real-world test set. So always open the finished workbook in real Excel once. `check` compares values, formulas, number formats, merged cells, tables and charts, but not fonts or fill colours, so don't expect the styling to survive perfectly. Only about 12% of the app's interface is in Simplified Chinese; this lesson doesn't rely on the interface.
 
-### 6. If something goes wrong, check these first
+### 6. If GridCraft goes wrong, check these first
 
 | What you see | Try this first |
 |---|---|
