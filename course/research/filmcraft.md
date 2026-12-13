@@ -1,6 +1,6 @@
 # 调研记录：FilmCraft（把手机拍的原始视频剪成短片）
 
-2026-12-13 维护者口头讨论后开的简报，当天补完案头调研、安装和一次端到端试用。属于 [ArtCraft 专题](artcraft.md)，排在 PhotoCraft 和办公三件之后；实时窗口 MCP 先在 FilmCraft 自己的试用里验证了机制；MCP 服务用 Harness 会话里的 stdio 客户端连通，DSH 自己的 MCP 客户端配置还没装（要改 profile，等维护者点头）。
+2026-12-13 维护者口头讨论后开的简报，当天补完案头调研、安装和一次端到端试用。属于 [ArtCraft 专题](artcraft.md)，排在 PhotoCraft 和办公三件之后；实时窗口 MCP 先在 FilmCraft 自己的试用里验证了机制；之后用 DSH 自带的 MCP 客户端（维护者同意后临时装的配置 bundle）打通了 headless 和实时窗口两条路，测完已把 bundle 从 profile 移除。
 
 ## 目标
 
@@ -82,22 +82,22 @@
 - **默认不烧字幕**：导出要显式 `{"burnCaptions": true}`，否则只有 SRT 文件；这个默认值要写进课稿的核对步骤。
 - **字幕词间空格**：`transcript.createCaptions` 按词拼接，逐词中文转写会带空格；用整句作为转写单位就没有。
 - **音乐默认会被调得太小**：合成素材本身电平低，−22 dB 后基本听不见；课程要示范「先听一遍，再调电平」，不能只看数字。
-- **实时窗口的开关**：默认的 `filmcraft-cli mcp`（不带 `--bridge`）要妈妈先在 App 设置里打开「Let AI agents use this window」；产品设计只认本人的点击，代理不能替她打开。机制已经用旧桥接验证，live 模式差的只是这一步妈妈的点按，不是机器能力。
+- **实时窗口的开关**：默认的 `filmcraft-cli mcp`（不带 `--bridge`）要妈妈先在 App 设置里打开「Let AI agents use this window」；产品设计只认本人的点击，代理不能替她打开。维护者 2026-12-13 选了 bridge 路线（已实测，无开关）；live 模式作为以后升级。
 - **iMovie 对照没做**：要手动操作界面，按约束不在实验里模拟点击；留作维护者的主观对照。
 - 实验目录之外留下的东西：`/Applications/FilmCraft.app`（约 256 MB）、`~/Library/Application Support/FilmCraft/`（模型约 290 MB、日志、Recovery、Effect Presets）。控制用的临时 token 文件用完已删。清理见本节末尾的清单。
 
 ## 决定
 
-还没定。路线建议（待维护者确认，确认日期留空）：
+维护者 2026-12-13 确认：实时窗口走 **bridge 模式**（路线 A），live 模式作为以后升级。下面是名词和理由；专题归属和讲次拆分还要过「课程计划」GATE。
 
 **名词**
 
 - **FilmCraft** 是 ArtCraft 系列里的剪辑 App；**命令行**是同一个剪辑引擎的无界面形式，回车就跑完；**MCP** 是让 AI 一步步调用 FilmCraft 功能的标准接口；**实时窗口**指 MCP 连到正在运行的 App，AI 的改动直接出现在妈妈眼前的时间线上（旧版叫桥接，`--bridge`）。
 - **转写**指把旁白变成文字和字幕；这个版本只能导入写好的文字，不能自己听。
 
-**路线 A（推荐）**：装 App + 命令行；妈妈先打开 FilmCraft，让 AI 用实时窗口 MCP 改同一个工程，妈妈在旁边看、播放、自己再拖一下；批量或重复的步骤用命令行。代价：第 1 次要妈妈手动打开 App 的「允许 AI 使用这个窗口」；发布包不能自动转写，字幕要 AI 按妈妈的话写或导入。
+**路线 A（维护者 2026-12-13 选定：bridge 模式）**：装 App + 命令行；Harness 用 `filmcraft --control 9886` 启动 App，MCP 用 `filmcraft-cli mcp --bridge 127.0.0.1:9886` 连上同一个工程，妈妈在旁边看、播放、自己再拖一下；批量或重复的步骤用命令行。代价：启动多一个端口和 token（课程要把它包成一句话）；发布包不能自动转写，字幕要 AI 按妈妈的话写或导入。bridge 官方标 deprecated，但已实测可用；live 模式作为以后升级。
 
-**路线 B**：只用命令行（无界面），AI 改完导出 MP4，妈妈用「预览」看。代价：看不到时间线，节奏和剪辑点只能看成品；与「视频要看得见」的约束冲突，不推荐。
+**路线 B（备选）**：只用命令行（无界面），AI 改完导出 MP4，妈妈用「预览」看。代价：看不到时间线，节奏和剪辑点只能看成品；与「视频要看得见」的约束冲突，只在实时窗口出问题时降级用。
 
 **路线 C**：App 手动剪，AI 在旁边说步骤。违背「自然语言优先、不做手动界面操作」，不推荐。
 
@@ -107,6 +107,7 @@
 - **依赖 FilmCraft 自动转写**：这个发布版没有 whisper，不能承诺；若以后发布版真的带上，再考虑把「自动字幕」加进课。
 - **EffectCraft、AniCraft**：对 1–2 分钟的家庭短片超出需要，FilmCraft 熟了以后再看。
 - **让 AI 模拟点击 FilmCraft 界面**：UI 自动化在约束里禁止；实时窗口只通过命令和 `ui_screenshot` 看结果。
+- **默认 live 模式（App 里打开允许代理）**：2026-12-13 暂缓，改走 bridge；等 live 成为稳定默认或 bridge 被移除时再换。
 
 ## 课程计划草案
 
@@ -114,10 +115,10 @@
 
 ## 何时重查
 
-- Harness 自己的 MCP 客户端配置装好并确认之后（决定第 2 讲用不用 MCP）；
+- DSH 的 MCP 配置 bundle 从临时实验变成长期配置之后（课程安装步骤要写成一句话）；bridge 被官方移除或 live 成为默认之后；
 - FilmCraft 发布版真的带上 whisper，或官方改口/修好之后；
 - FilmCraft 出新的大版本，或 MCP/许可证/安装方式变化；
 - 国内实测下载之后；
 - 妈妈实际剪第一条片子之后（看片长、素材量、导出时间是否可接受）。
 
-清理清单（等维护者确认后删）：`~/Tool-Lab/filmcraft/`（约 519 MB，含下载包、测试素材、工程和成片）、`/Applications/FilmCraft.app`（约 256 MB）、`~/Library/Application Support/FilmCraft/`（约 290 MB）。保留 `~/Tool-Lab/filmcraft/out/spring-walk.mp4` 和截图直到维护者看完。
+清理清单（等维护者确认后删）：`~/Tool-Lab/filmcraft/`（约 519 MB，含下载包、测试素材、工程和成片）、`/Applications/FilmCraft.app`（约 256 MB）、`~/Library/Application Support/FilmCraft/`（约 290 MB）。保留 `~/Tool-Lab/filmcraft/out/spring-walk.mp4` 和截图直到维护者看完。MCP 测试用的两个 bundle 已从 profile 移除；`~/Tool-Lab/dsh-craft-mcp*` 目录留作以后重装。

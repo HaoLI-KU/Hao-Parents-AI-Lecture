@@ -7,5 +7,5 @@
 | 记录 | 目标 | 决定 | 日期 | 状态 |
 |---|---|---|---|---|
 | [cad](cad.md) | 爸爸用 AI 读懂、修改和核对工艺流程图 | CADCraft App + CLI | 2026-11-23 | 已定 |
-| [artcraft](artcraft.md) | 新专题：ArtCraft 工具，先让妈妈用 PhotoCraft 让 AI 改图 | PhotoCraft 命令行（`photocraft-cli`）+「预览」；12-13 改成 2 讲 + App/实时窗口 + 办公三件 | 2026-12-13 | 待确认（机器层已测，待 Harness 实测和两个 GATE） |
-| [filmcraft](filmcraft.md) | 妈妈把手机拍的原始视频剪成 1–2 分钟的短片（ArtCraft 专题最后） | 未定；建议 App + 实时窗口 MCP（命令行做批量），备选纯无界面 | 2026-12-13 | 待确认（路线建议，实测已完成） |
+| [artcraft](artcraft.md) | 新专题：ArtCraft 工具，先让妈妈用 PhotoCraft 让 AI 改图 | PhotoCraft 命令行（`photocraft-cli`）+「预览」；12-13 改成 2 讲 + App/实时窗口 + 办公三件 | 2026-12-13 | 待确认（机器层和 Harness MCP 都已测，待两个 GATE） |
+| [filmcraft](filmcraft.md) | 妈妈把手机拍的原始视频剪成 1–2 分钟的短片（ArtCraft 专题最后） | 未定；建议 App + 实时窗口 MCP（命令行做批量），备选纯无界面 | 2026-12-13 | 待确认（bridge 路线已选定，实测已完成） |

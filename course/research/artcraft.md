@@ -116,9 +116,9 @@ PhotoCraft 内部怎么接 AI，有几条路，试用时比较：
 
 **待实测/待定（2026-12-13）**：机器能力（安装、CLI 往返、MCP 协议、桥接截图）已经在本 Harness 会话里由代理测过；下面只列真正需要维护者拍板或亲手做的事，不重复测机器层（[调研规范 · 推荐路线](../../guidelines/research.md#推荐路线)）。素材只用仓库里的虚构练习图（`assets/topics/artcraft/examples/`），不用家里的真实照片。
 
-- [ ] **Harness 接 MCP（需要你点头改 profile）**：MCP 服务本身已在 Harness 会话里用 stdio 客户端连通过；剩下的是 DSH 自己的 MCP 客户端配置（一个只含配置的插件）。装上会改本 profile、影响所有会话，所以等维护者同意；装好后最好在新会话里确认 `mcp__<名字>__<工具>` 出现。
-- [ ] **桥接模式（看得见，机器层已测）**：2026-12-13 在 FilmCraft 和 PhotoCraft 上都用 `--control` + MCP 桥接验证了：打开工程/图片、`ui_screenshot` 前后两张，改图层位置或加字后画面跟着变。默认的开窗模式（不带 `--bridge`）只差 App 里那个「允许 AI 使用窗口」的开关；产品设计上只认本人的点击，代理不能替她开，这不是复测项，是课程第一次使用时要妈妈点一下的步骤。
-- [ ] **无界面 MCP 对比（教学选择，不是能力测试）**：同一件小事用 `--headless` 做一次，比较妈妈感受到的差别，以此决定第 2 讲是否只教桥接模式；机器层两种都能跑。
+- [x] **Harness 接 MCP**：2026-12-13 在维护者同意后，用两个只含配置的本地 bundle 把 FilmCraft（headless demo）和 PhotoCraft（headless，读写根 `~/Tool-Lab/artcraft-photo`）接到 DSH 自带的 MCP 客户端；`mcp__filmcraft__*` 和 `mcp__photocraft__*` 工具在同一会话出现。实测 `project_inspect`、`render_frame`、`doc_open`、`command_batch`、`render_preview`、`doc_save` 全部成功。测完把两个 bundle 从 profile 移除，避免留下指向实验目录的配置；bundle 目录在 `~/Tool-Lab/dsh-craft-mcp*`，要重装可直接 `install_bundle`。
+- [x] **桥接模式（看得见）**：2026-12-13 先用 Python 客户端，再用 **DSH 自己的 MCP 客户端**（`mcp__filmcraft_live__*`，wrapper 注入控制 token）连到开着的 FilmCraft：`ui_screenshot` 看到完整窗口，`file.open` 打开 story 工程，`playhead.set`、`graphics.set` 改标题位置和颜色，再截图——画面和标题栏（“story - Edited”）跟着变。PhotoCraft 桥接也做了同样的加字/调亮/存 JPEG。默认的开窗模式（不带 `--bridge`）只差 App 里那个「允许 AI 使用窗口」的开关；产品设计上只认本人的点击，代理不能替她开，这是课程第一次使用时要妈妈点一下的步骤，不是复测项。
+- [ ] **无界面 MCP 对比（教学选择，不是能力测试）**：同一件小事用 `--headless` 做一次，比较妈妈感受到的差别，以此决定第 2 讲是否只教桥接模式；机器层两种都能跑（headless 的命令和桥接都已实测）。
 - [x] **中文字**：2026-12-13 桥接模式下用 `type.create` 加「上海温室花园 · 虚构示例」，App 窗口里和导出的 JPEG 里都不缺字；FilmCraft 的中文标题和字幕也一样（见 [FilmCraft 记录](filmcraft.md)）。
 - [x] **用 Harness 装 DMG**：2026-12-13 在本 Harness 会话里用 bash 把 FilmCraft（134 MB）和 PhotoCraft（412 MB）的 DMG `curl` → 校验 → `hdiutil` → `ditto` 进「应用程序」，两个 App 都已公证、首次启动无拦。课程里妈妈只需说一句话，代理生成同样的命令。
 - [ ] **命令行放哪里（只差一个约定）**：2026-12-13 用同一套 `curl` → `shasum` → `ditto` 装了五个 CLI，解压后都是带版本号的目录，建稳定名字的符号链接可用。位置（建议 `~/Craft/bin/`）是课程约定，不是待测能力；确认后写进第 1 讲。
@@ -145,7 +145,15 @@ PhotoCraft 内部怎么接 AI，有几条路，试用时比较：
 - `layer.translate` 把文字移回画面内，`doc_save` 存成 JPEG；桥接模式下 `format`/`quality` 由 App 当前设置决定，传了会被拒绝，回报「2 层被拼合，不保留图层和混合模式」。
 - 成品 `live-result.jpg` 里中文完整、画面正常；原图 SHA256 前后不变。全程约 10 秒（不含 App 启动）。
 
-结论：**桥接模式在 PhotoCraft 上也成立**：AI 通过命令改图时，妈妈能在同一个 App 窗口里看到变化、自己接着微调；不需要模拟点击。和 FilmCraft 一样，这次用的是 `--control` + `--bridge`（官方标为旧方式）；默认的开窗模式（不带 `--bridge`）需要先在 App/Launcher 里允许代理，还没在 Harness 里试。
+结论：**桥接模式在 PhotoCraft 上也成立**：AI 通过命令改图时，妈妈能在同一个 App 窗口里看到变化、自己接着微调；不需要模拟点击。和 FilmCraft 一样，这次用的是 `--control` + `--bridge`（官方标为旧方式）；默认的开窗模式（不带 `--bridge`）需要先在 App/Launcher 里允许代理；Harness 里的 MCP 客户端已用 bridge 试通（见下）。
+
+**E. Harness 自己的 MCP 客户端（2026-12-13）**：维护者同意后，在工作区外写了两个只含配置的 bundle（`@local/craft-mcp`、`@local/craft-mcp-live`），用 `plugin_manager install_bundle` 装进当前 profile。装完 `mcp__filmcraft__*`、`mcp__photocraft__*`、`mcp__filmcraft_live__*` 工具立刻出现在同一会话：
+
+- FilmCraft headless（`--demo`）：`project_inspect` 读出示波工程，`render_frame` 直接把画面作为图片返回给模型。
+- PhotoCraft headless（读写根限定在 `~/Tool-Lab/artcraft-photo`）：`doc_open` → `command_batch`（调亮 + 加中文）→ `render_preview` 看图 → `doc_save` 存 JPEG；原图 SHA256 未变。
+- FilmCraft 实时窗口：wrapper 从 `control_token.txt` 取 token 后 `exec filmcraft-cli mcp --bridge 127.0.0.1:9886`；`file.open` 打开 story 工程，`graphics.set` 把标题改黄、左移，`ui_screenshot` 画面和标题栏都变。App 当时还弹着上次强退留下的 Recovery 对话框，不影响调用。
+
+测完把两个 bundle 从 profile 移除（`remove_bundle`），profile 回到原状；bundle 目录留在 `~/Tool-Lab/dsh-craft-mcp/` 和 `~/Tool-Lab/dsh-craft-mcp-live/`，以后要长期用可以改掉绝对路径再装。结论：**DSH 的 MCP 客户端和 Craft 的 MCP 服务可以端到端工作，不需要维护者再手工复测。**
 
 ## 决定
 
@@ -174,7 +182,7 @@ PhotoCraft 内部怎么接 AI，有几条路，试用时比较：
 2026-12-13 夜里补测到的、会影响这份调整的事实：
 
 - 桥接模式在 PhotoCraft 和 FilmCraft 上都能让 App 窗口跟着 AI 的改动变（机器层已验证）；默认的开窗模式仍要妈妈在 App 里手动允许一次。
-- DMG 安装（FilmCraft 134 MB、PhotoCraft 412 MB）在本机用 `curl` + `hdiutil` + `ditto` 成功，两个 App 都已公证；还没在 Harness 里用一句话走完。
+- DMG 安装（FilmCraft 134 MB、PhotoCraft 412 MB）已在本 Harness 会话用 `curl` + `hdiutil` + `ditto` 走完，两个 App 都已公证；课程里由妈妈的一句话让代理生成同样的命令。
 - 办公三件的 CLI 都能读、改、存中文文件，但都没有在真正的 Office 里打开核对；第一讲要把「用 Office 或网页版打开一次」写成核对步骤。
 - FilmCraft 0.21.1 发布版不能自动转写（命令行和 App 都一样），第 5 点里的视频课不能承诺自动字幕，详见 [FilmCraft 调研记录](filmcraft.md)。
 
