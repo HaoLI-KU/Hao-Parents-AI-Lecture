@@ -72,6 +72,18 @@
 | 原件 / 副本 | original / copy | |
 | 工作区 | workspace | |
 | 课程仓库 | the course repository | |
+| Craft 家族 | the Craft family | 系列名保留 *Craft* |
+| MCP | MCP | 不翻译 |
+| 桥接 | bridge | 指 MCP 连到运行中的 App |
+| 实时窗口 | live window | |
+| 时间线 / 轨道 | timeline / track | |
+| 转场 / 交叉溶解 | transition / cross dissolve | |
+| 字幕 | caption | |
+| 片头 / 片尾 | title card / end card | |
+| 闪避 | ducking | 音乐在人声下自动变小 |
+| 初版 / 成片 | first cut / finished film | |
+| 素材 / 片段 | footage / clip | |
+| 抽帧 | pull frames | |
 
 ### 专题标题
 
@@ -84,7 +96,7 @@
 | 把想法画出来 / 图片生成与改图 | Turning ideas into pictures / Generating and editing images |
 | 版本管理与协作 / 用 GitHub 管好文件和改动 | Version control and collaboration / Keep track of your files and changes with GitHub |
 | 把一次出门安排明白 / 用行程规划插件做一日行程 | Planning a day out, properly / A one-day itinerary with a trip-planner plugin |
-| 让 AI 帮你修照片 / 用 PhotoCraft 一句话调亮、裁剪、加字和批量处理 | Letting AI touch up your photos / Brighten, crop, caption and batch-process photos in one sentence with PhotoCraft |
+| 让 AI 帮你修图、做文档和剪片 / PhotoCraft、WordCraft、DeckCraft、GridCraft 和 FilmCraft，都用一句话交代 | Letting AI touch up photos, documents and videos / PhotoCraft, WordCraft, DeckCraft, GridCraft and FilmCraft, all driven by one sentence |
 
 跨专题引用时用英文专题标题，例如 `[Lesson 2 of Getting started with AI](../ai/02-harness-setup.md)`；同一专题内也用 *Lesson N of <专题标题>* 的说法。
 

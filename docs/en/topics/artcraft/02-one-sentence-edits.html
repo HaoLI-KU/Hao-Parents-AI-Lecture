@@ -33,7 +33,7 @@
 </script>
 <script>window.courseStrings = {"menu_open": "Open navigation menu", "menu_close": "Close navigation menu", "copy": "Copy", "copied": "Copied", "copy_failed": "Please select it manually", "status_draft": "Draft", "status_followup": "Follow-up", "topic": "Topic", "lesson_n": "Lesson {n}", "sections_found": "Found {n} section|Found {n} sections", "search_index_missing": "The search index didn't load. Please refresh the page.", "search_type": "Type a keyword to start searching.", "search_none": "Nothing found."};</script>
 <link rel="icon" href="../../../assets/favicon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="../../../assets/style.css?v=cdf6681ec6">
+<link rel="stylesheet" href="../../../assets/style.css?v=39902df865">
 </head>
 <body class="page-session route-mom">
 <a class="skip-link" href="#main">Skip to content</a>
@@ -81,9 +81,9 @@ When you're done, tell me what you did at each step and the new photo's size, th
 <p>First download the course configuration file: <a href="../../../assets/topics/artcraft/examples/photocraft-mcp.zip" download>photocraft-mcp.zip</a>. It lands in Downloads. Then, in Harness, say:</p>
 <div class="prompt"><div class="prompt-head"><span class="prompt-label">Prompt</span><button class="prompt-copy" type="button" aria-label="Copy prompt">Copy</button></div><pre><code class="language-text">Please connect PhotoCraft to Harness's MCP client, using the live window (bridge mode):
 1. Unzip photocraft-mcp.zip from Downloads to get a photocraft-mcp folder, and copy it to ~/Photo-Work/tools/mcp/. Copy only these configuration files; don't change their contents.
-2. Start PhotoCraft's bridge:
-   open -a PhotoCraft --args --control 7878 --control-token-file ~/Photo-Work/tools/mcp/token --automation-read-root ~/Photo-Work --automation-write-root ~/Photo-Work
-   Wait until ~/Photo-Work/tools/mcp/token appears.
+2. If PhotoCraft is already open, quit it first (⌘Q). Then start the bridge from the app's own executable:
+   /Applications/PhotoCraft.app/Contents/MacOS/PhotoCraft --control 7878 --control-token-file ~/Photo-Work/tools/mcp/token --automation-read-root ~/Photo-Work --automation-write-root ~/Photo-Work &amp;
+   Wait until the PhotoCraft window and ~/Photo-Work/tools/mcp/token appear.
 3. Use your plugin manager to install ~/Photo-Work/tools/mcp/photocraft-mcp, until tools starting with mcp__photocraft__ appear in the tool list.
 4. Don't change any other settings. If any step fails, stop and tell me exactly what's on screen; don't pretend it worked.
 </code></pre></div>
@@ -97,7 +97,8 @@ When you're done, tell me what you did at each step and the new photo's size, th
 <h2 id="step-3">3. Watch it work in the window</h2>
 <p>In the same conversation, send:</p>
 <div class="prompt"><div class="prompt-head"><span class="prompt-label">Prompt</span><button class="prompt-copy" type="button" aria-label="Copy prompt">Copy</button></div><pre><code class="language-text">Please use MCP to edit originals/practice-living-room.jpg in the PhotoCraft window that's open now:
-open it first, then raise the brightness by 25 and make the colours a little more natural; I want to watch the window change.
+open it first, crop it to a square (keeping the whole sofa in), and don't enlarge it because it's already smaller than 1600;
+then raise the brightness by 25 and make the colours a little more natural; I want to watch the window change.
 When you're done, show me a screenshot of the window, but don't save yet.
 </code></pre></div>
 <p>You should see the photo get brighter in the PhotoCraft window. Then send:</p>
@@ -205,6 +206,6 @@ When you're done, show me a screenshot, then save it as a JPEG in output/practic
 <nav class="footer-nav" aria-label="Footer navigation"><a href="../../index.html">Home</a><a href="../../topics/index.html">Topics</a><a href="../../dad/index.html">Dad</a><a href="../../mom/index.html">Mum</a><a href="../../gallery/index.html">Odds & Ends</a><a href="../../search.html">Search</a><a href="https://haoli-ku.github.io/Hao-Parents-AI-Lecture/en/topics/artcraft/02-one-sentence-edits.html" target="_blank" rel="noopener">Open in browser</a></nav>
 <p class="footer-copy" lang="en-GB">© 2026 Hao Li · <a href="mailto:hli@sdu.dk">hli@sdu.dk</a> · Content <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a> · Code <a href="https://github.com/HaoLI-KU/Hao-Parents-AI-Lecture/blob/main/LICENSE" target="_blank" rel="noopener">MIT</a></p>
 </div></footer>
-<script defer src="../../../assets/ui.js?v=cdf6681ec6"></script>
+<script defer src="../../../assets/ui.js?v=39902df865"></script>
 </body>
 </html>

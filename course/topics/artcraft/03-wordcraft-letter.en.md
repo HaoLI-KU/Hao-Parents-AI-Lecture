@@ -1,7 +1,7 @@
 ---
 title: Write a letter with AI
 summary: Install the WordCraft app and command-line tool the same way as Lesson 1, set up a document workspace that only changes copies, have AI write a short letter to family and bold the closing line, export a PDF, then check the .docx in Word or Pages.
-zh_hash: 5af8d6de13
+zh_hash: cb02ef8450
 ---
 In Lesson 2 of this topic you edited copies of photos. This lesson moves from pictures to words: install WordCraft, have AI write a short letter to your family, change one thing, export a PDF, and check the result in real Word at the end.
 
@@ -47,7 +47,7 @@ The two packages total about 474 MB (352.9 MB for the app, 120.9 MB for the comm
 Please write a short letter to my family, in Chinese.
 To: my older sister (use this for the practice; replace it with whoever you actually want to write to).
 What to say: the weather has turned cold, ask how things are with her, tell her I'm doing well, and invite her to dinner on New Year's Day.
-Length: no more than 200 Chinese characters. Tone: plain and warm, no formal 此致敬礼 ("yours sincerely") closing.
+Length: no more than 200 Chinese characters. Tone: plain and warm, no formal 此致敬礼 ("yours sincerely") closing. Put the last sentence on its own line and make it exactly 「等你们回来吃饭。」 ("Come back for dinner.").
 First write a Markdown draft to ~/Doc-Work/output/letter.md, then convert it to output/letter.docx with tools/wordcraft.
 Write only these two files and don't touch anything in originals/. When you're done, tell me the paths and the character count, and open the .docx in WordCraft.
 ```

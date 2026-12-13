@@ -16,13 +16,15 @@ summary: 把几段手机视频复制进工作区，让 AI 抽帧看画面、按�
 新开一个 Harness 会话，发：
 
 ```text
-请在我的个人文件夹里建一个视频工作区 ~/Film-Work/，里面建 tools、clips、projects、output 四个文件夹，再在 tools 里建 mcp 文件夹。
-只建文件夹，不要动其他文件。做完列出 ~/Film-Work/ 里有什么。
+请在我的个人文件夹里建一个视频工作区 ~/Film-Work/，里面建 tools、clips、projects、output、frames 五个文件夹，再在 tools 里建 mcp 文件夹。
+再写 ~/Film-Work/AGENTS.md，只写这几条：clips/ 只读，永远不覆盖、不移动；frames/ 只放看素材用的帧；成品只放 output/；不覆盖旧文件，另存新名；不上传；做完报告路径并在 FilmCraft 里打开。
+只建这些文件夹和这一个文件。做完列出 ~/Film-Work/ 里有什么，并把 AGENTS.md 念一遍。
 ```
 
 | 文件夹 | 放什么 |
 |---|---|
 | `clips/` | 要剪的原始视频，**只读**，不移动、不覆盖 |
+| `frames/` | 抽出来看素材的 PNG，不放进成片 |
 | `projects/` | FilmCraft 工程文件（`.fcproj`） |
 | `output/` | 导出的 MP4 |
 | `tools/` | FilmCraft 命令行和 MCP 配置 |
@@ -56,7 +58,8 @@ summary: 把几段手机视频复制进工作区，让 AI 抽帧看画面、按�
 ```text
 请把 FilmCraft 接到 Harness 的 MCP 客户端，用实时窗口（桥接）：
 1. 把「下载」里的 filmcraft-mcp.zip 解压，复制到 ~/Film-Work/tools/mcp/，不改内容。
-2. 先生成控制 token：python3 -c 'import secrets;print(secrets.token_hex(32))' > ~/Film-Work/tools/mcp/token
+2. 如果 FilmCraft 已经开着，先退出它（⌘Q）。
+   先生成控制 token：python3 -c 'import secrets;print(secrets.token_hex(32))' > ~/Film-Work/tools/mcp/token
    再用它启动 FilmCraft：
    FILMCRAFT_CONTROL_TOKEN=$(cat ~/Film-Work/tools/mcp/token) /Applications/FilmCraft.app/Contents/MacOS/FilmCraft --control 9886 &
    等窗口出现。
@@ -69,10 +72,12 @@ summary: 把几段手机视频复制进工作区，让 AI 抽帧看画面、按�
 ### 4. 让 AI 先看懂素材
 
 ```text
-请先只看不改：用 MCP 读取 ~/Film-Work/clips/ 里每段视频的时长、尺寸和帧率；每段抽 3 帧看看画面里有什么，用一两句话分别告诉我。
-然后按我这句话提三条故事线，每条写：开头用什么画面、中间怎么走、结尾停在哪个画面、大约多少秒：
+请先只看不改，分三步：
+1. 新建一个只看素材的临时工程 ~/Film-Work/projects/look.fcproj，把 clips/ 里每段视频导入，拿到每段的 item id；读取时长、尺寸和帧率。导入只添加引用，原文件不动。
+2. 用 file.exportFrame（target 用 "source"，item 用素材 id，time 取片段内的大约 1 秒、中间、接近结尾）把每段导出 3 张 PNG 到 frames/；逐张看一眼，用一两句话分别说每段画面里有什么。
+3. 按我这句话提三条故事线，每条写：开头用什么画面、中间怎么走、结尾停在哪个画面、大约多少秒：
 「去年冬天在上海散步，安静一点，结尾温暖。」
-先不要建工程，等我选。
+临时工程看完不用保存；先不要建正式工程，等我选故事线。
 ```
 
 它应该报出每段素材的实际情况，并给出三条不同的故事线。你看完选一条，或者改两句，例如「第二条，但开头用窗外的镜头」。
@@ -123,6 +128,6 @@ summary: 把几段手机视频复制进工作区，让 AI 抽帧看画面、按�
 - [ ] 我指出了一处要改的地方，它在窗口里改完并重新导出。
 - [ ] 原视频没有被覆盖。
 
-下一讲：[精修短片并导出](07-filmcraft-finish.md)。
+上一讲：[用 GridCraft 做一份家庭月度预算](05-gridcraft-budget.md) · 下一讲：[精修短片并导出](07-filmcraft-finish.md)。
 
 备查：[FilmCraft 官网](https://getartcraft.com/apps/filmcraft) · [最新版本](https://github.com/storytold/filmcraft/releases/latest) · [FilmCraft MCP 说明](https://github.com/storytold/filmcraft/blob/main/docs/agents.md)

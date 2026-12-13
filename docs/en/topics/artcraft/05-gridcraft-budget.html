@@ -33,7 +33,7 @@
 </script>
 <script>window.courseStrings = {"menu_open": "Open navigation menu", "menu_close": "Close navigation menu", "copy": "Copy", "copied": "Copied", "copy_failed": "Please select it manually", "status_draft": "Draft", "status_followup": "Follow-up", "topic": "Topic", "lesson_n": "Lesson {n}", "sections_found": "Found {n} section|Found {n} sections", "search_index_missing": "The search index didn't load. Please refresh the page.", "search_type": "Type a keyword to start searching.", "search_none": "Nothing found."};</script>
 <link rel="icon" href="../../../assets/favicon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="../../../assets/style.css?v=cdf6681ec6">
+<link rel="stylesheet" href="../../../assets/style.css?v=39902df865">
 </head>
 <body class="page-session route-both">
 <a class="skip-link" href="#main">Skip to content</a>
@@ -89,7 +89,7 @@ When it's saved, read A1:D7 back to me with cat, then work out D4, B7, C7 and D7
 <div class="prompt"><div class="prompt-head"><span class="prompt-label">Prompt</span><button class="prompt-copy" type="button" aria-label="Copy prompt">Copy</button></div><pre><code class="language-text">Please change the actual spend on 买菜 (groceries) in output/budget-2026-12.xlsx from 1180 to 1250 and save it as output/budget-2026-12-revised.xlsx. Don't overwrite the original file.
 Then run check on the new file and read A1:D7 back to me with cat.
 </code></pre></div>
-<p>Expect the groceries difference to become −50, and the totals to become 2130 and −30; <code>check</code> should report 7 formulas checked, 7 matched, and <code>round trip: all equal</code>.</p>
+<p>Expect the groceries difference to become −50, and the budget total to stay 2100, the actual total to become 2130, and the difference total to become −30; <code>check</code> should report 7 formulas checked, 7 matched, and <code>round trip: all equal</code>.</p>
 <p>Here is what Harness actually runs (for reference; you don't type it):</p>
 <pre><code class="language-sh">~/Sheet-Work/tools/gridcraft run --in output/budget-2026-12.xlsx --cmd 'cell.set={&quot;cell&quot;:&quot;C3&quot;,&quot;input&quot;:1250}' --out output/budget-2026-12-revised.xlsx --print A1:D7
 ~/Sheet-Work/tools/gridcraft check output/budget-2026-12-revised.xlsx
@@ -102,7 +102,7 @@ Then run check on the new file and read A1:D7 back to me with cat.
 <ul>
 <li>Open the PDF in Preview: the Chinese text is complete and the table isn't cut off.</li>
 <li>Open the CSV in Numbers: the four rows and the totals are all there.</li>
-<li>Open <code>budget-2026-12-revised.xlsx</code> in Excel, Excel for the web or Numbers: the Chinese is fine, clicking D3 shows <code>=B3-C3</code> in the formula bar, and the totals read 2130 and −30.</li>
+<li>Open <code>budget-2026-12-revised.xlsx</code> in Excel, Excel for the web or Numbers: the Chinese is fine, clicking D3 shows <code>=B3-C3</code> in the formula bar, and the totals read 2100 budget, 2130 actual and −30 difference.</li>
 </ul>
 <p>GridCraft's own notes say it was tried on Windows with 18 public synthetic fixtures plus 7 feature scenarios: 24 of the 25 saved files opened without a repair prompt, and there is no large real-world test set. So always open the finished workbook in real Excel once. <code>check</code> compares values, formulas, number formats, merged cells, tables and charts, but not fonts or fill colours, so don't expect the styling to survive perfectly. Only about 12% of the app's interface is in Simplified Chinese; this lesson doesn't rely on the interface.</p>
 <h2 id="step-6">6. If GridCraft goes wrong, check these first</h2>
@@ -149,10 +149,10 @@ Then run check on the new file and read A1:D7 back to me with cat.
 <li class="task"><span class="task-box" aria-hidden="true"></span><span class="task-text"><code>~/Sheet-Work/</code> contains <code>tools/</code>, <code>output/</code> and the four-rule <code>AGENTS.md</code>.</span></li>
 <li class="task"><span class="task-box" aria-hidden="true"></span><span class="task-text">The hashes match and <code>tools/gridcraft --version</code> shows 0.20.0.</span></li>
 <li class="task"><span class="task-box" aria-hidden="true"></span><span class="task-text">The budget has four items with totals of 2100 / 2060 / 40, and a negative difference means overspent.</span></li>
-<li class="task"><span class="task-box" aria-hidden="true"></span><span class="task-text">After the change the totals are 2130 / −30, and <code>check</code> matches all 7 formulas with no round-trip difference.</span></li>
+<li class="task"><span class="task-box" aria-hidden="true"></span><span class="task-text">After the change the totals are 2100 budget, 2130 actual and −30 difference, and <code>check</code> matches all 7 formulas with no round-trip difference.</span></li>
 <li class="task"><span class="task-box" aria-hidden="true"></span><span class="task-text">The PDF and CSV exported, and I looked at them in Preview and Numbers; I opened the xlsx in Excel or Excel for the web and the Chinese, formulas and totals were all correct.</span></li>
 </ul>
-<p>Previous lesson: <a href="../../topics/artcraft/04-deckcraft-slides.html">Build a three-slide family presentation with DeckCraft</a>. The prerequisite is <a href="../../topics/artcraft/02-one-sentence-edits.html">Edit a photo with one sentence</a> (photo Lesson 2), and the install routine is in <a href="../../topics/artcraft/01-install-and-first-photo.html">Install PhotoCraft and edit your first photo</a>. For reference: <a href="https://getartcraft.com/apps/gridcraft" target="_blank" rel="noopener">GridCraft website</a> · <a href="https://github.com/storytold/gridcraft/releases/latest" target="_blank" rel="noopener">Latest release</a> · <a href="https://github.com/storytold/gridcraft" target="_blank" rel="noopener">GitHub repository</a></p></div>
+<p>Previous lesson: <a href="../../topics/artcraft/04-deckcraft-slides.html">Build a three-slide family presentation with DeckCraft</a> · Next lesson: <a href="../../topics/artcraft/06-filmcraft-first-cut.html">Cut phone clips into a first version</a>. The prerequisite is <a href="../../topics/artcraft/02-one-sentence-edits.html">Edit a photo with one sentence</a> (photo Lesson 2), and the install routine is in <a href="../../topics/artcraft/01-install-and-first-photo.html">Install PhotoCraft and edit your first photo</a>. For reference: <a href="https://getartcraft.com/apps/gridcraft" target="_blank" rel="noopener">GridCraft website</a> · <a href="https://github.com/storytold/gridcraft/releases/latest" target="_blank" rel="noopener">Latest release</a> · <a href="https://github.com/storytold/gridcraft" target="_blank" rel="noopener">GitHub repository</a></p></div>
 </div>
 <nav class="lesson-pager" aria-label="Lesson navigation">
 <a class="pager-link" href="04-deckcraft-slides.html"><span class="pager-label">Previous lesson</span><span class="pager-title">Lesson 4 · Make a three-page family presentation with DeckCraft</span></a>
@@ -165,6 +165,6 @@ Then run check on the new file and read A1:D7 back to me with cat.
 <nav class="footer-nav" aria-label="Footer navigation"><a href="../../index.html">Home</a><a href="../../topics/index.html">Topics</a><a href="../../dad/index.html">Dad</a><a href="../../mom/index.html">Mum</a><a href="../../gallery/index.html">Odds & Ends</a><a href="../../search.html">Search</a><a href="https://haoli-ku.github.io/Hao-Parents-AI-Lecture/en/topics/artcraft/05-gridcraft-budget.html" target="_blank" rel="noopener">Open in browser</a></nav>
 <p class="footer-copy" lang="en-GB">© 2026 Hao Li · <a href="mailto:hli@sdu.dk">hli@sdu.dk</a> · Content <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a> · Code <a href="https://github.com/HaoLI-KU/Hao-Parents-AI-Lecture/blob/main/LICENSE" target="_blank" rel="noopener">MIT</a></p>
 </div></footer>
-<script defer src="../../../assets/ui.js?v=cdf6681ec6"></script>
+<script defer src="../../../assets/ui.js?v=39902df865"></script>
 </body>
 </html>

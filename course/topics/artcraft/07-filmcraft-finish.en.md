@@ -1,7 +1,7 @@
 ---
 title: Polish the film and export it
 summary: Add transitions, a Chinese title card and end card, captions and music to the first version, with the music ducking under speech; drag one thing yourself in the window and ask for one more change; then export an MP4 you can send to family and watch it once on the Mac and once on the phone.
-zh_hash: ceb0ea9314
+zh_hash: 5bae91380d
 ---
 The first version has its order. This lesson turns it into a short film you can send out: transitions, a title card and an end card, captions and music, then an exported MP4. The caption text has to be spoken to the AI or typed for it — this version of FilmCraft can't transcribe audio by itself.
 
@@ -13,7 +13,7 @@ You'll need the project from the last lesson, `~/Film-Work/projects/spring-walk.
 
 ```text
 Please use MCP to open ~/Film-Work/projects/spring-walk.fcproj, show the timeline in the FilmCraft window, and tell me how long it is now and how many shots it has.
-If the MCP tools aren't there, start FilmCraft first with FILMCRAFT_CONTROL_TOKEN=$(cat ~/Film-Work/tools/mcp/token) and --control 9886, then wait for the window.
+If the MCP tools aren't there, quit the open FilmCraft first (⌘Q), then start it with FILMCRAFT_CONTROL_TOKEN=$(cat ~/Film-Work/tools/mcp/token) /Applications/FilmCraft.app/Contents/MacOS/FilmCraft --control 9886, and wait for the window.
 ```
 
 It should report the total length and the number of shots, and you should see last lesson's timeline in the window.

@@ -1,7 +1,7 @@
 ---
 title: Build a monthly budget with GridCraft
 summary: Install GridCraft's app and command-line tool the way the photo lesson installed PhotoCraft, have the AI build a four-item monthly budget from a blank workbook (budget, actual, difference formula, totals), read the numbers back with cat and eval and verify them with check, change one actual figure and watch the formulas update, then export a PDF and CSV and open the workbook in Excel or Numbers.
-zh_hash: 0d35ceacf9
+zh_hash: 270ad7e1b6
 ---
 
 The install routine from [Lesson 1 of the photo topic](01-install-and-first-photo.md) comes back here, this time for a spreadsheet tool. By the end you'll have a four-item monthly budget: budget, actual and difference for each item, with totals worked out by formulas. Change one actual figure and the difference and totals follow by themselves. Finish [Edit a photo with one sentence](02-one-sentence-edits.md) (photo Lesson 2) first.
@@ -53,7 +53,7 @@ Please change the actual spend on 买菜 (groceries) in output/budget-2026-12.xl
 Then run check on the new file and read A1:D7 back to me with cat.
 ```
 
-Expect the groceries difference to become −50, and the totals to become 2130 and −30; `check` should report 7 formulas checked, 7 matched, and `round trip: all equal`.
+Expect the groceries difference to become −50, and the budget total to stay 2100, the actual total to become 2130, and the difference total to become −30; `check` should report 7 formulas checked, 7 matched, and `round trip: all equal`.
 
 Here is what Harness actually runs (for reference; you don't type it):
 
@@ -73,7 +73,7 @@ Please export the revised workbook to output/ as a PDF (the current sheet only) 
 
 - Open the PDF in Preview: the Chinese text is complete and the table isn't cut off.
 - Open the CSV in Numbers: the four rows and the totals are all there.
-- Open `budget-2026-12-revised.xlsx` in Excel, Excel for the web or Numbers: the Chinese is fine, clicking D3 shows `=B3-C3` in the formula bar, and the totals read 2130 and −30.
+- Open `budget-2026-12-revised.xlsx` in Excel, Excel for the web or Numbers: the Chinese is fine, clicking D3 shows `=B3-C3` in the formula bar, and the totals read 2100 budget, 2130 actual and −30 difference.
 
 GridCraft's own notes say it was tried on Windows with 18 public synthetic fixtures plus 7 feature scenarios: 24 of the 25 saved files opened without a repair prompt, and there is no large real-world test set. So always open the finished workbook in real Excel once. `check` compares values, formulas, number formats, merged cells, tables and charts, but not fonts or fill colours, so don't expect the styling to survive perfectly. Only about 12% of the app's interface is in Simplified Chinese; this lesson doesn't rely on the interface.
 
@@ -94,7 +94,7 @@ GridCraft's own notes say it was tried on Windows with 18 public synthetic fixtu
 - [ ] `~/Sheet-Work/` contains `tools/`, `output/` and the four-rule `AGENTS.md`.
 - [ ] The hashes match and `tools/gridcraft --version` shows 0.20.0.
 - [ ] The budget has four items with totals of 2100 / 2060 / 40, and a negative difference means overspent.
-- [ ] After the change the totals are 2130 / −30, and `check` matches all 7 formulas with no round-trip difference.
+- [ ] After the change the totals are 2100 budget, 2130 actual and −30 difference, and `check` matches all 7 formulas with no round-trip difference.
 - [ ] The PDF and CSV exported, and I looked at them in Preview and Numbers; I opened the xlsx in Excel or Excel for the web and the Chinese, formulas and totals were all correct.
 
-Previous lesson: [Build a three-slide family presentation with DeckCraft](04-deckcraft-slides.md). The prerequisite is [Edit a photo with one sentence](02-one-sentence-edits.md) (photo Lesson 2), and the install routine is in [Install PhotoCraft and edit your first photo](01-install-and-first-photo.md). For reference: [GridCraft website](https://getartcraft.com/apps/gridcraft) · [Latest release](https://github.com/storytold/gridcraft/releases/latest) · [GitHub repository](https://github.com/storytold/gridcraft)
+Previous lesson: [Build a three-slide family presentation with DeckCraft](04-deckcraft-slides.md) · Next lesson: [Cut phone clips into a first version](06-filmcraft-first-cut.md). The prerequisite is [Edit a photo with one sentence](02-one-sentence-edits.md) (photo Lesson 2), and the install routine is in [Install PhotoCraft and edit your first photo](01-install-and-first-photo.md). For reference: [GridCraft website](https://getartcraft.com/apps/gridcraft) · [Latest release](https://github.com/storytold/gridcraft/releases/latest) · [GitHub repository](https://github.com/storytold/gridcraft)

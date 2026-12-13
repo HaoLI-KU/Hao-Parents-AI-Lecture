@@ -14,7 +14,7 @@ summary: 在初版上加转场、中文片头片尾、字幕和配乐，让音�
 
 ```text
 请用 MCP 打开 ~/Film-Work/projects/spring-walk.fcproj，在 FilmCraft 窗口里显示时间线，并告诉我现在一共多长、有几段画面。
-如果 MCP 工具不在，先用 FILMCRAFT_CONTROL_TOKEN=$(cat ~/Film-Work/tools/mcp/token) 启动 FilmCraft --control 9886，等窗口出现。
+如果 MCP 工具不在，先退出已经开着的 FilmCraft（⌘Q），再用 FILMCRAFT_CONTROL_TOKEN=$(cat ~/Film-Work/tools/mcp/token) /Applications/FilmCraft.app/Contents/MacOS/FilmCraft --control 9886 启动，等窗口出现。
 ```
 
 它应该报出总时长和片段数。窗口里能看到上一讲的时间线。

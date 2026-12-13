@@ -33,7 +33,7 @@
 </script>
 <script>window.courseStrings = {"menu_open": "打开导航菜单", "menu_close": "关闭导航菜单", "copy": "复制", "copied": "已复制", "copy_failed": "请手动选择", "status_draft": "草稿", "status_followup": "后续课", "topic": "专题", "lesson_n": "第 {n} 讲", "sections_found": "找到 {n} 个段落", "search_index_missing": "搜索索引没有加载，请刷新页面。", "search_type": "输入关键词开始搜索。", "search_none": "没有找到相关内容。"};</script>
 <link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="../../assets/style.css?v=cdf6681ec6">
+<link rel="stylesheet" href="../../assets/style.css?v=39902df865">
 </head>
 <body class="page-session route-both">
 <a class="skip-link" href="#main">跳到正文</a>
@@ -88,7 +88,7 @@
 <div class="prompt"><div class="prompt-head"><span class="prompt-label">提示词</span><button class="prompt-copy" type="button" aria-label="复制提示词">复制</button></div><pre><code class="language-text">请把 output/家庭预算-2026-12.xlsx 里买菜的实际支出 1180 改成 1250，另存为 output/家庭预算-2026-12-改后.xlsx，不要覆盖原文件。
 再用 check 检查新文件，用 cat 把 A1:D7 念给我。
 </code></pre></div>
-<p>预期：买菜差额 −50，合计 2130 / −30；<code>check</code> 报 7 个公式全部匹配、<code>round trip: all equal</code>。</p>
+<p>预期：买菜差额 −50，预算合计 2100、实际合计 2130、差额合计 −30；<code>check</code> 报 7 个公式全部匹配、<code>round trip: all equal</code>。</p>
 <p>Harness 实际运行的命令（备查，不需要你输入）：</p>
 <pre><code class="language-sh">~/Sheet-Work/tools/gridcraft run --in output/家庭预算-2026-12.xlsx --cmd 'cell.set={&quot;cell&quot;:&quot;C3&quot;,&quot;input&quot;:1250}' --out output/家庭预算-2026-12-改后.xlsx --print A1:D7
 ~/Sheet-Work/tools/gridcraft check output/家庭预算-2026-12-改后.xlsx
@@ -100,7 +100,7 @@
 </code></pre></div>
 <ul>
 <li>PDF 用「预览」看中文完整、表格没被裁掉；CSV 用 Numbers 打开，四行数字和合计都对；</li>
-<li><code>家庭预算-2026-12-改后.xlsx</code> 用 Excel、网页版 Excel 或 Numbers 打开：中文正常，点 D3 公式栏是 <code>=B3-C3</code>，合计 2130 / −30。</li>
+<li><code>家庭预算-2026-12-改后.xlsx</code> 用 Excel、网页版 Excel 或 Numbers 打开：中文正常，点 D3 公式栏是 <code>=B3-C3</code>，预算合计 2100、实际 2130、差额 −30。</li>
 </ul>
 <p>GridCraft 官方在 Windows 上用 18 个公开合成样例加 7 个功能场景试过：保存出的 25 个文件里 24 个能直接打开、没有修复提示，但没有大规模真实语料，所以成品一定要在真正的 Excel 里打开一次。<code>check</code> 比对值、公式、数字格式、合并、表和图表，不比对字体和填充色，别期待样式完全保真。App 界面只有约 12% 是简体中文，本讲不靠界面操作。</p>
 <h2 id="step-6">6. GridCraft 出问题时先查这几件事</h2>
@@ -147,10 +147,10 @@
 <li class="task"><span class="task-box" aria-hidden="true"></span><span class="task-text"><code>~/Sheet-Work/</code> 里有 <code>tools/</code>、<code>output/</code> 和四条的 <code>AGENTS.md</code>。</span></li>
 <li class="task"><span class="task-box" aria-hidden="true"></span><span class="task-text">哈希一致，<code>tools/gridcraft --version</code> 显示 0.20.0。</span></li>
 <li class="task"><span class="task-box" aria-hidden="true"></span><span class="task-text">预算 4 项，合计 2100 / 2060 / 40，差额负数表示超支。</span></li>
-<li class="task"><span class="task-box" aria-hidden="true"></span><span class="task-text">改后合计 2130 / −30，<code>check</code> 7 个公式全匹配、往返无差异。</span></li>
+<li class="task"><span class="task-box" aria-hidden="true"></span><span class="task-text">改后预算合计 2100、实际 2130、差额 −30，<code>check</code> 7 个公式全匹配、往返无差异。</span></li>
 <li class="task"><span class="task-box" aria-hidden="true"></span><span class="task-text">PDF、CSV 导出成功，在「预览」和 Numbers 里看过；用 Excel 或网页版 Excel 打开过 xlsx，中文、公式、合计都对。</span></li>
 </ul>
-<p>上一讲：<a href="../../topics/artcraft/04-deckcraft-slides.html">用 DeckCraft 做三页家庭小演示</a>。前置是<a href="../../topics/artcraft/02-one-sentence-edits.html">一句话改照片</a>（修照片 02）；安装套路见<a href="../../topics/artcraft/01-install-and-first-photo.html">装好 PhotoCraft</a>。备查：<a href="https://getartcraft.com/apps/gridcraft" target="_blank" rel="noopener">GridCraft 官网</a> · <a href="https://github.com/storytold/gridcraft/releases/latest" target="_blank" rel="noopener">最新版本</a> · <a href="https://github.com/storytold/gridcraft" target="_blank" rel="noopener">GitHub 仓库</a></p></div>
+<p>上一讲：<a href="../../topics/artcraft/04-deckcraft-slides.html">用 DeckCraft 做三页家庭小演示</a> · 下一讲：<a href="../../topics/artcraft/06-filmcraft-first-cut.html">把手机视频剪成初版</a>。前置是<a href="../../topics/artcraft/02-one-sentence-edits.html">一句话改照片</a>（修照片 02）；安装套路见<a href="../../topics/artcraft/01-install-and-first-photo.html">装好 PhotoCraft</a>。备查：<a href="https://getartcraft.com/apps/gridcraft" target="_blank" rel="noopener">GridCraft 官网</a> · <a href="https://github.com/storytold/gridcraft/releases/latest" target="_blank" rel="noopener">最新版本</a> · <a href="https://github.com/storytold/gridcraft" target="_blank" rel="noopener">GitHub 仓库</a></p></div>
 </div>
 <nav class="lesson-pager" aria-label="讲次导航">
 <a class="pager-link" href="04-deckcraft-slides.html"><span class="pager-label">上一讲</span><span class="pager-title">第 4 讲 · 用 DeckCraft 做三页家庭小演示</span></a>
@@ -163,6 +163,6 @@
 <nav class="footer-nav" aria-label="页脚导航"><a href="../../index.html">首页</a><a href="../../topics/index.html">专题</a><a href="../../dad/index.html">爸爸</a><a href="../../mom/index.html">妈妈</a><a href="../../gallery/index.html">拾趣</a><a href="../../search.html">搜索</a><a href="https://haoli-ku.github.io/Hao-Parents-AI-Lecture/topics/artcraft/05-gridcraft-budget.html" target="_blank" rel="noopener">在浏览器打开</a></nav>
 <p class="footer-copy" lang="zh-CN">© 2026 Hao Li · <a href="mailto:hli@sdu.dk">hli@sdu.dk</a> · 内容 <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a> · 代码 <a href="https://github.com/HaoLI-KU/Hao-Parents-AI-Lecture/blob/main/LICENSE" target="_blank" rel="noopener">MIT</a></p>
 </div></footer>
-<script defer src="../../assets/ui.js?v=cdf6681ec6"></script>
+<script defer src="../../assets/ui.js?v=39902df865"></script>
 </body>
 </html>

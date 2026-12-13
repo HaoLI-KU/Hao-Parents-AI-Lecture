@@ -1,7 +1,7 @@
 ---
 title: Cut phone clips into a first version
 summary: Copy a few phone clips into the workspace, have the AI pull frames and look at them, and suggest three storylines from your one-sentence theme. You pick one, the AI cuts a 60–90 second first version in the open FilmCraft window, and you watch the timeline and point out what needs changing.
-zh_hash: 9f8290e8a9
+zh_hash: 26837c7929
 ---
 This lesson starts on video. The AI can **see** the picture: it pulls a few frames from each clip and looks at them, then suggests storylines from your one-sentence theme. It **can't hear** the sound — this version of FilmCraft can't transcribe audio — so the words for the narration and the captions have to come from you, spoken or typed.
 
@@ -15,13 +15,15 @@ What you need:
 Start a new Harness conversation and send this:
 
 ```text
-Please create a video workspace ~/Film-Work/ in my home folder, with four folders inside it: tools, clips, projects and output. Then create an mcp folder inside tools.
-Only create folders; don't touch any other files. When you're done, list what's in ~/Film-Work/.
+Please create a video workspace ~/Film-Work/ in my home folder, with five folders inside it: tools, clips, projects, output and frames. Then create an mcp folder inside tools.
+Also write ~/Film-Work/AGENTS.md with just these rules: clips/ is read-only, never overwrite or move anything there; frames/ only holds frames pulled for looking at the footage; finished files go only in output/; never overwrite an old file, save under a new name; upload nothing; when done, report the paths and open the result in FilmCraft.
+Only create these folders and this one file. When you're done, list what's in ~/Film-Work/ and read AGENTS.md back to me.
 ```
 
 | Folder | What goes in it |
 |---|---|
 | `clips/` | The original clips to cut, **read-only**: never moved or overwritten |
+| `frames/` | PNG frames pulled out to look at the footage; never used in the film |
 | `projects/` | FilmCraft project files (`.fcproj`) |
 | `output/` | The exported MP4 |
 | `tools/` | FilmCraft's command-line tool and the MCP configuration |
@@ -55,7 +57,8 @@ Download the course configuration: [filmcraft-mcp.zip](../../../assets/topics/ar
 ```text
 Please connect FilmCraft to Harness's MCP client, using the live window (bridge mode):
 1. Unzip filmcraft-mcp.zip from Downloads and copy it to ~/Film-Work/tools/mcp/, without changing its contents.
-2. Generate the control token first: python3 -c 'import secrets;print(secrets.token_hex(32))' > ~/Film-Work/tools/mcp/token
+2. If FilmCraft is already open, quit it first (⌘Q).
+   Generate the control token: python3 -c 'import secrets;print(secrets.token_hex(32))' > ~/Film-Work/tools/mcp/token
    Then start FilmCraft with it:
    FILMCRAFT_CONTROL_TOKEN=$(cat ~/Film-Work/tools/mcp/token) /Applications/FilmCraft.app/Contents/MacOS/FilmCraft --control 9886 &
    Wait until the window appears.
@@ -68,10 +71,12 @@ Check: the tool list includes `mcp__filmcraft__doc_inspect`, `mcp__filmcraft__co
 ### 4. Let the AI look at the footage first
 
 ```text
-Please read only for now, and change nothing: use MCP to read the duration, size and frame rate of every clip in ~/Film-Work/clips/. Pull 3 frames from each clip, look at what's in them, and describe each clip to me in one or two sentences.
-Then suggest three storylines from this sentence of mine. For each one, write: which shot it opens on, how the middle runs, which shot it ends on, and roughly how many seconds it lasts:
+Please only look, and don't change the footage, in three steps:
+1. Create a temporary project just for looking at the footage, ~/Film-Work/projects/look.fcproj, and import each video from clips/. Get each item's id, duration, size and frame rate. Importing only adds references; the original files stay untouched.
+2. Use file.exportFrame (target "source", item = the media item id, time = about 1 second, the middle, and near the end of the clip) to export three PNGs per clip into frames/. Look at each one and describe what is in each clip in one or two sentences.
+3. Suggest three storylines from this sentence of mine. For each one, write: which shot it opens on, how the middle runs, which shot it ends on, and roughly how many seconds it lasts:
 "Last winter we walked around Shanghai. Keep it quiet, and let the ending feel warm."
-Don't create a project yet; wait for me to choose.
+The temporary project doesn't need saving; don't create the real project yet; wait for me to choose a storyline.
 ```
 
 It should report what each clip actually is, and give you three different storylines. Read them, then choose one, or change a line or two, for example "The second one, but open on the shot out of the window."
@@ -122,6 +127,6 @@ It changes the same project over MCP; you watch the timeline change, and when yo
 - [ ] I pointed out one thing to change, and it changed it in the window and exported again.
 - [ ] The original clips haven't been overwritten.
 
-Next lesson: [Polish the film and export it](07-filmcraft-finish.md).
+Previous lesson: [Build a household budget with GridCraft](05-gridcraft-budget.md) · Next lesson: [Polish the film and export it](07-filmcraft-finish.md).
 
 For reference: [FilmCraft website](https://getartcraft.com/apps/filmcraft) · [Latest release](https://github.com/storytold/filmcraft/releases/latest) · [FilmCraft MCP notes](https://github.com/storytold/filmcraft/blob/main/docs/agents.md)

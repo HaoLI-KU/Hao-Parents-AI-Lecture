@@ -1,9 +1,9 @@
 ---
 title: Install PhotoCraft and edit your first photo
 summary: Have Harness download, check and install both the PhotoCraft app and its command-line tool in one go, put the photo workspace rules in place, then brighten a dark practice photo with one sentence and compare before and after in Preview.
-zh_hash: f9428ba791
+zh_hash: 536dc9c140
 ---
-This lesson does two things: Harness installs the photo tool, and you brighten your first photo with one sentence. This is the only lesson where anything gets installed, so it's best to have a family member next to you. After this, editing photos is just talking to Harness.
+This lesson does two things: Harness installs the photo tool, and you brighten your first photo with one sentence. This lesson installs the shared foundation for the Craft family: how to install an app and its command-line tool, how to put the workspace rules in place, and how to get the AI to change files. The other tools use the same routine, so it helps to have a family member nearby. After this, editing photos is just talking to Harness.
 
 A few names first:
 

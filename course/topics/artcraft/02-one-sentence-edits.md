@@ -37,9 +37,9 @@ summary: 先像上一讲那样用命令行改一张照片；再把 PhotoCraft �
 ```text
 请把 PhotoCraft 接到 Harness 的 MCP 客户端，用实时窗口（桥接）：
 1. 把「下载」里的 photocraft-mcp.zip 解压，得到 photocraft-mcp 文件夹，复制到 ~/Photo-Work/tools/mcp/；只复制这些配置文件，不改内容。
-2. 启动 PhotoCraft 的桥接：
-   open -a PhotoCraft --args --control 7878 --control-token-file ~/Photo-Work/tools/mcp/token --automation-read-root ~/Photo-Work --automation-write-root ~/Photo-Work
-   等 ~/Photo-Work/tools/mcp/token 出现。
+2. 如果 PhotoCraft 已经开着，先退出它（⌘Q）。然后从 App 里的程序启动桥接：
+   /Applications/PhotoCraft.app/Contents/MacOS/PhotoCraft --control 7878 --control-token-file ~/Photo-Work/tools/mcp/token --automation-read-root ~/Photo-Work --automation-write-root ~/Photo-Work &
+   等 PhotoCraft 窗口出现、~/Photo-Work/tools/mcp/token 出现。
 3. 用你的插件管理器安装 ~/Photo-Work/tools/mcp/photocraft-mcp，直到工具列表里出现 mcp__photocraft__ 开头的工具。
 4. 不要改别的设置；任何一步失败就停下，把屏幕上的原文告诉我，不要假装成功。
 ```
@@ -58,7 +58,8 @@ summary: 先像上一讲那样用命令行改一张照片；再把 PhotoCraft �
 
 ```text
 请用 MCP 在当前开着的 PhotoCraft 窗口里改 originals/practice-living-room.jpg：
-先打开它，然后把亮度加 25，颜色自然一点；我要看着窗口变。
+先打开它，把它裁成正方形（沙发要完整），本来就比 1600 小，所以不要放大；
+然后把亮度加 25，颜色自然一点；我要看着窗口变。
 做完把窗口截图给我看，先不要保存。
 ```
 

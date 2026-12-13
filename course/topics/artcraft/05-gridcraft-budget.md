@@ -52,7 +52,7 @@ summary: 照修照片专题第 1 讲的安装套路装好 GridCraft 的 App 和�
 再用 check 检查新文件，用 cat 把 A1:D7 念给我。
 ```
 
-预期：买菜差额 −50，合计 2130 / −30；`check` 报 7 个公式全部匹配、`round trip: all equal`。
+预期：买菜差额 −50，预算合计 2100、实际合计 2130、差额合计 −30；`check` 报 7 个公式全部匹配、`round trip: all equal`。
 
 Harness 实际运行的命令（备查，不需要你输入）：
 
@@ -71,7 +71,7 @@ Harness 实际运行的命令（备查，不需要你输入）：
 ```
 
 - PDF 用「预览」看中文完整、表格没被裁掉；CSV 用 Numbers 打开，四行数字和合计都对；
-- `家庭预算-2026-12-改后.xlsx` 用 Excel、网页版 Excel 或 Numbers 打开：中文正常，点 D3 公式栏是 `=B3-C3`，合计 2130 / −30。
+- `家庭预算-2026-12-改后.xlsx` 用 Excel、网页版 Excel 或 Numbers 打开：中文正常，点 D3 公式栏是 `=B3-C3`，预算合计 2100、实际 2130、差额 −30。
 
 GridCraft 官方在 Windows 上用 18 个公开合成样例加 7 个功能场景试过：保存出的 25 个文件里 24 个能直接打开、没有修复提示，但没有大规模真实语料，所以成品一定要在真正的 Excel 里打开一次。`check` 比对值、公式、数字格式、合并、表和图表，不比对字体和填充色，别期待样式完全保真。App 界面只有约 12% 是简体中文，本讲不靠界面操作。
 
@@ -92,7 +92,7 @@ GridCraft 官方在 Windows 上用 18 个公开合成样例加 7 个功能场景
 - [ ] `~/Sheet-Work/` 里有 `tools/`、`output/` 和四条的 `AGENTS.md`。
 - [ ] 哈希一致，`tools/gridcraft --version` 显示 0.20.0。
 - [ ] 预算 4 项，合计 2100 / 2060 / 40，差额负数表示超支。
-- [ ] 改后合计 2130 / −30，`check` 7 个公式全匹配、往返无差异。
+- [ ] 改后预算合计 2100、实际 2130、差额 −30，`check` 7 个公式全匹配、往返无差异。
 - [ ] PDF、CSV 导出成功，在「预览」和 Numbers 里看过；用 Excel 或网页版 Excel 打开过 xlsx，中文、公式、合计都对。
 
-上一讲：[用 DeckCraft 做三页家庭小演示](04-deckcraft-slides.md)。前置是[一句话改照片](02-one-sentence-edits.md)（修照片 02）；安装套路见[装好 PhotoCraft](01-install-and-first-photo.md)。备查：[GridCraft 官网](https://getartcraft.com/apps/gridcraft) · [最新版本](https://github.com/storytold/gridcraft/releases/latest) · [GitHub 仓库](https://github.com/storytold/gridcraft)
+上一讲：[用 DeckCraft 做三页家庭小演示](04-deckcraft-slides.md) · 下一讲：[把手机视频剪成初版](06-filmcraft-first-cut.md)。前置是[一句话改照片](02-one-sentence-edits.md)（修照片 02）；安装套路见[装好 PhotoCraft](01-install-and-first-photo.md)。备查：[GridCraft 官网](https://getartcraft.com/apps/gridcraft) · [最新版本](https://github.com/storytold/gridcraft/releases/latest) · [GitHub 仓库](https://github.com/storytold/gridcraft)

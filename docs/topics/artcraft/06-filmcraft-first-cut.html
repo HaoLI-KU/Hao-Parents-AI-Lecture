@@ -33,7 +33,7 @@
 </script>
 <script>window.courseStrings = {"menu_open": "打开导航菜单", "menu_close": "关闭导航菜单", "copy": "复制", "copied": "已复制", "copy_failed": "请手动选择", "status_draft": "草稿", "status_followup": "后续课", "topic": "专题", "lesson_n": "第 {n} 讲", "sections_found": "找到 {n} 个段落", "search_index_missing": "搜索索引没有加载，请刷新页面。", "search_type": "输入关键词开始搜索。", "search_none": "没有找到相关内容。"};</script>
 <link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="../../assets/style.css?v=cdf6681ec6">
+<link rel="stylesheet" href="../../assets/style.css?v=39902df865">
 </head>
 <body class="page-session route-mom">
 <a class="skip-link" href="#main">跳到正文</a>
@@ -67,8 +67,9 @@
 </ul>
 <h2 id="step-1">1. 建视频工作区</h2>
 <p>新开一个 Harness 会话，发：</p>
-<div class="prompt"><div class="prompt-head"><span class="prompt-label">提示词</span><button class="prompt-copy" type="button" aria-label="复制提示词">复制</button></div><pre><code class="language-text">请在我的个人文件夹里建一个视频工作区 ~/Film-Work/，里面建 tools、clips、projects、output 四个文件夹，再在 tools 里建 mcp 文件夹。
-只建文件夹，不要动其他文件。做完列出 ~/Film-Work/ 里有什么。
+<div class="prompt"><div class="prompt-head"><span class="prompt-label">提示词</span><button class="prompt-copy" type="button" aria-label="复制提示词">复制</button></div><pre><code class="language-text">请在我的个人文件夹里建一个视频工作区 ~/Film-Work/，里面建 tools、clips、projects、output、frames 五个文件夹，再在 tools 里建 mcp 文件夹。
+再写 ~/Film-Work/AGENTS.md，只写这几条：clips/ 只读，永远不覆盖、不移动；frames/ 只放看素材用的帧；成品只放 output/；不覆盖旧文件，另存新名；不上传；做完报告路径并在 FilmCraft 里打开。
+只建这些文件夹和这一个文件。做完列出 ~/Film-Work/ 里有什么，并把 AGENTS.md 念一遍。
 </code></pre></div>
 <div class="table-wrap"><table>
 <thead>
@@ -81,6 +82,10 @@
 <tr>
 <td><code>clips/</code></td>
 <td>要剪的原始视频，<strong>只读</strong>，不移动、不覆盖</td>
+</tr>
+<tr>
+<td><code>frames/</code></td>
+<td>抽出来看素材的 PNG，不放进成片</td>
 </tr>
 <tr>
 <td><code>projects/</code></td>
@@ -116,7 +121,8 @@
 <p>下载课程配置：<a href="../../assets/topics/artcraft/examples/filmcraft-mcp.zip" download>filmcraft-mcp.zip</a>。然后在 Harness 里说：</p>
 <div class="prompt"><div class="prompt-head"><span class="prompt-label">提示词</span><button class="prompt-copy" type="button" aria-label="复制提示词">复制</button></div><pre><code class="language-text">请把 FilmCraft 接到 Harness 的 MCP 客户端，用实时窗口（桥接）：
 1. 把「下载」里的 filmcraft-mcp.zip 解压，复制到 ~/Film-Work/tools/mcp/，不改内容。
-2. 先生成控制 token：python3 -c 'import secrets;print(secrets.token_hex(32))' &gt; ~/Film-Work/tools/mcp/token
+2. 如果 FilmCraft 已经开着，先退出它（⌘Q）。
+   先生成控制 token：python3 -c 'import secrets;print(secrets.token_hex(32))' &gt; ~/Film-Work/tools/mcp/token
    再用它启动 FilmCraft：
    FILMCRAFT_CONTROL_TOKEN=$(cat ~/Film-Work/tools/mcp/token) /Applications/FilmCraft.app/Contents/MacOS/FilmCraft --control 9886 &amp;
    等窗口出现。
@@ -125,10 +131,12 @@
 </code></pre></div>
 <p>核对：工具列表里有 <code>mcp__filmcraft__doc_inspect</code>、<code>mcp__filmcraft__command_run</code>、<code>mcp__filmcraft__ui_screenshot</code>；FilmCraft 窗口开着。</p>
 <h2 id="step-4">4. 让 AI 先看懂素材</h2>
-<div class="prompt"><div class="prompt-head"><span class="prompt-label">提示词</span><button class="prompt-copy" type="button" aria-label="复制提示词">复制</button></div><pre><code class="language-text">请先只看不改：用 MCP 读取 ~/Film-Work/clips/ 里每段视频的时长、尺寸和帧率；每段抽 3 帧看看画面里有什么，用一两句话分别告诉我。
-然后按我这句话提三条故事线，每条写：开头用什么画面、中间怎么走、结尾停在哪个画面、大约多少秒：
+<div class="prompt"><div class="prompt-head"><span class="prompt-label">提示词</span><button class="prompt-copy" type="button" aria-label="复制提示词">复制</button></div><pre><code class="language-text">请先只看不改，分三步：
+1. 新建一个只看素材的临时工程 ~/Film-Work/projects/look.fcproj，把 clips/ 里每段视频导入，拿到每段的 item id；读取时长、尺寸和帧率。导入只添加引用，原文件不动。
+2. 用 file.exportFrame（target 用 &quot;source&quot;，item 用素材 id，time 取片段内的大约 1 秒、中间、接近结尾）把每段导出 3 张 PNG 到 frames/；逐张看一眼，用一两句话分别说每段画面里有什么。
+3. 按我这句话提三条故事线，每条写：开头用什么画面、中间怎么走、结尾停在哪个画面、大约多少秒：
 「去年冬天在上海散步，安静一点，结尾温暖。」
-先不要建工程，等我选。
+临时工程看完不用保存；先不要建正式工程，等我选故事线。
 </code></pre></div>
 <p>它应该报出每段素材的实际情况，并给出三条不同的故事线。你看完选一条，或者改两句，例如「第二条，但开头用窗外的镜头」。</p>
 <h2 id="step-5">5. 剪出初版</h2>
@@ -194,7 +202,7 @@
 <li class="task"><span class="task-box" aria-hidden="true"></span><span class="task-text">我指出了一处要改的地方，它在窗口里改完并重新导出。</span></li>
 <li class="task"><span class="task-box" aria-hidden="true"></span><span class="task-text">原视频没有被覆盖。</span></li>
 </ul>
-<p>下一讲：<a href="../../topics/artcraft/07-filmcraft-finish.html">精修短片并导出</a>。</p>
+<p>上一讲：<a href="../../topics/artcraft/05-gridcraft-budget.html">用 GridCraft 做一份家庭月度预算</a> · 下一讲：<a href="../../topics/artcraft/07-filmcraft-finish.html">精修短片并导出</a>。</p>
 <p>备查：<a href="https://getartcraft.com/apps/filmcraft" target="_blank" rel="noopener">FilmCraft 官网</a> · <a href="https://github.com/storytold/filmcraft/releases/latest" target="_blank" rel="noopener">最新版本</a> · <a href="https://github.com/storytold/filmcraft/blob/main/docs/agents.md" target="_blank" rel="noopener">FilmCraft MCP 说明</a></p></div>
 </div>
 <nav class="lesson-pager" aria-label="讲次导航">
@@ -208,6 +216,6 @@
 <nav class="footer-nav" aria-label="页脚导航"><a href="../../index.html">首页</a><a href="../../topics/index.html">专题</a><a href="../../dad/index.html">爸爸</a><a href="../../mom/index.html">妈妈</a><a href="../../gallery/index.html">拾趣</a><a href="../../search.html">搜索</a><a href="https://haoli-ku.github.io/Hao-Parents-AI-Lecture/topics/artcraft/06-filmcraft-first-cut.html" target="_blank" rel="noopener">在浏览器打开</a></nav>
 <p class="footer-copy" lang="zh-CN">© 2026 Hao Li · <a href="mailto:hli@sdu.dk">hli@sdu.dk</a> · 内容 <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a> · 代码 <a href="https://github.com/HaoLI-KU/Hao-Parents-AI-Lecture/blob/main/LICENSE" target="_blank" rel="noopener">MIT</a></p>
 </div></footer>
-<script defer src="../../assets/ui.js?v=cdf6681ec6"></script>
+<script defer src="../../assets/ui.js?v=39902df865"></script>
 </body>
 </html>

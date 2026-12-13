@@ -31,7 +31,7 @@
 | [版本管理与协作](course/topics/version-control/topic.md) | 用 GitHub 管好文件和改动（按需） | 1 | 共同 |
 | [把一次出门安排明白](course/topics/trip-planning/topic.md) | 用行程规划插件做一日行程（用 AI，按需） | 3 | 共同 |
 
-学习路径：爸爸主路径 14 讲（AI 4 + LaTeX 6 + 图纸 4），妈妈主路径 15 讲（Mac 4 + AI 4 + 修图和剪片 7）；算上生图 2 讲、版本管理 1 讲和行程规划 3 讲三个按需专题，两条路径分别显示 20 讲和 21 讲，按需专题两边都可以随时插入。
+学习路径：爸爸主路径 14 讲（AI 4 + LaTeX 6 + 图纸 4），妈妈主路径 15 讲（Mac 4 + AI 4 + 修图、文档和剪片 7）；算上生图 2 讲、版本管理 1 讲和行程规划 3 讲三个按需专题，两条路径分别显示 20 讲和 21 讲，按需专题两边都可以随时插入。
 
 逐讲的顺序、前置、学完能做到、产出验收和覆盖点见[课程地图](course/curriculum.md)。可以从[第一个专题](course/topics/mac/topic.md)或[专题总览](https://haoli-ku.github.io/Hao-Parents-AI-Lecture/topics/)开始。
 

@@ -37,7 +37,7 @@ skills: sync-indexes, write-lesson, write-ai-prompt, verify-links, prepare-image
 
 - 新专题出现在首页、专题总览、相关学习路径和搜索筛选里，中英文都有。
 - `make check` 0 错误；README 计数正确。
-- 新工具的专题：维护者已在学员用的 AI 工具（Harness）里走过第 1 讲；还没走时，在 `course/curriculum.md` 的「待安排」写明哪几讲未在 Harness 实测。
+- 新工具的专题：维护者或在 Harness 里运行的代理已在学员用的 AI 工具（Harness）里走过第 1 讲；还没走时，在 `course/curriculum.md` 的「待安排」写明哪几讲未在 Harness 实测。只有本人能做的步骤（产品只认本人点击的开关、批准改 Harness 配置）留给维护者。
 
 ## 变体
 

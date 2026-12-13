@@ -1,7 +1,7 @@
 ---
 title: Edit a photo with one sentence, and watch it happen in the app
 summary: First edit a photo with the command line, as in the last lesson; then connect PhotoCraft to Harness over MCP and do the same job in the open app window, watching it change and asking for one more fix; finally say how the two ways differ.
-zh_hash: 52d61d91d6
+zh_hash: ad86e0926e
 ---
 Last lesson you brightened a photo from the command line. This lesson does the same job two ways: first you say nothing and wait for the result; then you let the AI change the photo in the PhotoCraft window that's open, so you watch it change bit by bit and can ask it to stop or change something at any point.
 
@@ -36,9 +36,9 @@ First download the course configuration file: [photocraft-mcp.zip](../../../asse
 ```text
 Please connect PhotoCraft to Harness's MCP client, using the live window (bridge mode):
 1. Unzip photocraft-mcp.zip from Downloads to get a photocraft-mcp folder, and copy it to ~/Photo-Work/tools/mcp/. Copy only these configuration files; don't change their contents.
-2. Start PhotoCraft's bridge:
-   open -a PhotoCraft --args --control 7878 --control-token-file ~/Photo-Work/tools/mcp/token --automation-read-root ~/Photo-Work --automation-write-root ~/Photo-Work
-   Wait until ~/Photo-Work/tools/mcp/token appears.
+2. If PhotoCraft is already open, quit it first (⌘Q). Then start the bridge from the app's own executable:
+   /Applications/PhotoCraft.app/Contents/MacOS/PhotoCraft --control 7878 --control-token-file ~/Photo-Work/tools/mcp/token --automation-read-root ~/Photo-Work --automation-write-root ~/Photo-Work &
+   Wait until the PhotoCraft window and ~/Photo-Work/tools/mcp/token appear.
 3. Use your plugin manager to install ~/Photo-Work/tools/mcp/photocraft-mcp, until tools starting with mcp__photocraft__ appear in the tool list.
 4. Don't change any other settings. If any step fails, stop and tell me exactly what's on screen; don't pretend it worked.
 ```
@@ -57,7 +57,8 @@ In the same conversation, send:
 
 ```text
 Please use MCP to edit originals/practice-living-room.jpg in the PhotoCraft window that's open now:
-open it first, then raise the brightness by 25 and make the colours a little more natural; I want to watch the window change.
+open it first, crop it to a square (keeping the whole sofa in), and don't enlarge it because it's already smaller than 1600;
+then raise the brightness by 25 and make the colours a little more natural; I want to watch the window change.
 When you're done, show me a screenshot of the window, but don't save yet.
 ```
 

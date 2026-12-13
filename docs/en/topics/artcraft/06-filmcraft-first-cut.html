@@ -33,7 +33,7 @@
 </script>
 <script>window.courseStrings = {"menu_open": "Open navigation menu", "menu_close": "Close navigation menu", "copy": "Copy", "copied": "Copied", "copy_failed": "Please select it manually", "status_draft": "Draft", "status_followup": "Follow-up", "topic": "Topic", "lesson_n": "Lesson {n}", "sections_found": "Found {n} section|Found {n} sections", "search_index_missing": "The search index didn't load. Please refresh the page.", "search_type": "Type a keyword to start searching.", "search_none": "Nothing found."};</script>
 <link rel="icon" href="../../../assets/favicon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="../../../assets/style.css?v=cdf6681ec6">
+<link rel="stylesheet" href="../../../assets/style.css?v=39902df865">
 </head>
 <body class="page-session route-mom">
 <a class="skip-link" href="#main">Skip to content</a>
@@ -67,8 +67,9 @@
 </ul>
 <h2 id="step-1">1. Create the video workspace</h2>
 <p>Start a new Harness conversation and send this:</p>
-<div class="prompt"><div class="prompt-head"><span class="prompt-label">Prompt</span><button class="prompt-copy" type="button" aria-label="Copy prompt">Copy</button></div><pre><code class="language-text">Please create a video workspace ~/Film-Work/ in my home folder, with four folders inside it: tools, clips, projects and output. Then create an mcp folder inside tools.
-Only create folders; don't touch any other files. When you're done, list what's in ~/Film-Work/.
+<div class="prompt"><div class="prompt-head"><span class="prompt-label">Prompt</span><button class="prompt-copy" type="button" aria-label="Copy prompt">Copy</button></div><pre><code class="language-text">Please create a video workspace ~/Film-Work/ in my home folder, with five folders inside it: tools, clips, projects, output and frames. Then create an mcp folder inside tools.
+Also write ~/Film-Work/AGENTS.md with just these rules: clips/ is read-only, never overwrite or move anything there; frames/ only holds frames pulled for looking at the footage; finished files go only in output/; never overwrite an old file, save under a new name; upload nothing; when done, report the paths and open the result in FilmCraft.
+Only create these folders and this one file. When you're done, list what's in ~/Film-Work/ and read AGENTS.md back to me.
 </code></pre></div>
 <div class="table-wrap"><table>
 <thead>
@@ -81,6 +82,10 @@ Only create folders; don't touch any other files. When you're done, list what's 
 <tr>
 <td><code>clips/</code></td>
 <td>The original clips to cut, <strong>read-only</strong>: never moved or overwritten</td>
+</tr>
+<tr>
+<td><code>frames/</code></td>
+<td>PNG frames pulled out to look at the footage; never used in the film</td>
 </tr>
 <tr>
 <td><code>projects/</code></td>
@@ -116,7 +121,8 @@ When you're done, tell me the version numbers, whether both hash lines match, an
 <p>Download the course configuration: <a href="../../../assets/topics/artcraft/examples/filmcraft-mcp.zip" download>filmcraft-mcp.zip</a>. Then, in Harness, say:</p>
 <div class="prompt"><div class="prompt-head"><span class="prompt-label">Prompt</span><button class="prompt-copy" type="button" aria-label="Copy prompt">Copy</button></div><pre><code class="language-text">Please connect FilmCraft to Harness's MCP client, using the live window (bridge mode):
 1. Unzip filmcraft-mcp.zip from Downloads and copy it to ~/Film-Work/tools/mcp/, without changing its contents.
-2. Generate the control token first: python3 -c 'import secrets;print(secrets.token_hex(32))' &gt; ~/Film-Work/tools/mcp/token
+2. If FilmCraft is already open, quit it first (⌘Q).
+   Generate the control token: python3 -c 'import secrets;print(secrets.token_hex(32))' &gt; ~/Film-Work/tools/mcp/token
    Then start FilmCraft with it:
    FILMCRAFT_CONTROL_TOKEN=$(cat ~/Film-Work/tools/mcp/token) /Applications/FilmCraft.app/Contents/MacOS/FilmCraft --control 9886 &amp;
    Wait until the window appears.
@@ -125,10 +131,12 @@ When you're done, tell me the version numbers, whether both hash lines match, an
 </code></pre></div>
 <p>Check: the tool list includes <code>mcp__filmcraft__doc_inspect</code>, <code>mcp__filmcraft__command_run</code> and <code>mcp__filmcraft__ui_screenshot</code>, and the FilmCraft window is open.</p>
 <h2 id="step-4">4. Let the AI look at the footage first</h2>
-<div class="prompt"><div class="prompt-head"><span class="prompt-label">Prompt</span><button class="prompt-copy" type="button" aria-label="Copy prompt">Copy</button></div><pre><code class="language-text">Please read only for now, and change nothing: use MCP to read the duration, size and frame rate of every clip in ~/Film-Work/clips/. Pull 3 frames from each clip, look at what's in them, and describe each clip to me in one or two sentences.
-Then suggest three storylines from this sentence of mine. For each one, write: which shot it opens on, how the middle runs, which shot it ends on, and roughly how many seconds it lasts:
+<div class="prompt"><div class="prompt-head"><span class="prompt-label">Prompt</span><button class="prompt-copy" type="button" aria-label="Copy prompt">Copy</button></div><pre><code class="language-text">Please only look, and don't change the footage, in three steps:
+1. Create a temporary project just for looking at the footage, ~/Film-Work/projects/look.fcproj, and import each video from clips/. Get each item's id, duration, size and frame rate. Importing only adds references; the original files stay untouched.
+2. Use file.exportFrame (target &quot;source&quot;, item = the media item id, time = about 1 second, the middle, and near the end of the clip) to export three PNGs per clip into frames/. Look at each one and describe what is in each clip in one or two sentences.
+3. Suggest three storylines from this sentence of mine. For each one, write: which shot it opens on, how the middle runs, which shot it ends on, and roughly how many seconds it lasts:
 &quot;Last winter we walked around Shanghai. Keep it quiet, and let the ending feel warm.&quot;
-Don't create a project yet; wait for me to choose.
+The temporary project doesn't need saving; don't create the real project yet; wait for me to choose a storyline.
 </code></pre></div>
 <p>It should report what each clip actually is, and give you three different storylines. Read them, then choose one, or change a line or two, for example "The second one, but open on the shot out of the window."</p>
 <h2 id="step-5">5. Cut the first version</h2>
@@ -194,7 +202,7 @@ When you're done, show me the timeline in the FilmCraft window and tell me how l
 <li class="task"><span class="task-box" aria-hidden="true"></span><span class="task-text">I pointed out one thing to change, and it changed it in the window and exported again.</span></li>
 <li class="task"><span class="task-box" aria-hidden="true"></span><span class="task-text">The original clips haven't been overwritten.</span></li>
 </ul>
-<p>Next lesson: <a href="../../topics/artcraft/07-filmcraft-finish.html">Polish the film and export it</a>.</p>
+<p>Previous lesson: <a href="../../topics/artcraft/05-gridcraft-budget.html">Build a household budget with GridCraft</a> · Next lesson: <a href="../../topics/artcraft/07-filmcraft-finish.html">Polish the film and export it</a>.</p>
 <p>For reference: <a href="https://getartcraft.com/apps/filmcraft" target="_blank" rel="noopener">FilmCraft website</a> · <a href="https://github.com/storytold/filmcraft/releases/latest" target="_blank" rel="noopener">Latest release</a> · <a href="https://github.com/storytold/filmcraft/blob/main/docs/agents.md" target="_blank" rel="noopener">FilmCraft MCP notes</a></p></div>
 </div>
 <nav class="lesson-pager" aria-label="Lesson navigation">
@@ -208,6 +216,6 @@ When you're done, show me the timeline in the FilmCraft window and tell me how l
 <nav class="footer-nav" aria-label="Footer navigation"><a href="../../index.html">Home</a><a href="../../topics/index.html">Topics</a><a href="../../dad/index.html">Dad</a><a href="../../mom/index.html">Mum</a><a href="../../gallery/index.html">Odds & Ends</a><a href="../../search.html">Search</a><a href="https://haoli-ku.github.io/Hao-Parents-AI-Lecture/en/topics/artcraft/06-filmcraft-first-cut.html" target="_blank" rel="noopener">Open in browser</a></nav>
 <p class="footer-copy" lang="en-GB">© 2026 Hao Li · <a href="mailto:hli@sdu.dk">hli@sdu.dk</a> · Content <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a> · Code <a href="https://github.com/HaoLI-KU/Hao-Parents-AI-Lecture/blob/main/LICENSE" target="_blank" rel="noopener">MIT</a></p>
 </div></footer>
-<script defer src="../../../assets/ui.js?v=cdf6681ec6"></script>
+<script defer src="../../../assets/ui.js?v=39902df865"></script>
 </body>
 </html>
